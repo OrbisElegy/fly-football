@@ -34,3 +34,5 @@ python3 kit/play.py player-v6.cpp --preflight
 | 找逐场比分、耗时和发布凭据 | [实验归档索引](runs/README.md) |
 
 开发使用 OpenAI Codex、Claude Opus 5.5、Gemini 4 Neon 和 Gemini 4 Carbon，通过 Swam 协作。离线训练使用 PyTorch，比赛及换边评测使用官方 Linux 裁判。
+
+原创代码和文档采用 MIT 许可证。单文件内嵌的 FlyWire 连接数据适用 CC BY-NC 4.0，上游足球代码保留原 MIT 署名。[MIT 许可证](LICENSE) · [第三方来源与授权](NOTICE.md)
