@@ -1,0 +1,121 @@
+{
+  "v2-acceptance-A": {
+    "games": 64,
+    "seeds": 32,
+    "total": {
+      "w": 31,
+      "d": 32,
+      "l": 1,
+      "gf": 64,
+      "ga": 38
+    },
+    "own_kickoff": {
+      "w": 31,
+      "d": 0,
+      "l": 1,
+      "gf": 32,
+      "ga": 6
+    },
+    "opposing_kickoff": {
+      "w": 0,
+      "d": 32,
+      "l": 0,
+      "gf": 32,
+      "ga": 32
+    },
+    "paired": {
+      "w": 31,
+      "d": 0,
+      "l": 1
+    },
+    "match_point_rate": 0.734375,
+    "point_rate_bootstrap95": [
+      0.703125,
+      0.75
+    ],
+    "max_step_cpu_ms": 1.52396,
+    "faults": 0,
+    "opponent_faults": 0,
+    "retired_players": 0
+  },
+  "v2-acceptance-B": {
+    "games": 64,
+    "seeds": 32,
+    "total": {
+      "w": 31,
+      "d": 33,
+      "l": 0,
+      "gf": 63,
+      "ga": 32
+    },
+    "own_kickoff": {
+      "w": 31,
+      "d": 1,
+      "l": 0,
+      "gf": 31,
+      "ga": 0
+    },
+    "opposing_kickoff": {
+      "w": 0,
+      "d": 32,
+      "l": 0,
+      "gf": 32,
+      "ga": 32
+    },
+    "paired": {
+      "w": 31,
+      "d": 1,
+      "l": 0
+    },
+    "match_point_rate": 0.7421875,
+    "point_rate_bootstrap95": [
+      0.7265625,
+      0.75
+    ],
+    "max_step_cpu_ms": 1.00028,
+    "faults": 0,
+    "opponent_faults": 0,
+    "retired_players": 0
+  },
+  "combined": {
+    "games": 128,
+    "seeds": 64,
+    "total": {
+      "w": 62,
+      "d": 65,
+      "l": 1,
+      "gf": 127,
+      "ga": 70
+    },
+    "own_kickoff": {
+      "w": 62,
+      "d": 1,
+      "l": 1,
+      "gf": 63,
+      "ga": 6
+    },
+    "opposing_kickoff": {
+      "w": 0,
+      "d": 64,
+      "l": 0,
+      "gf": 64,
+      "ga": 64
+    },
+    "paired": {
+      "w": 62,
+      "d": 1,
+      "l": 1
+    },
+    "match_point_rate": 0.73828125,
+    "point_rate_bootstrap95": [
+      0.71875,
+      0.75
+    ],
+    "max_step_cpu_ms": 1.52396,
+    "faults": 0,
+    "opponent_faults": 0,
+    "retired_players": 0
+  },
+  "candidate_sha256": "fb73eb8b3a737c948b80a76de764f27ded1d13d06668677f7e0783fd86cd5de9",
+  "opponent_sha256": "5f9a980291aea46ab31c6ee48f5f811944b01bb6622eb53afde1ed977b786664"
+}

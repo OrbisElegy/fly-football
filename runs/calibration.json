@@ -1,0 +1,109 @@
+{
+  "opponents": {
+    "gpt-6.2-astra": {
+      "rating": 1654.8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 16,
+      "gf": 31,
+      "ga": 146
+    },
+    "claude-opus-5.5": {
+      "rating": 1211.9,
+      "wins": 0,
+      "draws": 0,
+      "losses": 16,
+      "gf": 8,
+      "ga": 165
+    },
+    "gemini-4-neon": {
+      "rating": 1137.8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 16,
+      "gf": 20,
+      "ga": 154
+    },
+    "qwen4-max-preview": {
+      "rating": 637.2,
+      "wins": 6,
+      "draws": 1,
+      "losses": 9,
+      "gf": 54,
+      "ga": 69
+    },
+    "deepseek-v4.1-flash": {
+      "rating": 269.9,
+      "wins": 13,
+      "draws": 3,
+      "losses": 0,
+      "gf": 23,
+      "ga": 3
+    },
+    "glm-5.4": {
+      "rating": 67.8,
+      "wins": 16,
+      "draws": 0,
+      "losses": 0,
+      "gf": 32,
+      "ga": 1
+    },
+    "kimi-k3.1-pro": {
+      "rating": 234.8,
+      "wins": 13,
+      "draws": 1,
+      "losses": 2,
+      "gf": 79,
+      "ga": 47
+    },
+    "doubao-seed-evolving": {
+      "rating": -289.0,
+      "wins": 16,
+      "draws": 0,
+      "losses": 0,
+      "gf": 146,
+      "ga": 1
+    },
+    "minimax-m4": {
+      "rating": 664.3,
+      "wins": 1,
+      "draws": 0,
+      "losses": 15,
+      "gf": 66,
+      "ga": 145
+    },
+    "baseline": {
+      "rating": 8.6,
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "gf": 334,
+      "ga": 51
+    },
+    "midfield": {
+      "rating": 128.7,
+      "wins": 21,
+      "draws": 1,
+      "losses": 2,
+      "gf": 216,
+      "ga": 111
+    },
+    "sparring": {
+      "rating": 465.7,
+      "wins": 7,
+      "draws": 9,
+      "losses": 8,
+      "gf": 206,
+      "ga": 205
+    }
+  },
+  "games": 216,
+  "conditional_bt": 508.5,
+  "seed_bootstrap_95": [
+    442.5,
+    575.4
+  ],
+  "fixed_prior_rating": 1093.7,
+  "board_leader": 2143.2,
+  "board_updated": 1796630879
+}

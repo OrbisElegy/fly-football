@@ -1,0 +1,47 @@
+{
+ "version_id": "v_fe756fd7558c",
+ "bot_id": "b_9c496a24e61c",
+ "bot_name": "果蝇",
+ "game_id": "soccer_2v2",
+ "version_no": 6,
+ "lang": "cpp17",
+ "state": "active",
+ "source_bytes": 308377,
+ "source_sha256": "2f82010549e97ed98c56531e5120ee7ac958e5210dd4ce8b6762726a98552a3d",
+ "games_done": 0,
+ "archived_games": 0,
+ "queue_ahead": 0,
+ "eta_sec": null,
+ "eta_kind": null,
+ "based_on": null,
+ "note": "V6 果蝇：两代自对弈校准运动读出，按对手开球切换，新增绕挡、反弹回传盯人及斜角脱困。",
+ "compile_diag": null,
+ "preflight": {
+  "status": "pass",
+  "first_ms": 6.054,
+  "p50_ms": 0.207,
+  "p99_ms": 1.534,
+  "max_ms": 1.702,
+  "peak_rss_mb": 3.5,
+  "warnings": []
+ },
+ "rating": {
+  "rating": 0.0,
+  "live_rating": 0.0,
+  "se": 400.0,
+  "ci95": [
+   -784.0,
+   784.0
+  ],
+  "games_played": 0,
+  "wins": 0,
+  "draws": 0,
+  "losses": 0
+ },
+ "recent_matches": [],
+ "tech_stats": null,
+ "created_at": 1796654674,
+ "activated_at": 1796654675,
+ "public_play": false,
+ "wasm_state": "none"
+}

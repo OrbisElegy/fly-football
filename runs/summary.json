@@ -1,0 +1,102 @@
+{
+  "real": {
+    "baseline": {
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "gf": 334,
+      "ga": 51
+    },
+    "midfield": {
+      "wins": 21,
+      "draws": 1,
+      "losses": 2,
+      "gf": 216,
+      "ga": 111
+    },
+    "sparring": {
+      "wins": 7,
+      "draws": 9,
+      "losses": 8,
+      "gf": 206,
+      "ga": 205
+    }
+  },
+  "shuffled": {
+    "baseline": {
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "gf": 338,
+      "ga": 74
+    },
+    "midfield": {
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "gf": 236,
+      "ga": 93
+    },
+    "sparring": {
+      "wins": 10,
+      "draws": 3,
+      "losses": 11,
+      "gf": 219,
+      "ga": 229
+    }
+  },
+  "teacher": {
+    "baseline": {
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "gf": 358,
+      "ga": 44
+    },
+    "midfield": {
+      "wins": 24,
+      "draws": 0,
+      "losses": 0,
+      "gf": 225,
+      "ga": 80
+    },
+    "sparring": {
+      "wins": 12,
+      "draws": 6,
+      "losses": 6,
+      "gf": 233,
+      "ga": 212
+    }
+  },
+  "ablation": {
+    "baseline": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 24,
+      "gf": 145,
+      "ga": 753
+    },
+    "midfield": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 24,
+      "gf": 132,
+      "ga": 916
+    },
+    "sparring": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 24,
+      "gf": 137,
+      "ga": 927
+    }
+  },
+  "real_minus_shuffled_goal_difference_per_game": {
+    "mean": -0.11111111111111094,
+    "paired_seed_bootstrap_95": [
+      -1.3888888888888886,
+      1.166666666666667
+    ],
+    "seeds": 12
+  }
+}

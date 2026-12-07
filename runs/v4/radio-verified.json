@@ -1,0 +1,28 @@
+{
+  "referee": "/mnt/f/fly-football/kit/build/arena_soccer",
+  "seed": 17,
+  "ticks": 26,
+  "faults": [],
+  "p0": [
+    "t=0 p=0 start mode=5 lead=-1 score=0-0 rx=0 tx=65",
+    "probe t=0 rx=0",
+    "probe t=1 rx=0",
+    "probe t=2 rx=67",
+    "t=3 p=0 role mode=5 lead=1 score=0-0 rx=0 tx=0",
+    "probe t=3 rx=0",
+    "t=19 p=0 role mode=5 lead=0 score=0-0 rx=0 tx=0",
+    "t=20 p=0 tactic mode=2 lead=-1 score=0-0 rx=0 tx=167",
+    "t=25 p=0 end mode=2 lead=-1 score=0-0 rx=167 tx=167"
+  ],
+  "p1": [
+    "t=0 p=1 start mode=5 lead=-1 score=0-0 rx=0 tx=0",
+    "probe t=0 rx=0",
+    "probe t=1 rx=65",
+    "probe t=2 rx=0",
+    "t=3 p=1 role mode=5 lead=1 score=0-0 rx=69 tx=0",
+    "probe t=3 rx=69",
+    "t=19 p=1 role mode=5 lead=0 score=0-0 rx=68 tx=0",
+    "t=20 p=1 tactic mode=2 lead=-1 score=0-0 rx=0 tx=167",
+    "t=25 p=1 end mode=2 lead=-1 score=0-0 rx=167 tx=167"
+  ]
+}

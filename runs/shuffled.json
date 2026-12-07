@@ -1,0 +1,13 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+  "torch": "2.15.0+cu132",
+  "train_rows": 172800,
+  "validation_rows": 43200,
+  "width": 80,
+  "hidden": 96,
+  "epochs": 60,
+  "best_epoch": 59,
+  "validation_rmse": 1.7705832719802856,
+  "validation_mae": 1.058039665222168,
+  "seed": 8903
+}

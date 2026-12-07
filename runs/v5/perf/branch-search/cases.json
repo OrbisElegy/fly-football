@@ -1,0 +1,4630 @@
+[
+ {
+  "id": 0,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/perf/opponent-review/m_c032c37330097857.txt",
+  "start": 0,
+  "second": 12,
+  "own": [
+   -449,
+   663
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4129,
+   3967,
+   3839,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -449,
+    663
+   ],
+   "paired_v4": [
+    -449,
+    663
+   ],
+   "paired_cea3": [
+    -449,
+    663
+   ],
+   "paired_6742": [
+    -403,
+    692
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 1,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/perf/opponent-review/m_c032c37330097857.txt",
+  "start": 45,
+  "second": 12,
+  "own": [
+   -699,
+   -391
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4076,
+   3949,
+   4526,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -699,
+    -391
+   ],
+   "paired_v4": [
+    -699,
+    -391
+   ],
+   "paired_cea3": [
+    -699,
+    -391
+   ],
+   "paired_6742": [
+    -372,
+    709
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/perf/opponent-review/m_c032c37330097857.txt",
+  "start": 240,
+  "second": 11,
+  "own": [
+   -419,
+   -682
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3723,
+   4304,
+   3673,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -419,
+    -682
+   ],
+   "paired_v4": [
+    -419,
+    -682
+   ],
+   "paired_6742": [
+    -797,
+    -73
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/perf/opponent-review/m_c032c37330097857.txt",
+  "start": 392,
+  "second": 12,
+  "own": [
+   -414,
+   -685
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3995,
+   3796,
+   4481,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -414,
+    -685
+   ],
+   "paired_v4": [
+    -414,
+    -685
+   ],
+   "paired_cea3": [
+    -416,
+    -684
+   ],
+   "paired_6742": [
+    -791,
+    -120
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/perf/opponent-review/m_c032c37330097857.txt",
+  "start": 484,
+  "second": 11,
+  "own": [
+   -421,
+   -681
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3497,
+   4065,
+   3477,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -421,
+    -681
+   ],
+   "paired_v4": [
+    -421,
+    -681
+   ],
+   "paired_6742": [
+    -799,
+    -45
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/perf/opponent-review/m_c032c37330097857.txt",
+  "start": 817,
+  "second": 12,
+  "own": [
+   -422,
+   -680
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3768,
+   4421,
+   4248,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -422,
+    -680
+   ],
+   "paired_v4": [
+    -422,
+    -680
+   ],
+   "paired_6742": [
+    -793,
+    -112
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/perf/opponent-review/m_c032c37330097857.txt",
+  "start": 901,
+  "second": 12,
+  "own": [
+   -415,
+   -685
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4137,
+   4530,
+   4292,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -415,
+    -685
+   ],
+   "paired_v4": [
+    -415,
+    -685
+   ],
+   "paired_6742": [
+    -379,
+    705
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/perf/opponent-review/m_b2abe8ce1293e382.txt",
+  "start": 155,
+  "second": 11,
+  "own": [
+   -655,
+   -460
+  ],
+  "signature": [
+   1580016763,
+   0,
+   4076,
+   3949,
+   4526,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -655,
+    -460
+   ],
+   "paired_v4": [
+    -655,
+    -460
+   ],
+   "paired_6742": [
+    -374,
+    708
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/perf/opponent-review/m_b2abe8ce1293e382.txt",
+  "start": 244,
+  "second": 12,
+  "own": [
+   -411,
+   -687
+  ],
+  "signature": [
+   1580016763,
+   0,
+   4103,
+   4287,
+   4599,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -411,
+    -687
+   ],
+   "paired_v4": [
+    -411,
+    -687
+   ],
+   "paired_6742": [
+    -776,
+    -196
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/perf/opponent-review/m_b2abe8ce1293e382.txt",
+  "start": 394,
+  "second": 11,
+  "own": [
+   -421,
+   -681
+  ],
+  "signature": [
+   1580016763,
+   0,
+   3723,
+   4304,
+   3673,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -421,
+    -681
+   ],
+   "paired_v4": [
+    -421,
+    -681
+   ],
+   "paired_6742": [
+    -796,
+    -89
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 10,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/perf/opponent-review/m_b2abe8ce1293e382.txt",
+  "start": 753,
+  "second": 13,
+  "own": [
+   -735,
+   -318
+  ],
+  "signature": [
+   1580016763,
+   0,
+   3908,
+   4290,
+   4228,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -735,
+    -318
+   ],
+   "paired_v4": [
+    -735,
+    -318
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/perf/opponent-review/m_b2abe8ce1293e382.txt",
+  "start": 897,
+  "second": 12,
+  "own": [
+   -419,
+   -682
+  ],
+  "signature": [
+   1580016763,
+   0,
+   3768,
+   4421,
+   4248,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -419,
+    -682
+   ],
+   "paired_v4": [
+    -419,
+    -682
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "version": "v4",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/perf/opponent-review/m_b2abe8ce1293e382.txt",
+  "start": 1006,
+  "second": 12,
+  "own": [
+   -413,
+   -686
+  ],
+  "signature": [
+   1580016763,
+   0,
+   4137,
+   4530,
+   4292,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -413,
+    -686
+   ],
+   "paired_v4": [
+    -413,
+    -686
+   ],
+   "paired_cea3": [
+    -396,
+    -696
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 13,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_cf429e677bc26e05.txt",
+  "start": 67,
+  "second": 12,
+  "own": [
+   -419,
+   -682
+  ],
+  "signature": [
+   1887078340,
+   1,
+   4234,
+   4279,
+   4188,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -419,
+    -682
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_cf429e677bc26e05.txt",
+  "start": 161,
+  "second": 12,
+  "own": [
+   -701,
+   -387
+  ],
+  "signature": [
+   1887078340,
+   1,
+   3654,
+   4084,
+   4545,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -701,
+    -387
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_cf429e677bc26e05.txt",
+  "start": 316,
+  "second": 12,
+  "own": [
+   -416,
+   -684
+  ],
+  "signature": [
+   1887078340,
+   1,
+   3760,
+   3643,
+   3759,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -416,
+    -684
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_cf429e677bc26e05.txt",
+  "start": 475,
+  "second": 12,
+  "own": [
+   -459,
+   -656
+  ],
+  "signature": [
+   1887078340,
+   1,
+   3503,
+   3754,
+   4232,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -459,
+    -656
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 17,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_cf429e677bc26e05.txt",
+  "start": 583,
+  "second": 11,
+  "own": [
+   -399,
+   694
+  ],
+  "signature": [
+   1887078340,
+   1,
+   3535,
+   3747,
+   3533,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -399,
+    694
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 18,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_cf429e677bc26e05.txt",
+  "start": 710,
+  "second": 11,
+  "own": [
+   -441,
+   668
+  ],
+  "signature": [
+   1887078340,
+   1,
+   3449,
+   3690,
+   3723,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -441,
+    668
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 19,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_cf429e677bc26e05.txt",
+  "start": 783,
+  "second": 12,
+  "own": [
+   -419,
+   -682
+  ],
+  "signature": [
+   1887078340,
+   1,
+   4044,
+   3721,
+   4044,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -419,
+    -682
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 20,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_cf429e677bc26e05.txt",
+  "start": 1048,
+  "second": 11,
+  "own": [
+   -420,
+   -681
+  ],
+  "signature": [
+   1887078340,
+   1,
+   3689,
+   4506,
+   3408,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -420,
+    -681
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 21,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_cf429e677bc26e05.txt",
+  "start": 1091,
+  "second": 11,
+  "own": [
+   -760,
+   251
+  ],
+  "signature": [
+   1887078340,
+   1,
+   3429,
+   4319,
+   3459,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -760,
+    251
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 22,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_6f4ef7bb06f0f45a.txt",
+  "start": 166,
+  "second": 12,
+  "own": [
+   -417,
+   -683
+  ],
+  "signature": [
+   1887078340,
+   0,
+   4234,
+   4279,
+   4188,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -417,
+    -683
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 23,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_6f4ef7bb06f0f45a.txt",
+  "start": 283,
+  "second": 12,
+  "own": [
+   -444,
+   -666
+  ],
+  "signature": [
+   1887078340,
+   0,
+   3654,
+   4084,
+   4545,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -444,
+    -666
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 24,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_6f4ef7bb06f0f45a.txt",
+  "start": 428,
+  "second": 12,
+  "own": [
+   -415,
+   -684
+  ],
+  "signature": [
+   1887078340,
+   0,
+   3928,
+   4372,
+   3663,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -415,
+    -684
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 25,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_6f4ef7bb06f0f45a.txt",
+  "start": 579,
+  "second": 12,
+  "own": [
+   -398,
+   -694
+  ],
+  "signature": [
+   1887078340,
+   0,
+   3741,
+   3513,
+   4257,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -398,
+    -694
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 26,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_6f4ef7bb06f0f45a.txt",
+  "start": 701,
+  "second": 11,
+  "own": [
+   -463,
+   653
+  ],
+  "signature": [
+   1887078340,
+   0,
+   4587,
+   4132,
+   3893,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -463,
+    653
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 27,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_6f4ef7bb06f0f45a.txt",
+  "start": 925,
+  "second": 11,
+  "own": [
+   -420,
+   681
+  ],
+  "signature": [
+   1887078340,
+   0,
+   3449,
+   3690,
+   3723,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -420,
+    681
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 28,
+  "version": "v4",
+  "seed": 1887078340,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_6f4ef7bb06f0f45a.txt",
+  "start": 1116,
+  "second": 12,
+  "own": [
+   -418,
+   -683
+  ],
+  "signature": [
+   1887078340,
+   0,
+   4044,
+   3721,
+   4044,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -418,
+    -683
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 29,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_755f434276a08741.txt",
+  "start": 0,
+  "second": 12,
+  "own": [
+   -450,
+   662
+  ],
+  "signature": [
+   563568110,
+   1,
+   3868,
+   4068,
+   4329,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -450,
+    662
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 30,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_755f434276a08741.txt",
+  "start": 177,
+  "second": 11,
+  "own": [
+   -419,
+   -682
+  ],
+  "signature": [
+   563568110,
+   1,
+   4265,
+   3827,
+   4341,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -419,
+    -682
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 31,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_755f434276a08741.txt",
+  "start": 338,
+  "second": 11,
+  "own": [
+   -421,
+   -681
+  ],
+  "signature": [
+   563568110,
+   1,
+   3607,
+   4083,
+   3975,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -421,
+    -681
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 32,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_755f434276a08741.txt",
+  "start": 437,
+  "second": 11,
+  "own": [
+   -417,
+   -683
+  ],
+  "signature": [
+   563568110,
+   1,
+   4264,
+   3754,
+   4413,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -417,
+    -683
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 33,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_755f434276a08741.txt",
+  "start": 525,
+  "second": 12,
+  "own": [
+   -411,
+   687
+  ],
+  "signature": [
+   563568110,
+   1,
+   3733,
+   3558,
+   4471,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -411,
+    687
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 34,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_755f434276a08741.txt",
+  "start": 605,
+  "second": 12,
+  "own": [
+   -413,
+   -686
+  ],
+  "signature": [
+   563568110,
+   1,
+   4167,
+   4251,
+   3643,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -413,
+    -686
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 35,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_755f434276a08741.txt",
+  "start": 709,
+  "second": 11,
+  "own": [
+   -421,
+   681
+  ],
+  "signature": [
+   563568110,
+   1,
+   3523,
+   3591,
+   3519,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -421,
+    681
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 36,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_755f434276a08741.txt",
+  "start": 880,
+  "second": 11,
+  "own": [
+   -391,
+   698
+  ],
+  "signature": [
+   563568110,
+   1,
+   3591,
+   4572,
+   3555,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -391,
+    698
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 37,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_755f434276a08741.txt",
+  "start": 1104,
+  "second": 11,
+  "own": [
+   -420,
+   -681
+  ],
+  "signature": [
+   563568110,
+   1,
+   3549,
+   3930,
+   3773,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -420,
+    -681
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 38,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_38ac846b5ad5fa73.txt",
+  "start": 83,
+  "second": 12,
+  "own": [
+   -408,
+   689
+  ],
+  "signature": [
+   563568110,
+   0,
+   4107,
+   3994,
+   4376,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -408,
+    689
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 39,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_38ac846b5ad5fa73.txt",
+  "start": 190,
+  "second": 11,
+  "own": [
+   -422,
+   -680
+  ],
+  "signature": [
+   563568110,
+   0,
+   4265,
+   3827,
+   4341,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -422,
+    -680
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 40,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_38ac846b5ad5fa73.txt",
+  "start": 318,
+  "second": 12,
+  "own": [
+   -452,
+   -661
+  ],
+  "signature": [
+   563568110,
+   0,
+   3607,
+   4083,
+   3975,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -452,
+    -661
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 41,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_38ac846b5ad5fa73.txt",
+  "start": 458,
+  "second": 11,
+  "own": [
+   -435,
+   -672
+  ],
+  "signature": [
+   563568110,
+   0,
+   4264,
+   3754,
+   4413,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -435,
+    -672
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 42,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_38ac846b5ad5fa73.txt",
+  "start": 573,
+  "second": 12,
+  "own": [
+   -406,
+   690
+  ],
+  "signature": [
+   563568110,
+   0,
+   3733,
+   3558,
+   4471,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -406,
+    690
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 43,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/scout/replays/m_38ac846b5ad5fa73.txt",
+  "start": 752,
+  "second": 13,
+  "own": [
+   -438,
+   -670
+  ],
+  "signature": [
+   563568110,
+   0,
+   4167,
+   4251,
+   3643,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -438,
+    -670
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 44,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_38ac846b5ad5fa73.txt",
+  "start": 848,
+  "second": 11,
+  "own": [
+   -434,
+   673
+  ],
+  "signature": [
+   563568110,
+   0,
+   3523,
+   3591,
+   3519,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -434,
+    673
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 45,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_38ac846b5ad5fa73.txt",
+  "start": 1069,
+  "second": 14,
+  "own": [
+   -483,
+   638
+  ],
+  "signature": [
+   563568110,
+   0,
+   3591,
+   4572,
+   3555,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -483,
+    638
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 46,
+  "version": "v4",
+  "seed": 563568110,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/scout/replays/m_38ac846b5ad5fa73.txt",
+  "start": 1174,
+  "second": 12,
+  "own": [
+   -732,
+   323
+  ],
+  "signature": [
+   563568110,
+   0,
+   3549,
+   3930,
+   3773,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -732,
+    323
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 47,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-0.txt",
+  "start": 287,
+  "second": 12,
+  "own": [
+   -416,
+   -684
+  ],
+  "signature": [
+   1580016763,
+   0,
+   4238,
+   4550,
+   3843,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -416,
+    -684
+   ],
+   "paired_cea3": [
+    -416,
+    -684
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 48,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-0.txt",
+  "start": 743,
+  "second": 13,
+  "own": [
+   -410,
+   -687
+  ],
+  "signature": [
+   1580016763,
+   0,
+   3995,
+   3796,
+   4481,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -410,
+    -687
+   ],
+   "paired_cea3": [
+    -410,
+    -687
+   ],
+   "paired_6742": [
+    -435,
+    672
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 49,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-0.txt",
+  "start": 808,
+  "second": 11,
+  "own": [
+   -417,
+   -683
+  ],
+  "signature": [
+   1580016763,
+   0,
+   3497,
+   4065,
+   3477,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -417,
+    -683
+   ],
+   "paired_cea3": [
+    -417,
+    -683
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 50,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-0.txt",
+  "start": 979,
+  "second": 11,
+  "own": [
+   -312,
+   -737
+  ],
+  "signature": [
+   1580016763,
+   0,
+   4307,
+   4260,
+   4512,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -312,
+    -737
+   ],
+   "paired_cea3": [
+    -312,
+    -737
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 51,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-0.txt",
+  "start": 1125,
+  "second": 13,
+  "own": [
+   -396,
+   -696
+  ],
+  "signature": [
+   1580016763,
+   0,
+   4137,
+   4530,
+   4292,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -396,
+    -696
+   ],
+   "paired_v4": [
+    -413,
+    -686
+   ],
+   "paired_cea3": [
+    -396,
+    -696
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 52,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-1.txt",
+  "start": 0,
+  "second": 12,
+  "own": [
+   -449,
+   663
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4129,
+   3967,
+   3839,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -449,
+    663
+   ],
+   "paired_v4": [
+    -449,
+    663
+   ],
+   "paired_cea3": [
+    -449,
+    663
+   ],
+   "paired_6742": [
+    -403,
+    692
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 53,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-1.txt",
+  "start": 45,
+  "second": 12,
+  "own": [
+   -699,
+   -391
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4076,
+   3949,
+   4526,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -699,
+    -391
+   ],
+   "paired_v4": [
+    -699,
+    -391
+   ],
+   "paired_cea3": [
+    -699,
+    -391
+   ],
+   "paired_6742": [
+    -372,
+    709
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 54,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-1.txt",
+  "start": 170,
+  "second": 11,
+  "own": [
+   -424,
+   -679
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3422,
+   3932,
+   3687,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -424,
+    -679
+   ],
+   "paired_cea3": [
+    -424,
+    -679
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 55,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-1.txt",
+  "start": 317,
+  "second": 12,
+  "own": [
+   -416,
+   -684
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3995,
+   3796,
+   4481,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -416,
+    -684
+   ],
+   "paired_v4": [
+    -414,
+    -685
+   ],
+   "paired_cea3": [
+    -416,
+    -684
+   ],
+   "paired_6742": [
+    -791,
+    -120
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 56,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-1.txt",
+  "start": 658,
+  "second": 12,
+  "own": [
+   -416,
+   -684
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3908,
+   4290,
+   4228,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -416,
+    -684
+   ],
+   "paired_cea3": [
+    -416,
+    -684
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 57,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-1.txt",
+  "start": 827,
+  "second": 12,
+  "own": [
+   -455,
+   659
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4049,
+   3550,
+   3677,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -455,
+    659
+   ],
+   "paired_cea3": [
+    -455,
+    659
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 58,
+  "version": "cea3",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/trials/cea3e8a9755e/b_4c559e88ca13-cea3e8a9755e-1580016763-1.txt",
+  "start": 1110,
+  "second": 13,
+  "own": [
+   -409,
+   -688
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4077,
+   4352,
+   4198,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -409,
+    -688
+   ],
+   "paired_cea3": [
+    -409,
+    -688
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 59,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-0.txt",
+  "start": 155,
+  "second": 12,
+  "own": [
+   -374,
+   708
+  ],
+  "signature": [
+   1580016763,
+   0,
+   4076,
+   3949,
+   4526,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -374,
+    708
+   ],
+   "paired_v4": [
+    -655,
+    -460
+   ],
+   "paired_6742": [
+    -374,
+    708
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 60,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-0.txt",
+  "start": 244,
+  "second": 11,
+  "own": [
+   -776,
+   -196
+  ],
+  "signature": [
+   1580016763,
+   0,
+   4103,
+   4287,
+   4599,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -776,
+    -196
+   ],
+   "paired_v4": [
+    -411,
+    -687
+   ],
+   "paired_6742": [
+    -776,
+    -196
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 61,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-0.txt",
+  "start": 367,
+  "second": 11,
+  "own": [
+   -796,
+   -89
+  ],
+  "signature": [
+   1580016763,
+   0,
+   3723,
+   4304,
+   3673,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -796,
+    -89
+   ],
+   "paired_v4": [
+    -421,
+    -681
+   ],
+   "paired_6742": [
+    -796,
+    -89
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 62,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": -1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-0.txt",
+  "start": 462,
+  "second": 12,
+  "own": [
+   -435,
+   672
+  ],
+  "signature": [
+   1580016763,
+   0,
+   3995,
+   3796,
+   4481,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -435,
+    672
+   ],
+   "paired_cea3": [
+    -410,
+    -687
+   ],
+   "paired_6742": [
+    -435,
+    672
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 63,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 0,
+  "sign": 1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-0.txt",
+  "start": 1012,
+  "second": 12,
+  "own": [
+   -799,
+   42
+  ],
+  "signature": [
+   1580016763,
+   0,
+   4049,
+   3550,
+   3677,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -799,
+    42
+   ],
+   "paired_6742": [
+    -799,
+    42
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 64,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 0,
+  "second": 12,
+  "own": [
+   -403,
+   692
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4129,
+   3967,
+   3839,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -403,
+    692
+   ],
+   "paired_v4": [
+    -449,
+    663
+   ],
+   "paired_cea3": [
+    -449,
+    663
+   ],
+   "paired_6742": [
+    -403,
+    692
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 65,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 44,
+  "second": 12,
+  "own": [
+   -372,
+   709
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4076,
+   3949,
+   4526,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -372,
+    709
+   ],
+   "paired_v4": [
+    -699,
+    -391
+   ],
+   "paired_cea3": [
+    -699,
+    -391
+   ],
+   "paired_6742": [
+    -372,
+    709
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 66,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 166,
+  "second": 11,
+  "own": [
+   -776,
+   -195
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4103,
+   4287,
+   4599,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -776,
+    -195
+   ],
+   "paired_6742": [
+    -776,
+    -195
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 67,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 252,
+  "second": 11,
+  "own": [
+   -797,
+   -73
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3723,
+   4304,
+   3673,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -797,
+    -73
+   ],
+   "paired_v4": [
+    -419,
+    -682
+   ],
+   "paired_6742": [
+    -797,
+    -73
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 68,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 348,
+  "second": 12,
+  "own": [
+   -791,
+   -120
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3995,
+   3796,
+   4481,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -791,
+    -120
+   ],
+   "paired_v4": [
+    -414,
+    -685
+   ],
+   "paired_cea3": [
+    -416,
+    -684
+   ],
+   "paired_6742": [
+    -791,
+    -120
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 69,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 424,
+  "second": 11,
+  "own": [
+   -799,
+   -45
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3497,
+   4065,
+   3477,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -799,
+    -45
+   ],
+   "paired_v4": [
+    -421,
+    -681
+   ],
+   "paired_6742": [
+    -799,
+    -45
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 70,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 748,
+  "second": 12,
+  "own": [
+   -793,
+   -112
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3768,
+   4421,
+   4248,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -793,
+    -112
+   ],
+   "paired_v4": [
+    -422,
+    -680
+   ],
+   "paired_6742": [
+    -793,
+    -112
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 71,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 820,
+  "second": 12,
+  "own": [
+   -379,
+   705
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4137,
+   4530,
+   4292,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -379,
+    705
+   ],
+   "paired_v4": [
+    -415,
+    -685
+   ],
+   "paired_6742": [
+    -379,
+    705
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 72,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 899,
+  "second": 12,
+  "own": [
+   -785,
+   -159
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3934,
+   4493,
+   4512,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -785,
+    -159
+   ],
+   "paired_6742": [
+    -785,
+    -159
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 73,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 973,
+  "second": 12,
+  "own": [
+   -796,
+   -89
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3749,
+   4363,
+   4475,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -796,
+    -89
+   ],
+   "paired_6742": [
+    -796,
+    -89
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 74,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 1037,
+  "second": 12,
+  "own": [
+   -800,
+   18
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3821,
+   3927,
+   3781,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -800,
+    18
+   ],
+   "paired_6742": [
+    -800,
+    18
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 75,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": 1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 1101,
+  "second": 11,
+  "own": [
+   -800,
+   5
+  ],
+  "signature": [
+   1580016763,
+   1,
+   4412,
+   3707,
+   3832,
+   1
+  ],
+  "branches": {
+   "actual": [
+    -800,
+    5
+   ],
+   "paired_6742": [
+    -800,
+    5
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ },
+ {
+  "id": 76,
+  "version": "6742",
+  "seed": 1580016763,
+  "seat": 1,
+  "sign": -1,
+  "path": "runs/v5/trials/6742cda867a3/b_4c559e88ca13-6742cda867a3-1580016763-1.txt",
+  "start": 1171,
+  "second": 12,
+  "own": [
+   -791,
+   -120
+  ],
+  "signature": [
+   1580016763,
+   1,
+   3752,
+   3567,
+   4317,
+   -1
+  ],
+  "branches": {
+   "actual": [
+    -791,
+    -120
+   ],
+   "paired_6742": [
+    -791,
+    -120
+   ],
+   "train_flat": [
+    -796,
+    -89
+   ],
+   "train_same": [
+    -435,
+    672
+   ],
+   "train_opposite": [
+    -416,
+    -684
+   ],
+   "unseen_-38": [
+    -630,
+    -493
+   ],
+   "unseen_-20": [
+    -752,
+    -274
+   ],
+   "unseen_22": [
+    -742,
+    300
+   ],
+   "unseen_38": [
+    -630,
+    493
+   ]
+  }
+ }
+]

@@ -1,0 +1,2168 @@
+{
+ "b_065ba3f17bb3-5970f0db8c0e-602712-0.txt": [
+  {
+   "policy": 0,
+   "start": 0,
+   "end": 33,
+   "goal_side": 0,
+   "goal_tick": 33,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 75,
+   "end": 118,
+   "goal_side": 0,
+   "goal_tick": 118,
+   "release": 75,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 151,
+   "end": 234,
+   "goal_side": 0,
+   "goal_tick": 234,
+   "release": 151,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 264,
+   "end": 349,
+   "goal_side": 0,
+   "goal_tick": 349,
+   "release": 264,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 378,
+   "end": 386,
+   "goal_side": 0,
+   "goal_tick": 386,
+   "release": 378,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 463,
+   "end": 580,
+   "goal_side": 0,
+   "goal_tick": 580,
+   "release": 463,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 612,
+   "end": 660,
+   "goal_side": 0,
+   "goal_tick": 660,
+   "release": 612,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 685,
+   "end": 750,
+   "goal_side": 0,
+   "goal_tick": 750,
+   "release": 685,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 784,
+   "end": 872,
+   "goal_side": 0,
+   "goal_tick": 872,
+   "release": 784,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 896,
+   "end": 942,
+   "goal_side": 0,
+   "goal_tick": 942,
+   "release": 896,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 967,
+   "end": 975,
+   "goal_side": 0,
+   "goal_tick": 975,
+   "release": 967,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1006,
+   "end": 1078,
+   "goal_side": 0,
+   "goal_tick": 1078,
+   "release": 1006,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1132,
+   "end": 1176,
+   "goal_side": 0,
+   "goal_tick": 1176,
+   "release": 1132,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 0,
+   "end": 33,
+   "goal_side": 0,
+   "goal_tick": 33,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 75,
+   "end": 118,
+   "goal_side": 0,
+   "goal_tick": 118,
+   "release": 75,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 151,
+   "end": 234,
+   "goal_side": 0,
+   "goal_tick": 234,
+   "release": 151,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 264,
+   "end": 349,
+   "goal_side": 0,
+   "goal_tick": 349,
+   "release": 264,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 378,
+   "end": 386,
+   "goal_side": 0,
+   "goal_tick": 386,
+   "release": 378,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 463,
+   "end": 580,
+   "goal_side": 0,
+   "goal_tick": 580,
+   "release": 463,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 612,
+   "end": 660,
+   "goal_side": 0,
+   "goal_tick": 660,
+   "release": 612,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 685,
+   "end": 750,
+   "goal_side": 0,
+   "goal_tick": 750,
+   "release": 685,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 784,
+   "end": 872,
+   "goal_side": 0,
+   "goal_tick": 872,
+   "release": 784,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 896,
+   "end": 942,
+   "goal_side": 0,
+   "goal_tick": 942,
+   "release": 896,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 967,
+   "end": 975,
+   "goal_side": 0,
+   "goal_tick": 975,
+   "release": 967,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1006,
+   "end": 1078,
+   "goal_side": 0,
+   "goal_tick": 1078,
+   "release": 1006,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1132,
+   "end": 1176,
+   "goal_side": 0,
+   "goal_tick": 1176,
+   "release": 1132,
+   "first_action_diff": -1
+  }
+ ],
+ "b_065ba3f17bb3-5970f0db8c0e-602712-1.txt": [
+  {
+   "policy": 0,
+   "start": 289,
+   "end": 345,
+   "goal_side": 1,
+   "goal_tick": 345,
+   "release": 289,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 427,
+   "end": 556,
+   "goal_side": 1,
+   "goal_tick": 556,
+   "release": 427,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 590,
+   "end": 629,
+   "goal_side": 1,
+   "goal_tick": 629,
+   "release": 590,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 666,
+   "end": 755,
+   "goal_side": 0,
+   "goal_tick": 755,
+   "release": 666,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 756,
+   "end": 764,
+   "goal_side": 1,
+   "goal_tick": 764,
+   "release": 756,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 811,
+   "end": 851,
+   "goal_side": 1,
+   "goal_tick": 851,
+   "release": 811,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 883,
+   "end": 958,
+   "goal_side": 1,
+   "goal_tick": 958,
+   "release": 883,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1030,
+   "end": 1076,
+   "goal_side": 1,
+   "goal_tick": 1076,
+   "release": 1030,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1104,
+   "end": 1178,
+   "goal_side": 1,
+   "goal_tick": 1178,
+   "release": 1104,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 289,
+   "end": 345,
+   "goal_side": 1,
+   "goal_tick": 345,
+   "release": 289,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 427,
+   "end": 556,
+   "goal_side": 1,
+   "goal_tick": 556,
+   "release": 427,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 590,
+   "end": 629,
+   "goal_side": 1,
+   "goal_tick": 629,
+   "release": 590,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 666,
+   "end": 755,
+   "goal_side": 0,
+   "goal_tick": 755,
+   "release": 666,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 756,
+   "end": 764,
+   "goal_side": 1,
+   "goal_tick": 764,
+   "release": 756,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 811,
+   "end": 851,
+   "goal_side": 1,
+   "goal_tick": 851,
+   "release": 811,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 883,
+   "end": 958,
+   "goal_side": 1,
+   "goal_tick": 958,
+   "release": 883,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1030,
+   "end": 1076,
+   "goal_side": 1,
+   "goal_tick": 1076,
+   "release": 1030,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1104,
+   "end": 1178,
+   "goal_side": 1,
+   "goal_tick": 1178,
+   "release": 1104,
+   "first_action_diff": -1
+  }
+ ],
+ "b_065ba3f17bb3-5970f0db8c0e-603165-0.txt": [
+  {
+   "policy": 0,
+   "start": 0,
+   "end": 62,
+   "goal_side": 0,
+   "goal_tick": 62,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 97,
+   "end": 199,
+   "goal_side": 1,
+   "goal_tick": 199,
+   "release": 97,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 200,
+   "end": 240,
+   "goal_side": 0,
+   "goal_tick": 240,
+   "release": 200,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 469,
+   "end": 569,
+   "goal_side": 0,
+   "goal_tick": 569,
+   "release": 469,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 784,
+   "end": 844,
+   "goal_side": 1,
+   "goal_tick": 844,
+   "release": 784,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 845,
+   "end": 920,
+   "goal_side": 0,
+   "goal_tick": 920,
+   "release": 845,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 953,
+   "end": 1032,
+   "goal_side": 0,
+   "goal_tick": 1032,
+   "release": 953,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1062,
+   "end": 1117,
+   "goal_side": 0,
+   "goal_tick": 1117,
+   "release": 1062,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1147,
+   "end": 1187,
+   "goal_side": 0,
+   "goal_tick": 1187,
+   "release": 1147,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 0,
+   "end": 62,
+   "goal_side": 0,
+   "goal_tick": 62,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 97,
+   "end": 199,
+   "goal_side": 1,
+   "goal_tick": 199,
+   "release": 97,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 200,
+   "end": 240,
+   "goal_side": 0,
+   "goal_tick": 240,
+   "release": 200,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 469,
+   "end": 569,
+   "goal_side": 0,
+   "goal_tick": 569,
+   "release": 469,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 784,
+   "end": 844,
+   "goal_side": 1,
+   "goal_tick": 844,
+   "release": 784,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 845,
+   "end": 920,
+   "goal_side": 0,
+   "goal_tick": 920,
+   "release": 845,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 953,
+   "end": 1032,
+   "goal_side": 0,
+   "goal_tick": 1032,
+   "release": 953,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1062,
+   "end": 1117,
+   "goal_side": 0,
+   "goal_tick": 1117,
+   "release": 1062,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1147,
+   "end": 1187,
+   "goal_side": 0,
+   "goal_tick": 1187,
+   "release": 1147,
+   "first_action_diff": -1
+  }
+ ],
+ "b_065ba3f17bb3-5970f0db8c0e-603165-1.txt": [
+  {
+   "policy": 0,
+   "start": 294,
+   "end": 340,
+   "goal_side": 1,
+   "goal_tick": 340,
+   "release": 294,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 372,
+   "end": 419,
+   "goal_side": 1,
+   "goal_tick": 419,
+   "release": 372,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 448,
+   "end": 552,
+   "goal_side": 1,
+   "goal_tick": 552,
+   "release": 448,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 586,
+   "end": 683,
+   "goal_side": 1,
+   "goal_tick": 683,
+   "release": 586,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 716,
+   "end": 786,
+   "goal_side": 1,
+   "goal_tick": 786,
+   "release": 716,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 812,
+   "end": 865,
+   "goal_side": 1,
+   "goal_tick": 865,
+   "release": 812,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 906,
+   "end": 971,
+   "goal_side": 1,
+   "goal_tick": 971,
+   "release": 906,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 997,
+   "end": 1064,
+   "goal_side": 1,
+   "goal_tick": 1064,
+   "release": 997,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1100,
+   "end": 1153,
+   "goal_side": 1,
+   "goal_tick": 1153,
+   "release": 1100,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1178,
+   "end": 1200,
+   "goal_side": -1,
+   "goal_tick": -1,
+   "release": 1178,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 294,
+   "end": 340,
+   "goal_side": 1,
+   "goal_tick": 340,
+   "release": 294,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 372,
+   "end": 419,
+   "goal_side": 1,
+   "goal_tick": 419,
+   "release": 372,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 448,
+   "end": 552,
+   "goal_side": 1,
+   "goal_tick": 552,
+   "release": 448,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 586,
+   "end": 683,
+   "goal_side": 1,
+   "goal_tick": 683,
+   "release": 586,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 716,
+   "end": 786,
+   "goal_side": 1,
+   "goal_tick": 786,
+   "release": 716,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 812,
+   "end": 865,
+   "goal_side": 1,
+   "goal_tick": 865,
+   "release": 812,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 906,
+   "end": 971,
+   "goal_side": 1,
+   "goal_tick": 971,
+   "release": 906,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 997,
+   "end": 1064,
+   "goal_side": 1,
+   "goal_tick": 1064,
+   "release": 997,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1100,
+   "end": 1153,
+   "goal_side": 1,
+   "goal_tick": 1153,
+   "release": 1100,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1178,
+   "end": 1200,
+   "goal_side": -1,
+   "goal_tick": -1,
+   "release": 1178,
+   "first_action_diff": -1
+  }
+ ],
+ "b_065ba3f17bb3-5970f0db8c0e-925031-0.txt": [
+  {
+   "policy": 0,
+   "start": 0,
+   "end": 66,
+   "goal_side": 0,
+   "goal_tick": 66,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 99,
+   "end": 188,
+   "goal_side": 0,
+   "goal_tick": 188,
+   "release": 99,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 216,
+   "end": 295,
+   "goal_side": 0,
+   "goal_tick": 295,
+   "release": 216,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 404,
+   "end": 412,
+   "goal_side": 0,
+   "goal_tick": 412,
+   "release": 404,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 445,
+   "end": 453,
+   "goal_side": 0,
+   "goal_tick": 453,
+   "release": 445,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 487,
+   "end": 518,
+   "goal_side": 0,
+   "goal_tick": 518,
+   "release": 487,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 559,
+   "end": 604,
+   "goal_side": 0,
+   "goal_tick": 604,
+   "release": 559,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 628,
+   "end": 709,
+   "goal_side": 0,
+   "goal_tick": 709,
+   "release": 628,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 738,
+   "end": 791,
+   "goal_side": 0,
+   "goal_tick": 791,
+   "release": 738,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 801,
+   "end": 850,
+   "goal_side": 0,
+   "goal_tick": 850,
+   "release": 801,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 874,
+   "end": 966,
+   "goal_side": 0,
+   "goal_tick": 966,
+   "release": 874,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1035,
+   "end": 1121,
+   "goal_side": 0,
+   "goal_tick": 1121,
+   "release": 1035,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1166,
+   "end": 1196,
+   "goal_side": 0,
+   "goal_tick": 1196,
+   "release": 1166,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 0,
+   "end": 66,
+   "goal_side": 0,
+   "goal_tick": 66,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 99,
+   "end": 188,
+   "goal_side": 0,
+   "goal_tick": 188,
+   "release": 99,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 216,
+   "end": 295,
+   "goal_side": 0,
+   "goal_tick": 295,
+   "release": 216,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 404,
+   "end": 412,
+   "goal_side": 0,
+   "goal_tick": 412,
+   "release": 404,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 445,
+   "end": 453,
+   "goal_side": 0,
+   "goal_tick": 453,
+   "release": 445,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 487,
+   "end": 518,
+   "goal_side": 0,
+   "goal_tick": 518,
+   "release": 487,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 559,
+   "end": 604,
+   "goal_side": 0,
+   "goal_tick": 604,
+   "release": 559,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 628,
+   "end": 709,
+   "goal_side": 0,
+   "goal_tick": 709,
+   "release": 628,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 738,
+   "end": 791,
+   "goal_side": 0,
+   "goal_tick": 791,
+   "release": 738,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 801,
+   "end": 850,
+   "goal_side": 0,
+   "goal_tick": 850,
+   "release": 801,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 874,
+   "end": 966,
+   "goal_side": 0,
+   "goal_tick": 966,
+   "release": 874,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1035,
+   "end": 1121,
+   "goal_side": 0,
+   "goal_tick": 1121,
+   "release": 1035,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1166,
+   "end": 1196,
+   "goal_side": 0,
+   "goal_tick": 1196,
+   "release": 1166,
+   "first_action_diff": -1
+  }
+ ],
+ "b_065ba3f17bb3-5970f0db8c0e-925031-1.txt": [
+  {
+   "policy": 0,
+   "start": 280,
+   "end": 310,
+   "goal_side": 1,
+   "goal_tick": 310,
+   "release": 280,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 338,
+   "end": 388,
+   "goal_side": 1,
+   "goal_tick": 388,
+   "release": 338,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 428,
+   "end": 436,
+   "goal_side": 1,
+   "goal_tick": 436,
+   "release": 428,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 469,
+   "end": 477,
+   "goal_side": 1,
+   "goal_tick": 477,
+   "release": 469,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 511,
+   "end": 542,
+   "goal_side": 1,
+   "goal_tick": 542,
+   "release": 511,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 583,
+   "end": 628,
+   "goal_side": 1,
+   "goal_tick": 628,
+   "release": 583,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 657,
+   "end": 709,
+   "goal_side": 1,
+   "goal_tick": 709,
+   "release": 657,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 739,
+   "end": 904,
+   "goal_side": 1,
+   "goal_tick": 904,
+   "release": 739,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 914,
+   "end": 953,
+   "goal_side": 1,
+   "goal_tick": 953,
+   "release": 914,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 988,
+   "end": 1027,
+   "goal_side": 1,
+   "goal_tick": 1027,
+   "release": 988,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1092,
+   "end": 1131,
+   "goal_side": 1,
+   "goal_tick": 1131,
+   "release": 1092,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1166,
+   "end": 1196,
+   "goal_side": 1,
+   "goal_tick": 1196,
+   "release": 1166,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 280,
+   "end": 310,
+   "goal_side": 1,
+   "goal_tick": 310,
+   "release": 280,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 338,
+   "end": 388,
+   "goal_side": 1,
+   "goal_tick": 388,
+   "release": 338,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 428,
+   "end": 436,
+   "goal_side": 1,
+   "goal_tick": 436,
+   "release": 428,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 469,
+   "end": 477,
+   "goal_side": 1,
+   "goal_tick": 477,
+   "release": 469,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 511,
+   "end": 542,
+   "goal_side": 1,
+   "goal_tick": 542,
+   "release": 511,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 583,
+   "end": 628,
+   "goal_side": 1,
+   "goal_tick": 628,
+   "release": 583,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 657,
+   "end": 709,
+   "goal_side": 1,
+   "goal_tick": 709,
+   "release": 657,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 739,
+   "end": 904,
+   "goal_side": 1,
+   "goal_tick": 904,
+   "release": 739,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 914,
+   "end": 953,
+   "goal_side": 1,
+   "goal_tick": 953,
+   "release": 914,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 988,
+   "end": 1027,
+   "goal_side": 1,
+   "goal_tick": 1027,
+   "release": 988,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1092,
+   "end": 1131,
+   "goal_side": 1,
+   "goal_tick": 1131,
+   "release": 1092,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1166,
+   "end": 1196,
+   "goal_side": 1,
+   "goal_tick": 1196,
+   "release": 1166,
+   "first_action_diff": -1
+  }
+ ],
+ "b_33c6296f5415-5970f0db8c0e-1171003498-0.txt": [
+  {
+   "policy": 0,
+   "start": 0,
+   "end": 44,
+   "goal_side": 0,
+   "goal_tick": 44,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 83,
+   "end": 176,
+   "goal_side": 0,
+   "goal_tick": 176,
+   "release": 83,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 239,
+   "end": 299,
+   "goal_side": 0,
+   "goal_tick": 299,
+   "release": 239,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 378,
+   "end": 422,
+   "goal_side": 0,
+   "goal_tick": 422,
+   "release": 378,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 454,
+   "end": 513,
+   "goal_side": 0,
+   "goal_tick": 513,
+   "release": 454,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 570,
+   "end": 578,
+   "goal_side": 0,
+   "goal_tick": 578,
+   "release": 570,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 603,
+   "end": 674,
+   "goal_side": 0,
+   "goal_tick": 674,
+   "release": 603,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 737,
+   "end": 784,
+   "goal_side": 0,
+   "goal_tick": 784,
+   "release": 737,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 820,
+   "end": 828,
+   "goal_side": 0,
+   "goal_tick": 828,
+   "release": 820,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 968,
+   "end": 1025,
+   "goal_side": 0,
+   "goal_tick": 1025,
+   "release": 968,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1059,
+   "end": 1147,
+   "goal_side": 0,
+   "goal_tick": 1147,
+   "release": 1059,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 0,
+   "end": 44,
+   "goal_side": 0,
+   "goal_tick": 44,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 83,
+   "end": 176,
+   "goal_side": 0,
+   "goal_tick": 176,
+   "release": 83,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 239,
+   "end": 299,
+   "goal_side": 0,
+   "goal_tick": 299,
+   "release": 239,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 378,
+   "end": 422,
+   "goal_side": 0,
+   "goal_tick": 422,
+   "release": 378,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 454,
+   "end": 513,
+   "goal_side": 0,
+   "goal_tick": 513,
+   "release": 454,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 570,
+   "end": 578,
+   "goal_side": 0,
+   "goal_tick": 578,
+   "release": 570,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 603,
+   "end": 674,
+   "goal_side": 0,
+   "goal_tick": 674,
+   "release": 603,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 737,
+   "end": 784,
+   "goal_side": 0,
+   "goal_tick": 784,
+   "release": 737,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 820,
+   "end": 828,
+   "goal_side": 0,
+   "goal_tick": 828,
+   "release": 820,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 968,
+   "end": 1025,
+   "goal_side": 0,
+   "goal_tick": 1025,
+   "release": 968,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1059,
+   "end": 1147,
+   "goal_side": 0,
+   "goal_tick": 1147,
+   "release": 1059,
+   "first_action_diff": -1
+  }
+ ],
+ "b_33c6296f5415-5970f0db8c0e-1171003498-1.txt": [
+  {
+   "policy": 0,
+   "start": 66,
+   "end": 134,
+   "goal_side": 0,
+   "goal_tick": 134,
+   "release": 66,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 135,
+   "end": 205,
+   "goal_side": 1,
+   "goal_tick": 205,
+   "release": 135,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 280,
+   "end": 336,
+   "goal_side": 1,
+   "goal_tick": 336,
+   "release": 280,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 400,
+   "end": 463,
+   "goal_side": 1,
+   "goal_tick": 463,
+   "release": 400,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 518,
+   "end": 526,
+   "goal_side": 1,
+   "goal_tick": 526,
+   "release": 518,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 560,
+   "end": 637,
+   "goal_side": 1,
+   "goal_tick": 637,
+   "release": 560,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 716,
+   "end": 789,
+   "goal_side": 1,
+   "goal_tick": 789,
+   "release": 716,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 825,
+   "end": 833,
+   "goal_side": 1,
+   "goal_tick": 833,
+   "release": 825,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 949,
+   "end": 997,
+   "goal_side": 1,
+   "goal_tick": 997,
+   "release": 949,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1028,
+   "end": 1070,
+   "goal_side": 1,
+   "goal_tick": 1070,
+   "release": 1028,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1108,
+   "end": 1173,
+   "goal_side": 1,
+   "goal_tick": 1173,
+   "release": 1108,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1199,
+   "end": 1200,
+   "goal_side": -1,
+   "goal_tick": -1,
+   "release": 1199,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 66,
+   "end": 134,
+   "goal_side": 0,
+   "goal_tick": 134,
+   "release": 66,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 135,
+   "end": 205,
+   "goal_side": 1,
+   "goal_tick": 205,
+   "release": 135,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 280,
+   "end": 336,
+   "goal_side": 1,
+   "goal_tick": 336,
+   "release": 280,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 400,
+   "end": 463,
+   "goal_side": 1,
+   "goal_tick": 463,
+   "release": 400,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 518,
+   "end": 526,
+   "goal_side": 1,
+   "goal_tick": 526,
+   "release": 518,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 560,
+   "end": 637,
+   "goal_side": 1,
+   "goal_tick": 637,
+   "release": 560,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 716,
+   "end": 789,
+   "goal_side": 1,
+   "goal_tick": 789,
+   "release": 716,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 825,
+   "end": 833,
+   "goal_side": 1,
+   "goal_tick": 833,
+   "release": 825,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 949,
+   "end": 997,
+   "goal_side": 1,
+   "goal_tick": 997,
+   "release": 949,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1028,
+   "end": 1070,
+   "goal_side": 1,
+   "goal_tick": 1070,
+   "release": 1028,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1108,
+   "end": 1173,
+   "goal_side": 1,
+   "goal_tick": 1173,
+   "release": 1108,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1199,
+   "end": 1200,
+   "goal_side": -1,
+   "goal_tick": -1,
+   "release": 1199,
+   "first_action_diff": -1
+  }
+ ],
+ "b_51294b768dd5-5970f0db8c0e-338623345-0.txt": [
+  {
+   "policy": 0,
+   "start": 0,
+   "end": 49,
+   "goal_side": 0,
+   "goal_tick": 49,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 89,
+   "end": 188,
+   "goal_side": 1,
+   "goal_tick": 188,
+   "release": 89,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 189,
+   "end": 243,
+   "goal_side": 0,
+   "goal_tick": 243,
+   "release": 189,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 280,
+   "end": 326,
+   "goal_side": 0,
+   "goal_tick": 326,
+   "release": 280,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 336,
+   "end": 414,
+   "goal_side": 0,
+   "goal_tick": 414,
+   "release": 336,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 457,
+   "end": 1200,
+   "goal_side": -1,
+   "goal_tick": -1,
+   "release": 457,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 0,
+   "end": 49,
+   "goal_side": 0,
+   "goal_tick": 49,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 89,
+   "end": 188,
+   "goal_side": 1,
+   "goal_tick": 188,
+   "release": 89,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 189,
+   "end": 243,
+   "goal_side": 0,
+   "goal_tick": 243,
+   "release": 189,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 280,
+   "end": 326,
+   "goal_side": 0,
+   "goal_tick": 326,
+   "release": 280,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 336,
+   "end": 414,
+   "goal_side": 0,
+   "goal_tick": 414,
+   "release": 336,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 457,
+   "end": 1200,
+   "goal_side": -1,
+   "goal_tick": -1,
+   "release": 457,
+   "first_action_diff": -1
+  }
+ ],
+ "b_51294b768dd5-5970f0db8c0e-338623345-1.txt": [
+  {
+   "policy": 0,
+   "start": 37,
+   "end": 1192,
+   "goal_side": 1,
+   "goal_tick": 1192,
+   "release": 37,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 37,
+   "end": 1192,
+   "goal_side": 1,
+   "goal_tick": 1192,
+   "release": 37,
+   "first_action_diff": -1
+  }
+ ],
+ "b_95e61454960e-5970f0db8c0e-415891139-0.txt": [
+  {
+   "policy": 0,
+   "start": 0,
+   "end": 44,
+   "goal_side": 1,
+   "goal_tick": 44,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 45,
+   "end": 77,
+   "goal_side": 1,
+   "goal_tick": 77,
+   "release": 45,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 78,
+   "end": 227,
+   "goal_side": 0,
+   "goal_tick": 227,
+   "release": 78,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 263,
+   "end": 271,
+   "goal_side": 0,
+   "goal_tick": 271,
+   "release": 263,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 316,
+   "end": 412,
+   "goal_side": 0,
+   "goal_tick": 412,
+   "release": 316,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 452,
+   "end": 543,
+   "goal_side": 0,
+   "goal_tick": 543,
+   "release": 452,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 584,
+   "end": 622,
+   "goal_side": 0,
+   "goal_tick": 622,
+   "release": 584,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 689,
+   "end": 872,
+   "goal_side": 0,
+   "goal_tick": 872,
+   "release": 689,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 912,
+   "end": 968,
+   "goal_side": 0,
+   "goal_tick": 968,
+   "release": 912,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1000,
+   "end": 1075,
+   "goal_side": 0,
+   "goal_tick": 1075,
+   "release": 1000,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1120,
+   "end": 1175,
+   "goal_side": 0,
+   "goal_tick": 1175,
+   "release": 1120,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 0,
+   "end": 44,
+   "goal_side": 1,
+   "goal_tick": 44,
+   "release": 2,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 45,
+   "end": 53,
+   "goal_side": 0,
+   "goal_tick": 53,
+   "release": 45,
+   "first_action_diff": 45
+  },
+  {
+   "policy": 1,
+   "start": 78,
+   "end": 124,
+   "goal_side": 0,
+   "goal_tick": 124,
+   "release": 78,
+   "first_action_diff": 78
+  },
+  {
+   "policy": 1,
+   "start": 263,
+   "end": 271,
+   "goal_side": 0,
+   "goal_tick": 271,
+   "release": 263,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 316,
+   "end": 412,
+   "goal_side": 0,
+   "goal_tick": 412,
+   "release": 316,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 452,
+   "end": 543,
+   "goal_side": 0,
+   "goal_tick": 543,
+   "release": 452,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 584,
+   "end": 622,
+   "goal_side": 0,
+   "goal_tick": 622,
+   "release": 584,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 689,
+   "end": 872,
+   "goal_side": 0,
+   "goal_tick": 872,
+   "release": 689,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 912,
+   "end": 968,
+   "goal_side": 0,
+   "goal_tick": 968,
+   "release": 912,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1000,
+   "end": 1075,
+   "goal_side": 0,
+   "goal_tick": 1075,
+   "release": 1000,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1120,
+   "end": 1175,
+   "goal_side": 0,
+   "goal_tick": 1175,
+   "release": 1120,
+   "first_action_diff": -1
+  }
+ ],
+ "b_95e61454960e-5970f0db8c0e-415891139-1.txt": [
+  {
+   "policy": 0,
+   "start": 32,
+   "end": 40,
+   "goal_side": 1,
+   "goal_tick": 40,
+   "release": 32,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 72,
+   "end": 111,
+   "goal_side": 1,
+   "goal_tick": 111,
+   "release": 72,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 158,
+   "end": 268,
+   "goal_side": 1,
+   "goal_tick": 268,
+   "release": 158,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 301,
+   "end": 360,
+   "goal_side": 1,
+   "goal_tick": 360,
+   "release": 301,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 394,
+   "end": 402,
+   "goal_side": 1,
+   "goal_tick": 402,
+   "release": 394,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 433,
+   "end": 480,
+   "goal_side": 1,
+   "goal_tick": 480,
+   "release": 433,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 525,
+   "end": 660,
+   "goal_side": 1,
+   "goal_tick": 660,
+   "release": 525,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 689,
+   "end": 743,
+   "goal_side": 1,
+   "goal_tick": 743,
+   "release": 689,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 773,
+   "end": 832,
+   "goal_side": 1,
+   "goal_tick": 832,
+   "release": 773,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 867,
+   "end": 947,
+   "goal_side": 1,
+   "goal_tick": 947,
+   "release": 867,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 981,
+   "end": 1052,
+   "goal_side": 1,
+   "goal_tick": 1052,
+   "release": 981,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 0,
+   "start": 1086,
+   "end": 1197,
+   "goal_side": 1,
+   "goal_tick": 1197,
+   "release": 1086,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 32,
+   "end": 40,
+   "goal_side": 1,
+   "goal_tick": 40,
+   "release": 32,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 72,
+   "end": 111,
+   "goal_side": 1,
+   "goal_tick": 111,
+   "release": 72,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 158,
+   "end": 268,
+   "goal_side": 1,
+   "goal_tick": 268,
+   "release": 158,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 301,
+   "end": 360,
+   "goal_side": 1,
+   "goal_tick": 360,
+   "release": 301,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 394,
+   "end": 402,
+   "goal_side": 1,
+   "goal_tick": 402,
+   "release": 394,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 433,
+   "end": 480,
+   "goal_side": 1,
+   "goal_tick": 480,
+   "release": 433,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 525,
+   "end": 660,
+   "goal_side": 1,
+   "goal_tick": 660,
+   "release": 525,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 689,
+   "end": 743,
+   "goal_side": 1,
+   "goal_tick": 743,
+   "release": 689,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 773,
+   "end": 832,
+   "goal_side": 1,
+   "goal_tick": 832,
+   "release": 773,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 867,
+   "end": 947,
+   "goal_side": 1,
+   "goal_tick": 947,
+   "release": 867,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 981,
+   "end": 1052,
+   "goal_side": 1,
+   "goal_tick": 1052,
+   "release": 981,
+   "first_action_diff": -1
+  },
+  {
+   "policy": 1,
+   "start": 1086,
+   "end": 1197,
+   "goal_side": 1,
+   "goal_tick": 1197,
+   "release": 1086,
+   "first_action_diff": -1
+  }
+ ]
+}

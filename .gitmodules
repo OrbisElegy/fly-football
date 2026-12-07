@@ -1,0 +1,4 @@
+[submodule "meow-ai-arena"]
+	path = meow-ai-arena
+	url = https://github.com/chen-006/meow-ai-arena.git
+	shallow = true

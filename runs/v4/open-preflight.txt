@@ -1,0 +1,2 @@
+[PASS] stadium_smoke_200 (seed=11011, steps=200): score=[3, 0] p50=0.3227ms p99=2.11111ms max=4.09884ms faults=0
+[PASS] stadium_mirror_200 (seed=17171, steps=200): score=[3, 0] p50=0.3486ms p99=2.00134ms max=3.45461ms faults=0

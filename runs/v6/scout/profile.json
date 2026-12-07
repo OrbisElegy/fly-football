@@ -1,0 +1,4111 @@
+{
+ "bot_id": "b_9c496a24e61c",
+ "game_id": "soccer_2v2",
+ "name": "果蝇",
+ "author_nick": "专注抖擞精神30年",
+ "github_login": "OrbisElegy",
+ "github_avatar_url": "https://avatars.githubusercontent.com/u/55265330?v=4",
+ "github_url": "https://github.com/OrbisElegy",
+ "is_official": false,
+ "official_group": null,
+ "official_meta": null,
+ "active_version_id": "v_ec45f966c4b6",
+ "rank": 23,
+ "total_ranked": 205,
+ "is_mine": false,
+ "char_key": null,
+ "based_on": null,
+ "public_play": false,
+ "rating": {
+  "rating": 1887.2,
+  "se": 36.7,
+  "ci95": [
+   1815.3,
+   1959.0
+  ],
+  "games_played": 134,
+  "wins": 55,
+  "draws": 31,
+  "losses": 48,
+  "p99_step_ms": 1.53,
+  "max_step_ms": 6.22
+ },
+ "history_record": null,
+ "overall_record": {
+  "games": 158,
+  "wins": 61,
+  "draws": 37,
+  "losses": 60,
+  "win_rate": 50.3
+ },
+ "archived_games": 0,
+ "benchmark_lines": [
+  {
+   "bot_id": "ai:soccer:astra",
+   "name": "第 13 期 · Astra（训练）",
+   "rating": 1669.7
+  },
+  {
+   "bot_id": "ai:soccer:ctl-astra",
+   "name": "第 13 期 · Astra（手写）",
+   "rating": 1583.7
+  },
+  {
+   "bot_id": "ai:soccer:ctl-neon",
+   "name": "第 13 期 · Neon（手写）",
+   "rating": 1323.0
+  },
+  {
+   "bot_id": "_official_mean",
+   "name": "官方 AI 均分",
+   "rating": 524.3
+  }
+ ],
+ "nearby_matrix": {
+  "game_id": "soccer_2v2",
+  "season_id": "s1",
+  "scope": "active_versions",
+  "focus_bot_id": "b_9c496a24e61c",
+  "entrants": [
+   {
+    "rank": 19,
+    "bot_id": "b_7633f6db4b17",
+    "version_id": "v_a02bf71ca4d2",
+    "version_no": 12,
+    "name": "GeminiTwins FC",
+    "is_official": false,
+    "official_group": null,
+    "avatar": "https://avatars.githubusercontent.com/u/297244393?v=4",
+    "author_nick": "沐酥咪",
+    "github_avatar_url": "https://avatars.githubusercontent.com/u/297244393?v=4",
+    "rating": 1909.7,
+    "se": 29.1
+   },
+   {
+    "rank": 20,
+    "bot_id": "b_c889bb7d1f2f",
+    "version_id": "v_90a07af5339b",
+    "version_no": 1,
+    "name": "Token is all you need",
+    "is_official": false,
+    "official_group": null,
+    "avatar": "https://avatars.githubusercontent.com/u/64946825?v=4",
+    "author_nick": "slzhta",
+    "github_avatar_url": "https://avatars.githubusercontent.com/u/64946825?v=4",
+    "rating": 1908.4,
+    "se": 24.9
+   },
+   {
+    "rank": 21,
+    "bot_id": "b_7f850e2c6ccb",
+    "version_id": "v_a95880a9959b",
+    "version_no": 10,
+    "name": "基米基米基米基米",
+    "is_official": false,
+    "official_group": null,
+    "avatar": "https://avatars.githubusercontent.com/u/36044108?v=4",
+    "author_nick": "我們需要更多的基米",
+    "github_avatar_url": "https://avatars.githubusercontent.com/u/36044108?v=4",
+    "rating": 1904.8,
+    "se": 26.2
+   },
+   {
+    "rank": 22,
+    "bot_id": "b_51294b768dd5",
+    "version_id": "v_717cb48c34c2",
+    "version_no": 3,
+    "name": "yfc7878的足球队",
+    "is_official": false,
+    "official_group": null,
+    "avatar": "https://avatars.githubusercontent.com/u/331179046?v=4",
+    "author_nick": "yfc7878",
+    "github_avatar_url": "https://avatars.githubusercontent.com/u/331179046?v=4",
+    "rating": 1887.2,
+    "se": 23.1
+   },
+   {
+    "rank": 23,
+    "bot_id": "b_9c496a24e61c",
+    "version_id": "v_ec45f966c4b6",
+    "version_no": 5,
+    "name": "果蝇",
+    "is_official": false,
+    "official_group": null,
+    "avatar": "https://avatars.githubusercontent.com/u/55265330?v=4",
+    "author_nick": "专注抖擞精神30年",
+    "github_avatar_url": "https://avatars.githubusercontent.com/u/55265330?v=4",
+    "rating": 1887.2,
+    "se": 36.7
+   },
+   {
+    "rank": 24,
+    "bot_id": "b_d958f2930699",
+    "version_id": "v_fcd8a0c2dc59",
+    "version_no": 4,
+    "name": "Wangzhonghan311的足球队",
+    "is_official": false,
+    "official_group": null,
+    "avatar": "https://avatars.githubusercontent.com/u/56447467?v=4",
+    "author_nick": "Wangzhonghan311",
+    "github_avatar_url": "https://avatars.githubusercontent.com/u/56447467?v=4",
+    "rating": 1884.5,
+    "se": 28.3
+   },
+   {
+    "rank": 25,
+    "bot_id": "b_e8591f1a63c6",
+    "version_id": "v_fdded6e7540a",
+    "version_no": 5,
+    "name": "霓虹猫猫天下第一",
+    "is_official": false,
+    "official_group": null,
+    "avatar": "https://avatars.githubusercontent.com/u/287298548?v=4",
+    "author_nick": "sooya7",
+    "github_avatar_url": "https://avatars.githubusercontent.com/u/287298548?v=4",
+    "rating": 1851.0,
+    "se": 32.4
+   },
+   {
+    "rank": 26,
+    "bot_id": "b_572a1acec52f",
+    "version_id": "v_1bd48ce56080",
+    "version_no": 5,
+    "name": "yogudamee",
+    "is_official": false,
+    "official_group": null,
+    "avatar": "https://avatars.githubusercontent.com/u/175235981?v=4",
+    "author_nick": "yogudamee",
+    "github_avatar_url": "https://avatars.githubusercontent.com/u/175235981?v=4",
+    "rating": 1844.3,
+    "se": 31.0
+   },
+   {
+    "rank": 27,
+    "bot_id": "b_40f8b9897658",
+    "version_id": "v_4b5abbd67ecd",
+    "version_no": 2,
+    "name": "Arietids CM S",
+    "is_official": false,
+    "official_group": null,
+    "avatar": "https://avatars.githubusercontent.com/u/69024461?v=4",
+    "author_nick": "ArietidsZ",
+    "github_avatar_url": "https://avatars.githubusercontent.com/u/69024461?v=4",
+    "rating": 1841.2,
+    "se": 23.2
+   }
+  ],
+  "cells": [
+   [
+    null,
+    {
+     "games": 12,
+     "wins": 4,
+     "draws": 3,
+     "losses": 5,
+     "win_rate": 45.8,
+     "source": "online"
+    },
+    {
+     "games": 12,
+     "wins": 4,
+     "draws": 8,
+     "losses": 0,
+     "win_rate": 66.7,
+     "source": "online"
+    },
+    {
+     "games": 12,
+     "wins": 8,
+     "draws": 2,
+     "losses": 2,
+     "win_rate": 75.0,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 3,
+     "draws": 0,
+     "losses": 1,
+     "win_rate": 75.0,
+     "source": "online"
+    },
+    {
+     "games": 12,
+     "wins": 7,
+     "draws": 4,
+     "losses": 1,
+     "win_rate": 75.0,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 2,
+     "draws": 0,
+     "losses": 2,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 1,
+     "draws": 1,
+     "losses": 4,
+     "win_rate": 25.0,
+     "source": "online"
+    },
+    {
+     "games": 12,
+     "wins": 6,
+     "draws": 2,
+     "losses": 4,
+     "win_rate": 58.3,
+     "source": "online"
+    }
+   ],
+   [
+    {
+     "games": 12,
+     "wins": 5,
+     "draws": 3,
+     "losses": 4,
+     "win_rate": 54.2,
+     "source": "online"
+    },
+    null,
+    {
+     "games": 30,
+     "wins": 8,
+     "draws": 4,
+     "losses": 18,
+     "win_rate": 33.3,
+     "source": "online"
+    },
+    {
+     "games": 28,
+     "wins": 12,
+     "draws": 9,
+     "losses": 7,
+     "win_rate": 58.9,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 1,
+     "draws": 2,
+     "losses": 1,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 14,
+     "wins": 7,
+     "draws": 5,
+     "losses": 2,
+     "win_rate": 67.9,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 4,
+     "draws": 2,
+     "losses": 0,
+     "win_rate": 83.3,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 3,
+     "draws": 0,
+     "losses": 3,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 30,
+     "wins": 18,
+     "draws": 5,
+     "losses": 7,
+     "win_rate": 68.3,
+     "source": "online"
+    }
+   ],
+   [
+    {
+     "games": 12,
+     "wins": 0,
+     "draws": 8,
+     "losses": 4,
+     "win_rate": 33.3,
+     "source": "online"
+    },
+    {
+     "games": 30,
+     "wins": 18,
+     "draws": 4,
+     "losses": 8,
+     "win_rate": 66.7,
+     "source": "online"
+    },
+    null,
+    {
+     "games": 22,
+     "wins": 1,
+     "draws": 17,
+     "losses": 4,
+     "win_rate": 43.2,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 0,
+     "draws": 1,
+     "losses": 3,
+     "win_rate": 12.5,
+     "source": "online"
+    },
+    {
+     "games": 12,
+     "wins": 3,
+     "draws": 7,
+     "losses": 2,
+     "win_rate": 54.2,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 0,
+     "draws": 0,
+     "losses": 6,
+     "win_rate": 0.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 5,
+     "draws": 0,
+     "losses": 1,
+     "win_rate": 83.3,
+     "source": "online"
+    },
+    {
+     "games": 12,
+     "wins": 6,
+     "draws": 2,
+     "losses": 4,
+     "win_rate": 58.3,
+     "source": "online"
+    }
+   ],
+   [
+    {
+     "games": 12,
+     "wins": 2,
+     "draws": 2,
+     "losses": 8,
+     "win_rate": 25.0,
+     "source": "online"
+    },
+    {
+     "games": 28,
+     "wins": 7,
+     "draws": 9,
+     "losses": 12,
+     "win_rate": 41.1,
+     "source": "online"
+    },
+    {
+     "games": 22,
+     "wins": 4,
+     "draws": 17,
+     "losses": 1,
+     "win_rate": 56.8,
+     "source": "online"
+    },
+    null,
+    {
+     "games": 4,
+     "wins": 2,
+     "draws": 2,
+     "losses": 0,
+     "win_rate": 75.0,
+     "source": "online"
+    },
+    {
+     "games": 14,
+     "wins": 4,
+     "draws": 3,
+     "losses": 7,
+     "win_rate": 39.3,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 5,
+     "draws": 0,
+     "losses": 1,
+     "win_rate": 83.3,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 1,
+     "draws": 4,
+     "losses": 1,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 26,
+     "wins": 10,
+     "draws": 11,
+     "losses": 5,
+     "win_rate": 59.6,
+     "source": "online"
+    }
+   ],
+   [
+    {
+     "games": 4,
+     "wins": 1,
+     "draws": 0,
+     "losses": 3,
+     "win_rate": 25.0,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 1,
+     "draws": 2,
+     "losses": 1,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 3,
+     "draws": 1,
+     "losses": 0,
+     "win_rate": 87.5,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 0,
+     "draws": 2,
+     "losses": 2,
+     "win_rate": 25.0,
+     "source": "online"
+    },
+    null,
+    {
+     "games": 4,
+     "wins": 2,
+     "draws": 1,
+     "losses": 1,
+     "win_rate": 62.5,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 3,
+     "draws": 0,
+     "losses": 1,
+     "win_rate": 75.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 4,
+     "draws": 0,
+     "losses": 2,
+     "win_rate": 66.7,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 1,
+     "draws": 0,
+     "losses": 3,
+     "win_rate": 25.0,
+     "source": "online"
+    }
+   ],
+   [
+    {
+     "games": 12,
+     "wins": 1,
+     "draws": 4,
+     "losses": 7,
+     "win_rate": 25.0,
+     "source": "online"
+    },
+    {
+     "games": 14,
+     "wins": 2,
+     "draws": 5,
+     "losses": 7,
+     "win_rate": 32.1,
+     "source": "online"
+    },
+    {
+     "games": 12,
+     "wins": 2,
+     "draws": 7,
+     "losses": 3,
+     "win_rate": 45.8,
+     "source": "online"
+    },
+    {
+     "games": 14,
+     "wins": 7,
+     "draws": 3,
+     "losses": 4,
+     "win_rate": 60.7,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 1,
+     "draws": 1,
+     "losses": 2,
+     "win_rate": 37.5,
+     "source": "online"
+    },
+    null,
+    {
+     "games": 4,
+     "wins": 1,
+     "draws": 2,
+     "losses": 1,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 2,
+     "draws": 2,
+     "losses": 2,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 8,
+     "wins": 6,
+     "draws": 0,
+     "losses": 2,
+     "win_rate": 75.0,
+     "source": "online"
+    }
+   ],
+   [
+    {
+     "games": 4,
+     "wins": 2,
+     "draws": 0,
+     "losses": 2,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 0,
+     "draws": 2,
+     "losses": 4,
+     "win_rate": 16.7,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 6,
+     "draws": 0,
+     "losses": 0,
+     "win_rate": 100.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 1,
+     "draws": 0,
+     "losses": 5,
+     "win_rate": 16.7,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 1,
+     "draws": 0,
+     "losses": 3,
+     "win_rate": 25.0,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 1,
+     "draws": 2,
+     "losses": 1,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    null,
+    {
+     "games": 6,
+     "wins": 2,
+     "draws": 0,
+     "losses": 4,
+     "win_rate": 33.3,
+     "source": "online"
+    },
+    {
+     "games": 8,
+     "wins": 1,
+     "draws": 2,
+     "losses": 5,
+     "win_rate": 25.0,
+     "source": "online"
+    }
+   ],
+   [
+    {
+     "games": 6,
+     "wins": 4,
+     "draws": 1,
+     "losses": 1,
+     "win_rate": 75.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 3,
+     "draws": 0,
+     "losses": 3,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 1,
+     "draws": 0,
+     "losses": 5,
+     "win_rate": 16.7,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 1,
+     "draws": 4,
+     "losses": 1,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 2,
+     "draws": 0,
+     "losses": 4,
+     "win_rate": 33.3,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 2,
+     "draws": 2,
+     "losses": 2,
+     "win_rate": 50.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 4,
+     "draws": 0,
+     "losses": 2,
+     "win_rate": 66.7,
+     "source": "online"
+    },
+    null,
+    {
+     "games": 6,
+     "wins": 4,
+     "draws": 1,
+     "losses": 1,
+     "win_rate": 75.0,
+     "source": "online"
+    }
+   ],
+   [
+    {
+     "games": 12,
+     "wins": 4,
+     "draws": 2,
+     "losses": 6,
+     "win_rate": 41.7,
+     "source": "online"
+    },
+    {
+     "games": 30,
+     "wins": 7,
+     "draws": 5,
+     "losses": 18,
+     "win_rate": 31.7,
+     "source": "online"
+    },
+    {
+     "games": 12,
+     "wins": 4,
+     "draws": 2,
+     "losses": 6,
+     "win_rate": 41.7,
+     "source": "online"
+    },
+    {
+     "games": 26,
+     "wins": 5,
+     "draws": 11,
+     "losses": 10,
+     "win_rate": 40.4,
+     "source": "online"
+    },
+    {
+     "games": 4,
+     "wins": 3,
+     "draws": 0,
+     "losses": 1,
+     "win_rate": 75.0,
+     "source": "online"
+    },
+    {
+     "games": 8,
+     "wins": 2,
+     "draws": 0,
+     "losses": 6,
+     "win_rate": 25.0,
+     "source": "online"
+    },
+    {
+     "games": 8,
+     "wins": 5,
+     "draws": 2,
+     "losses": 1,
+     "win_rate": 75.0,
+     "source": "online"
+    },
+    {
+     "games": 6,
+     "wins": 1,
+     "draws": 1,
+     "losses": 4,
+     "win_rate": 25.0,
+     "source": "online"
+    },
+    null
+   ]
+  ]
+ },
+ "versions": [
+  {
+   "version_id": "v_ec45f966c4b6",
+   "version_no": 5,
+   "lang": "cpp17",
+   "state": "active",
+   "source_bytes": null,
+   "games_played": 158,
+   "archived_games": 0,
+   "rating": 1887.2,
+   "se": 36.7,
+   "note": "",
+   "created_at": 1796649944,
+   "activated_at": 1796649954
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "version_no": 4,
+   "lang": "cpp17",
+   "state": "superseded",
+   "source_bytes": null,
+   "games_played": 302,
+   "archived_games": 0,
+   "rating": 1910.8,
+   "se": 30.4,
+   "note": "",
+   "created_at": 1796644033,
+   "activated_at": 1796644039
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "version_no": 3,
+   "lang": "cpp17",
+   "state": "superseded",
+   "source_bytes": null,
+   "games_played": 342,
+   "archived_games": 0,
+   "rating": 1833.1,
+   "se": 27.1,
+   "note": "",
+   "created_at": 1796638541,
+   "activated_at": 1796638546
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "version_no": 2,
+   "lang": "cpp17",
+   "state": "superseded",
+   "source_bytes": null,
+   "games_played": 380,
+   "archived_games": 0,
+   "rating": 597.8,
+   "se": 21.4,
+   "note": "",
+   "created_at": 1796635820,
+   "activated_at": 1796635821
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "version_no": 1,
+   "lang": "cpp17",
+   "state": "superseded",
+   "source_bytes": null,
+   "games_played": 270,
+   "archived_games": 0,
+   "rating": 607.3,
+   "se": 24.0,
+   "note": "",
+   "created_at": 1796631165,
+   "activated_at": 1796631166
+  }
+ ],
+ "rating_snapshots": [
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 1300.6,
+   "se": 348.0,
+   "ci95": [
+    618.5,
+    1982.6
+   ],
+   "games_played": 6,
+   "ts": 1796631182
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 815.7,
+   "se": 231.4,
+   "ci95": [
+    362.2,
+    1269.3
+   ],
+   "games_played": 12,
+   "ts": 1796631242
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 486.9,
+   "se": 130.8,
+   "ci95": [
+    230.5,
+    743.3
+   ],
+   "games_played": 20,
+   "ts": 1796631303
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 636.2,
+   "se": 83.6,
+   "ci95": [
+    472.3,
+    800.0
+   ],
+   "games_played": 32,
+   "ts": 1796631363
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 663.4,
+   "se": 76.4,
+   "ci95": [
+    513.6,
+    813.1
+   ],
+   "games_played": 36,
+   "ts": 1796631424
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 618.7,
+   "se": 65.4,
+   "ci95": [
+    490.5,
+    747.0
+   ],
+   "games_played": 44,
+   "ts": 1796631484
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 622.2,
+   "se": 59.8,
+   "ci95": [
+    504.9,
+    739.5
+   ],
+   "games_played": 50,
+   "ts": 1796631545
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 609.0,
+   "se": 52.0,
+   "ci95": [
+    507.2,
+    710.9
+   ],
+   "games_played": 62,
+   "ts": 1796631605
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 622.8,
+   "se": 50.1,
+   "ci95": [
+    524.6,
+    721.0
+   ],
+   "games_played": 66,
+   "ts": 1796631666
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 634.5,
+   "se": 48.4,
+   "ci95": [
+    539.7,
+    729.3
+   ],
+   "games_played": 70,
+   "ts": 1796631787
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 635.7,
+   "se": 46.9,
+   "ci95": [
+    543.8,
+    727.6
+   ],
+   "games_played": 74,
+   "ts": 1796631908
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 643.5,
+   "se": 45.6,
+   "ci95": [
+    554.1,
+    733.0
+   ],
+   "games_played": 78,
+   "ts": 1796631968
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 656.7,
+   "se": 43.3,
+   "ci95": [
+    571.8,
+    741.6
+   ],
+   "games_played": 86,
+   "ts": 1796632029
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 654.9,
+   "se": 41.9,
+   "ci95": [
+    572.8,
+    737.0
+   ],
+   "games_played": 90,
+   "ts": 1796632150
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 667.2,
+   "se": 41.7,
+   "ci95": [
+    585.5,
+    749.0
+   ],
+   "games_played": 92,
+   "ts": 1796632089
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 646.4,
+   "se": 40.7,
+   "ci95": [
+    566.7,
+    726.1
+   ],
+   "games_played": 94,
+   "ts": 1796632601
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 642.1,
+   "se": 39.7,
+   "ci95": [
+    564.2,
+    720.0
+   ],
+   "games_played": 98,
+   "ts": 1796632661
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 629.6,
+   "se": 38.3,
+   "ci95": [
+    554.5,
+    704.7
+   ],
+   "games_played": 104,
+   "ts": 1796632782
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 632.1,
+   "se": 37.3,
+   "ci95": [
+    558.9,
+    705.2
+   ],
+   "games_played": 110,
+   "ts": 1796632903
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 628.6,
+   "se": 36.4,
+   "ci95": [
+    557.2,
+    700.1
+   ],
+   "games_played": 116,
+   "ts": 1796633024
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 628.5,
+   "se": 35.4,
+   "ci95": [
+    559.0,
+    697.9
+   ],
+   "games_played": 122,
+   "ts": 1796633084
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 610.8,
+   "se": 34.5,
+   "ci95": [
+    543.1,
+    678.4
+   ],
+   "games_played": 128,
+   "ts": 1796633145
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 620.4,
+   "se": 33.1,
+   "ci95": [
+    555.5,
+    685.3
+   ],
+   "games_played": 138,
+   "ts": 1796633266
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 620.7,
+   "se": 31.7,
+   "ci95": [
+    558.6,
+    682.8
+   ],
+   "games_played": 150,
+   "ts": 1796633387
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 628.7,
+   "se": 30.8,
+   "ci95": [
+    568.3,
+    689.2
+   ],
+   "games_played": 158,
+   "ts": 1796633507
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 615.1,
+   "se": 30.2,
+   "ci95": [
+    555.9,
+    674.4
+   ],
+   "games_played": 164,
+   "ts": 1796633568
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 609.7,
+   "se": 29.4,
+   "ci95": [
+    552.0,
+    667.4
+   ],
+   "games_played": 172,
+   "ts": 1796633689
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 624.2,
+   "se": 28.8,
+   "ci95": [
+    567.9,
+    680.6
+   ],
+   "games_played": 180,
+   "ts": 1796633931
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 617.9,
+   "se": 27.8,
+   "ci95": [
+    563.4,
+    672.3
+   ],
+   "games_played": 192,
+   "ts": 1796634517
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 615.8,
+   "se": 27.0,
+   "ci95": [
+    562.8,
+    668.8
+   ],
+   "games_played": 202,
+   "ts": 1796634638
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 604.2,
+   "se": 26.9,
+   "ci95": [
+    551.4,
+    656.9
+   ],
+   "games_played": 202,
+   "ts": 1796634759
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 598.8,
+   "se": 26.3,
+   "ci95": [
+    547.3,
+    650.4
+   ],
+   "games_played": 212,
+   "ts": 1796635061
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 609.0,
+   "se": 25.5,
+   "ci95": [
+    558.9,
+    659.0
+   ],
+   "games_played": 226,
+   "ts": 1796635303
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 601.0,
+   "se": 24.8,
+   "ci95": [
+    552.5,
+    649.6
+   ],
+   "games_played": 240,
+   "ts": 1796635545
+  },
+  {
+   "version_id": "v_107f56d86651",
+   "rating": 603.0,
+   "se": 24.2,
+   "ci95": [
+    555.7,
+    650.4
+   ],
+   "games_played": 252,
+   "ts": 1796635726
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 1304.7,
+   "se": 348.8,
+   "ci95": [
+    621.0,
+    1988.4
+   ],
+   "games_played": 14,
+   "ts": 1796635847
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 1005.6,
+   "se": 112.3,
+   "ci95": [
+    785.5,
+    1225.7
+   ],
+   "games_played": 30,
+   "ts": 1796635908
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 757.9,
+   "se": 77.4,
+   "ci95": [
+    606.1,
+    909.7
+   ],
+   "games_played": 52,
+   "ts": 1796635968
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 762.7,
+   "se": 60.7,
+   "ci95": [
+    643.8,
+    881.7
+   ],
+   "games_played": 70,
+   "ts": 1796636029
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 754.4,
+   "se": 51.0,
+   "ci95": [
+    654.3,
+    854.4
+   ],
+   "games_played": 86,
+   "ts": 1796636089
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 718.8,
+   "se": 44.1,
+   "ci95": [
+    632.4,
+    805.3
+   ],
+   "games_played": 108,
+   "ts": 1796636150
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 708.4,
+   "se": 41.6,
+   "ci95": [
+    626.8,
+    790.1
+   ],
+   "games_played": 118,
+   "ts": 1796636210
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 647.6,
+   "se": 39.0,
+   "ci95": [
+    571.1,
+    724.1
+   ],
+   "games_played": 138,
+   "ts": 1796636270
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 657.2,
+   "se": 36.8,
+   "ci95": [
+    585.1,
+    729.3
+   ],
+   "games_played": 148,
+   "ts": 1796636331
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 642.6,
+   "se": 33.4,
+   "ci95": [
+    577.1,
+    708.0
+   ],
+   "games_played": 172,
+   "ts": 1796636391
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 632.0,
+   "se": 32.6,
+   "ci95": [
+    568.1,
+    695.8
+   ],
+   "games_played": 180,
+   "ts": 1796636452
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 606.3,
+   "se": 30.4,
+   "ci95": [
+    546.8,
+    665.9
+   ],
+   "games_played": 204,
+   "ts": 1796636512
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 609.4,
+   "se": 27.9,
+   "ci95": [
+    554.8,
+    664.1
+   ],
+   "games_played": 232,
+   "ts": 1796636633
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 601.1,
+   "se": 27.7,
+   "ci95": [
+    546.8,
+    655.4
+   ],
+   "games_played": 236,
+   "ts": 1796636693
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 601.9,
+   "se": 26.5,
+   "ci95": [
+    549.9,
+    653.9
+   ],
+   "games_played": 250,
+   "ts": 1796636875
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 593.7,
+   "se": 26.5,
+   "ci95": [
+    541.7,
+    645.7
+   ],
+   "games_played": 254,
+   "ts": 1796636754
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 603.5,
+   "se": 25.6,
+   "ci95": [
+    553.3,
+    653.8
+   ],
+   "games_played": 264,
+   "ts": 1796636935
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 601.4,
+   "se": 24.2,
+   "ci95": [
+    554.0,
+    648.9
+   ],
+   "games_played": 290,
+   "ts": 1796637056
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 599.8,
+   "se": 23.4,
+   "ci95": [
+    554.0,
+    645.6
+   ],
+   "games_played": 308,
+   "ts": 1796637177
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 590.8,
+   "se": 22.9,
+   "ci95": [
+    546.0,
+    635.6
+   ],
+   "games_played": 322,
+   "ts": 1796637358
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 586.9,
+   "se": 22.2,
+   "ci95": [
+    543.4,
+    630.4
+   ],
+   "games_played": 340,
+   "ts": 1796637479
+  },
+  {
+   "version_id": "v_a73705a00809",
+   "rating": 597.4,
+   "se": 21.8,
+   "ci95": [
+    554.7,
+    640.1
+   ],
+   "games_played": 352,
+   "ts": 1796638084
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1321.6,
+   "se": 332.6,
+   "ci95": [
+    669.7,
+    1973.5
+   ],
+   "games_played": 8,
+   "ts": 1796638567
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1796.1,
+   "se": 182.3,
+   "ci95": [
+    1438.8,
+    2153.3
+   ],
+   "games_played": 22,
+   "ts": 1796638628
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1914.2,
+   "se": 72.8,
+   "ci95": [
+    1771.6,
+    2056.9
+   ],
+   "games_played": 48,
+   "ts": 1796638688
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1886.4,
+   "se": 58.1,
+   "ci95": [
+    1772.6,
+    2000.2
+   ],
+   "games_played": 62,
+   "ts": 1796638749
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1859.4,
+   "se": 44.9,
+   "ci95": [
+    1771.5,
+    1947.3
+   ],
+   "games_played": 92,
+   "ts": 1796638809
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1861.5,
+   "se": 40.4,
+   "ci95": [
+    1782.4,
+    1940.6
+   ],
+   "games_played": 112,
+   "ts": 1796638870
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1852.2,
+   "se": 37.7,
+   "ci95": [
+    1778.3,
+    1926.2
+   ],
+   "games_played": 128,
+   "ts": 1796638930
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1840.5,
+   "se": 34.8,
+   "ci95": [
+    1772.3,
+    1908.7
+   ],
+   "games_played": 152,
+   "ts": 1796638990
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1844.1,
+   "se": 33.6,
+   "ci95": [
+    1778.2,
+    1910.0
+   ],
+   "games_played": 162,
+   "ts": 1796639051
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1838.3,
+   "se": 32.0,
+   "ci95": [
+    1775.5,
+    1901.0
+   ],
+   "games_played": 182,
+   "ts": 1796639111
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1834.8,
+   "se": 30.9,
+   "ci95": [
+    1774.3,
+    1895.3
+   ],
+   "games_played": 198,
+   "ts": 1796639232
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1834.3,
+   "se": 30.2,
+   "ci95": [
+    1775.1,
+    1893.4
+   ],
+   "games_played": 210,
+   "ts": 1796639413
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1825.1,
+   "se": 29.5,
+   "ci95": [
+    1767.2,
+    1883.0
+   ],
+   "games_played": 220,
+   "ts": 1796639776
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1835.2,
+   "se": 28.8,
+   "ci95": [
+    1778.8,
+    1891.7
+   ],
+   "games_played": 234,
+   "ts": 1796640078
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1831.2,
+   "se": 28.2,
+   "ci95": [
+    1775.8,
+    1886.5
+   ],
+   "games_played": 246,
+   "ts": 1796640380
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1839.2,
+   "se": 27.7,
+   "ci95": [
+    1785.0,
+    1893.4
+   ],
+   "games_played": 260,
+   "ts": 1796640622
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1858.0,
+   "se": 27.2,
+   "ci95": [
+    1804.7,
+    1911.4
+   ],
+   "games_played": 276,
+   "ts": 1796641529
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1838.4,
+   "se": 27.0,
+   "ci95": [
+    1785.5,
+    1891.2
+   ],
+   "games_played": 278,
+   "ts": 1796641106
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1836.9,
+   "se": 27.2,
+   "ci95": [
+    1783.6,
+    1890.2
+   ],
+   "games_played": 280,
+   "ts": 1796642195
+  },
+  {
+   "version_id": "v_5b4f433f37da",
+   "rating": 1849.9,
+   "se": 27.1,
+   "ci95": [
+    1796.8,
+    1902.9
+   ],
+   "games_played": 282,
+   "ts": 1796641832
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1330.7,
+   "se": 349.8,
+   "ci95": [
+    645.1,
+    2016.2
+   ],
+   "games_played": 14,
+   "ts": 1796644069
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1655.1,
+   "se": 121.6,
+   "ci95": [
+    1416.7,
+    1893.5
+   ],
+   "games_played": 28,
+   "ts": 1796644130
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1760.5,
+   "se": 82.9,
+   "ci95": [
+    1598.1,
+    1922.9
+   ],
+   "games_played": 42,
+   "ts": 1796644190
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1793.2,
+   "se": 64.9,
+   "ci95": [
+    1666.0,
+    1920.5
+   ],
+   "games_played": 56,
+   "ts": 1796644251
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1817.6,
+   "se": 57.9,
+   "ci95": [
+    1704.2,
+    1931.0
+   ],
+   "games_played": 64,
+   "ts": 1796644311
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1813.8,
+   "se": 53.0,
+   "ci95": [
+    1709.9,
+    1917.6
+   ],
+   "games_played": 72,
+   "ts": 1796644372
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1819.2,
+   "se": 50.4,
+   "ci95": [
+    1720.5,
+    1918.0
+   ],
+   "games_played": 78,
+   "ts": 1796644432
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1823.5,
+   "se": 47.1,
+   "ci95": [
+    1731.2,
+    1915.9
+   ],
+   "games_played": 88,
+   "ts": 1796644553
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1847.2,
+   "se": 45.8,
+   "ci95": [
+    1757.4,
+    1937.0
+   ],
+   "games_played": 94,
+   "ts": 1796644613
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1836.2,
+   "se": 44.4,
+   "ci95": [
+    1749.2,
+    1923.3
+   ],
+   "games_played": 98,
+   "ts": 1796644674
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1844.0,
+   "se": 43.5,
+   "ci95": [
+    1758.7,
+    1929.3
+   ],
+   "games_played": 102,
+   "ts": 1796644734
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1829.5,
+   "se": 42.3,
+   "ci95": [
+    1746.6,
+    1912.4
+   ],
+   "games_played": 106,
+   "ts": 1796644855
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1838.8,
+   "se": 41.6,
+   "ci95": [
+    1757.3,
+    1920.3
+   ],
+   "games_played": 110,
+   "ts": 1796644916
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1846.3,
+   "se": 40.5,
+   "ci95": [
+    1766.9,
+    1925.7
+   ],
+   "games_played": 116,
+   "ts": 1796645037
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1849.2,
+   "se": 39.1,
+   "ci95": [
+    1772.5,
+    1925.8
+   ],
+   "games_played": 124,
+   "ts": 1796645158
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1873.4,
+   "se": 38.0,
+   "ci95": [
+    1798.8,
+    1948.0
+   ],
+   "games_played": 134,
+   "ts": 1796645279
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1873.8,
+   "se": 36.8,
+   "ci95": [
+    1801.6,
+    1946.0
+   ],
+   "games_played": 142,
+   "ts": 1796645401
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1882.7,
+   "se": 36.4,
+   "ci95": [
+    1811.3,
+    1954.1
+   ],
+   "games_played": 146,
+   "ts": 1796645461
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1894.1,
+   "se": 35.6,
+   "ci95": [
+    1824.3,
+    1964.0
+   ],
+   "games_played": 154,
+   "ts": 1796645643
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1895.8,
+   "se": 34.7,
+   "ci95": [
+    1827.8,
+    1963.9
+   ],
+   "games_played": 162,
+   "ts": 1796646309
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1904.3,
+   "se": 34.6,
+   "ci95": [
+    1836.4,
+    1972.1
+   ],
+   "games_played": 164,
+   "ts": 1796646188
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1897.3,
+   "se": 33.0,
+   "ci95": [
+    1832.6,
+    1962.0
+   ],
+   "games_played": 184,
+   "ts": 1796646491
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1904.7,
+   "se": 31.9,
+   "ci95": [
+    1842.2,
+    1967.2
+   ],
+   "games_played": 202,
+   "ts": 1796646612
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1920.7,
+   "se": 31.4,
+   "ci95": [
+    1859.0,
+    1982.3
+   ],
+   "games_played": 214,
+   "ts": 1796646793
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1909.8,
+   "se": 31.2,
+   "ci95": [
+    1848.6,
+    1970.9
+   ],
+   "games_played": 216,
+   "ts": 1796646733
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1920.0,
+   "se": 31.4,
+   "ci95": [
+    1858.4,
+    1981.6
+   ],
+   "games_played": 216,
+   "ts": 1796647035
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1911.2,
+   "se": 31.2,
+   "ci95": [
+    1849.9,
+    1972.4
+   ],
+   "games_played": 218,
+   "ts": 1796646975
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1928.2,
+   "se": 31.3,
+   "ci95": [
+    1866.9,
+    1989.5
+   ],
+   "games_played": 220,
+   "ts": 1796647640
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1918.7,
+   "se": 30.9,
+   "ci95": [
+    1858.2,
+    1979.2
+   ],
+   "games_played": 226,
+   "ts": 1796647822
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1916.5,
+   "se": 31.2,
+   "ci95": [
+    1855.4,
+    1977.7
+   ],
+   "games_played": 228,
+   "ts": 1796649274
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1902.2,
+   "se": 30.8,
+   "ci95": [
+    1841.8,
+    1962.6
+   ],
+   "games_played": 230,
+   "ts": 1796648366
+  },
+  {
+   "version_id": "v_0c335a398f25",
+   "rating": 1909.9,
+   "se": 30.5,
+   "ci95": [
+    1850.1,
+    1969.7
+   ],
+   "games_played": 240,
+   "ts": 1796649879
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1327.8,
+   "se": 349.0,
+   "ci95": [
+    643.8,
+    2011.8
+   ],
+   "games_played": 4,
+   "ts": 1796650000
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1772.8,
+   "se": 256.1,
+   "ci95": [
+    1270.8,
+    2274.9
+   ],
+   "games_played": 10,
+   "ts": 1796650061
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1788.3,
+   "se": 172.1,
+   "ci95": [
+    1451.1,
+    2125.6
+   ],
+   "games_played": 14,
+   "ts": 1796650121
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1896.5,
+   "se": 135.2,
+   "ci95": [
+    1631.6,
+    2161.5
+   ],
+   "games_played": 18,
+   "ts": 1796650182
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1918.5,
+   "se": 110.4,
+   "ci95": [
+    1702.2,
+    2134.9
+   ],
+   "games_played": 22,
+   "ts": 1796650242
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1847.7,
+   "se": 73.1,
+   "ci95": [
+    1704.4,
+    1990.9
+   ],
+   "games_played": 38,
+   "ts": 1796650303
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1879.2,
+   "se": 67.2,
+   "ci95": [
+    1747.5,
+    2010.9
+   ],
+   "games_played": 42,
+   "ts": 1796650363
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1893.5,
+   "se": 63.4,
+   "ci95": [
+    1769.3,
+    2017.7
+   ],
+   "games_played": 46,
+   "ts": 1796650424
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1911.1,
+   "se": 59.4,
+   "ci95": [
+    1794.8,
+    2027.5
+   ],
+   "games_played": 52,
+   "ts": 1796650484
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1925.4,
+   "se": 55.9,
+   "ci95": [
+    1815.7,
+    2035.0
+   ],
+   "games_played": 58,
+   "ts": 1796650545
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1919.3,
+   "se": 54.1,
+   "ci95": [
+    1813.3,
+    2025.3
+   ],
+   "games_played": 62,
+   "ts": 1796650605
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1910.0,
+   "se": 51.6,
+   "ci95": [
+    1808.8,
+    2011.2
+   ],
+   "games_played": 68,
+   "ts": 1796650727
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1910.0,
+   "se": 49.9,
+   "ci95": [
+    1812.2,
+    2007.8
+   ],
+   "games_played": 72,
+   "ts": 1796650848
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1912.0,
+   "se": 48.7,
+   "ci95": [
+    1816.5,
+    2007.4
+   ],
+   "games_played": 76,
+   "ts": 1796651029
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1906.4,
+   "se": 47.8,
+   "ci95": [
+    1812.6,
+    2000.2
+   ],
+   "games_played": 80,
+   "ts": 1796651090
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1896.1,
+   "se": 47.3,
+   "ci95": [
+    1803.3,
+    1988.8
+   ],
+   "games_played": 82,
+   "ts": 1796651150
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1914.5,
+   "se": 46.8,
+   "ci95": [
+    1822.7,
+    2006.3
+   ],
+   "games_played": 82,
+   "ts": 1796651271
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1911.4,
+   "se": 45.7,
+   "ci95": [
+    1821.8,
+    2001.0
+   ],
+   "games_played": 86,
+   "ts": 1796651332
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1907.8,
+   "se": 44.6,
+   "ci95": [
+    1820.3,
+    1995.2
+   ],
+   "games_played": 90,
+   "ts": 1796651453
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1897.6,
+   "se": 43.9,
+   "ci95": [
+    1811.5,
+    1983.7
+   ],
+   "games_played": 92,
+   "ts": 1796651634
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1896.2,
+   "se": 43.0,
+   "ci95": [
+    1811.8,
+    1980.5
+   ],
+   "games_played": 96,
+   "ts": 1796651876
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1881.4,
+   "se": 42.7,
+   "ci95": [
+    1797.8,
+    1965.0
+   ],
+   "games_played": 98,
+   "ts": 1796651997
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1881.2,
+   "se": 41.9,
+   "ci95": [
+    1799.1,
+    1963.2
+   ],
+   "games_played": 102,
+   "ts": 1796652058
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1872.6,
+   "se": 41.1,
+   "ci95": [
+    1791.9,
+    1953.2
+   ],
+   "games_played": 104,
+   "ts": 1796652179
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1874.7,
+   "se": 40.1,
+   "ci95": [
+    1796.0,
+    1953.3
+   ],
+   "games_played": 110,
+   "ts": 1796652239
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1867.5,
+   "se": 39.2,
+   "ci95": [
+    1790.7,
+    1944.3
+   ],
+   "games_played": 116,
+   "ts": 1796652360
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1891.4,
+   "se": 38.0,
+   "ci95": [
+    1816.8,
+    1965.9
+   ],
+   "games_played": 124,
+   "ts": 1796652542
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1891.5,
+   "se": 37.3,
+   "ci95": [
+    1818.3,
+    1964.7
+   ],
+   "games_played": 130,
+   "ts": 1796652724
+  },
+  {
+   "version_id": "v_ec45f966c4b6",
+   "rating": 1887.2,
+   "se": 36.7,
+   "ci95": [
+    1815.3,
+    1959.0
+   ],
+   "games_played": 136,
+   "ts": 1796652845
+  }
+ ],
+ "record_vs": {
+  "players": {
+   "games": 132,
+   "wins": 53,
+   "draws": 31,
+   "losses": 48,
+   "win_rate": 51.9
+  },
+  "official": {
+   "games": 2,
+   "wins": 2,
+   "draws": 0,
+   "losses": 0,
+   "win_rate": 100.0
+  }
+ },
+ "opponent_breakdown": [
+  {
+   "opp_bot_id": "b_262ff161443b",
+   "opp_name": "6.3大人神力,您是一点网络不用啊",
+   "opp_is_official": false,
+   "wins": 0,
+   "draws": 1,
+   "losses": 3,
+   "games": 4,
+   "win_rate": 12.5
+  },
+  {
+   "opp_bot_id": "b_4d50efb35a29",
+   "opp_name": "织梦星穹队",
+   "opp_is_official": false,
+   "wins": 1,
+   "draws": 2,
+   "losses": 1,
+   "games": 4,
+   "win_rate": 50.0
+  },
+  {
+   "opp_bot_id": "b_564fe3ef10b1",
+   "opp_name": "renellis-dev",
+   "opp_is_official": false,
+   "wins": 1,
+   "draws": 1,
+   "losses": 2,
+   "games": 4,
+   "win_rate": 37.5
+  },
+  {
+   "opp_bot_id": "b_bc20ec70d6cc",
+   "opp_name": "就算是神也杀给你看",
+   "opp_is_official": false,
+   "wins": 1,
+   "draws": 1,
+   "losses": 2,
+   "games": 4,
+   "win_rate": 37.5
+  },
+  {
+   "opp_bot_id": "b_0e32b087fb6b",
+   "opp_name": "laile",
+   "opp_is_official": false,
+   "wins": 0,
+   "draws": 1,
+   "losses": 1,
+   "games": 2,
+   "win_rate": 25.0
+  },
+  {
+   "opp_bot_id": "b_213db2ab320c",
+   "opp_name": "Phase",
+   "opp_is_official": false,
+   "wins": 1,
+   "draws": 0,
+   "losses": 1,
+   "games": 2,
+   "win_rate": 50.0
+  },
+  {
+   "opp_bot_id": "b_d5cf01a3b007",
+   "opp_name": "Sariabell的足球队",
+   "opp_is_official": false,
+   "wins": 0,
+   "draws": 0,
+   "losses": 2,
+   "games": 2,
+   "win_rate": 0.0
+  },
+  {
+   "opp_bot_id": "b_f193e7caa68f",
+   "opp_name": "T-splines",
+   "opp_is_official": false,
+   "wins": 2,
+   "draws": 0,
+   "losses": 0,
+   "games": 2,
+   "win_rate": 100.0
+  }
+ ],
+ "opponent_breakdown_total": 8,
+ "current_version_head_to_head": [
+  {
+   "opp_bot_id": "b_d8b7c58318b7",
+   "opp_version_id": "v_0bb946c1d92a",
+   "opp_version_no": 3,
+   "opp_name": "帶著氖貓闖天下",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 30,
+   "opp_rating": 1822.5,
+   "opp_se": 27.3,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/265020713?v=4",
+   "opp_author_nick": "luered970904-dev",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/265020713?v=4",
+   "games": 6,
+   "wins": 3,
+   "draws": 1,
+   "losses": 2,
+   "win_rate": 58.3,
+   "expected_win_rate": 59.2
+  },
+  {
+   "opp_bot_id": "b_572a1acec52f",
+   "opp_version_id": "v_1bd48ce56080",
+   "opp_version_no": 5,
+   "opp_name": "yogudamee",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 26,
+   "opp_rating": 1844.3,
+   "opp_se": 31.0,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/175235981?v=4",
+   "opp_author_nick": "yogudamee",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/175235981?v=4",
+   "games": 6,
+   "wins": 4,
+   "draws": 0,
+   "losses": 2,
+   "win_rate": 66.7,
+   "expected_win_rate": 56.1
+  },
+  {
+   "opp_bot_id": "b_e39d7192140c",
+   "opp_version_id": "v_37aae6c8529c",
+   "opp_version_no": 8,
+   "opp_name": "MegumiSFC",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 15,
+   "opp_rating": 1933.2,
+   "opp_se": 31.7,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/358009580?v=4",
+   "opp_author_nick": "MegumiBot",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/358009580?v=4",
+   "games": 6,
+   "wins": 1,
+   "draws": 2,
+   "losses": 3,
+   "win_rate": 33.3,
+   "expected_win_rate": 43.4
+  },
+  {
+   "opp_bot_id": "b_252104564cb9",
+   "opp_version_id": "v_b109fcf8b3ef",
+   "opp_version_no": 14,
+   "opp_name": "opus5.5-high",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 28,
+   "opp_rating": 1832.4,
+   "opp_se": 26.6,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/285980630?v=4",
+   "opp_author_nick": "yvesooi09",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/285980630?v=4",
+   "games": 6,
+   "wins": 2,
+   "draws": 2,
+   "losses": 2,
+   "win_rate": 50.0,
+   "expected_win_rate": 57.8
+  },
+  {
+   "opp_bot_id": "b_8342a92ee55b",
+   "opp_version_id": "v_04fb55a20f15",
+   "opp_version_no": 21,
+   "opp_name": "JohnBrown2022",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 11,
+   "opp_rating": 1960.0,
+   "opp_se": 33.6,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/92580794?v=4",
+   "opp_author_nick": "陪练",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/92580794?v=4",
+   "games": 4,
+   "wins": 0,
+   "draws": 3,
+   "losses": 1,
+   "win_rate": 37.5,
+   "expected_win_rate": 39.7
+  },
+  {
+   "opp_bot_id": "b_cace5a829126",
+   "opp_version_id": "v_051fc2f9410a",
+   "opp_version_no": 6,
+   "opp_name": "727",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 18,
+   "opp_rating": 1915.7,
+   "opp_se": 35.9,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/293901026?v=4",
+   "opp_author_nick": "Subitto",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/293901026?v=4",
+   "games": 4,
+   "wins": 0,
+   "draws": 1,
+   "losses": 3,
+   "win_rate": 12.5,
+   "expected_win_rate": 45.9
+  },
+  {
+   "opp_bot_id": "b_763abc4a7ad3",
+   "opp_version_id": "v_3ea2a92defda",
+   "opp_version_no": 17,
+   "opp_name": "D8.7-遛狗流",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 17,
+   "opp_rating": 1918.5,
+   "opp_se": 23.9,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/134282975?v=4",
+   "opp_author_nick": "T1",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/134282975?v=4",
+   "games": 4,
+   "wins": 1,
+   "draws": 3,
+   "losses": 0,
+   "win_rate": 62.5,
+   "expected_win_rate": 45.5
+  },
+  {
+   "opp_bot_id": "b_40f8b9897658",
+   "opp_version_id": "v_4b5abbd67ecd",
+   "opp_version_no": 2,
+   "opp_name": "Arietids CM S",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 27,
+   "opp_rating": 1841.2,
+   "opp_se": 23.2,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/69024461?v=4",
+   "opp_author_nick": "ArietidsZ",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/69024461?v=4",
+   "games": 4,
+   "wins": 1,
+   "draws": 0,
+   "losses": 3,
+   "win_rate": 25.0,
+   "expected_win_rate": 56.6
+  },
+  {
+   "opp_bot_id": "b_9a17862174f4",
+   "opp_version_id": "v_5df339ca3569",
+   "opp_version_no": 16,
+   "opp_name": "zimiaonei的neon xhigh的足球队",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 14,
+   "opp_rating": 1937.1,
+   "opp_se": 38.9,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/77187766?v=4",
+   "opp_author_nick": "zimiao",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/77187766?v=4",
+   "games": 4,
+   "wins": 2,
+   "draws": 2,
+   "losses": 0,
+   "win_rate": 75.0,
+   "expected_win_rate": 42.9
+  },
+  {
+   "opp_bot_id": "b_51294b768dd5",
+   "opp_version_id": "v_717cb48c34c2",
+   "opp_version_no": 3,
+   "opp_name": "yfc7878的足球队",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 22,
+   "opp_rating": 1887.2,
+   "opp_se": 23.1,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/331179046?v=4",
+   "opp_author_nick": "yfc7878",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/331179046?v=4",
+   "games": 4,
+   "wins": 0,
+   "draws": 2,
+   "losses": 2,
+   "win_rate": 25.0,
+   "expected_win_rate": 50.0
+  },
+  {
+   "opp_bot_id": "b_4b41dcdf6312",
+   "opp_version_id": "v_7a0d104c93ab",
+   "opp_version_no": 12,
+   "opp_name": "Huiluan",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 9,
+   "opp_rating": 1975.1,
+   "opp_se": 39.9,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/93564445?v=4",
+   "opp_author_nick": "ysyydsysyyds",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/93564445?v=4",
+   "games": 4,
+   "wins": 0,
+   "draws": 2,
+   "losses": 2,
+   "win_rate": 25.0,
+   "expected_win_rate": 37.6
+  },
+  {
+   "opp_bot_id": "b_95e61454960e",
+   "opp_version_id": "v_7cd6016b481a",
+   "opp_version_no": 5,
+   "opp_name": "Lite0812的足球队",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 31,
+   "opp_rating": 1816.9,
+   "opp_se": 21.2,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/244362229?v=4",
+   "opp_author_nick": "Lite0812",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/244362229?v=4",
+   "games": 4,
+   "wins": 3,
+   "draws": 0,
+   "losses": 1,
+   "win_rate": 75.0,
+   "expected_win_rate": 60.0
+  },
+  {
+   "opp_bot_id": "b_c889bb7d1f2f",
+   "opp_version_id": "v_90a07af5339b",
+   "opp_version_no": 1,
+   "opp_name": "Token is all you need",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 20,
+   "opp_rating": 1908.4,
+   "opp_se": 24.9,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/64946825?v=4",
+   "opp_author_nick": "slzhta",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/64946825?v=4",
+   "games": 4,
+   "wins": 1,
+   "draws": 2,
+   "losses": 1,
+   "win_rate": 50.0,
+   "expected_win_rate": 47.0
+  },
+  {
+   "opp_bot_id": "b_7633f6db4b17",
+   "opp_version_id": "v_a02bf71ca4d2",
+   "opp_version_no": 12,
+   "opp_name": "GeminiTwins FC",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 19,
+   "opp_rating": 1909.7,
+   "opp_se": 29.1,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/297244393?v=4",
+   "opp_author_nick": "沐酥咪",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/297244393?v=4",
+   "games": 4,
+   "wins": 1,
+   "draws": 0,
+   "losses": 3,
+   "win_rate": 25.0,
+   "expected_win_rate": 46.8
+  },
+  {
+   "opp_bot_id": "b_7f850e2c6ccb",
+   "opp_version_id": "v_a95880a9959b",
+   "opp_version_no": 10,
+   "opp_name": "基米基米基米基米",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 21,
+   "opp_rating": 1904.8,
+   "opp_se": 26.2,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/36044108?v=4",
+   "opp_author_nick": "我們需要更多的基米",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/36044108?v=4",
+   "games": 4,
+   "wins": 3,
+   "draws": 1,
+   "losses": 0,
+   "win_rate": 87.5,
+   "expected_win_rate": 47.5
+  },
+  {
+   "opp_bot_id": "b_8c113e0f45dd",
+   "opp_version_id": "v_ae5c9bc8c65a",
+   "opp_version_no": 4,
+   "opp_name": "Astra守门员",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 36,
+   "opp_rating": 1799.3,
+   "opp_se": 35.5,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/75244601?v=4",
+   "opp_author_nick": "xiaoyu-x1",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/75244601?v=4",
+   "games": 4,
+   "wins": 2,
+   "draws": 0,
+   "losses": 2,
+   "win_rate": 50.0,
+   "expected_win_rate": 62.4
+  },
+  {
+   "opp_bot_id": "b_e90b5dd35d5f",
+   "opp_version_id": "v_c3c61b97f174",
+   "opp_version_no": 7,
+   "opp_name": "Ruidus8",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 32,
+   "opp_rating": 1809.6,
+   "opp_se": 30.8,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/362681808?v=4",
+   "opp_author_nick": "Ruidus8",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/362681808?v=4",
+   "games": 4,
+   "wins": 2,
+   "draws": 1,
+   "losses": 1,
+   "win_rate": 62.5,
+   "expected_win_rate": 61.0
+  },
+  {
+   "opp_bot_id": "b_a32020b05776",
+   "opp_version_id": "v_dd3ee2298340",
+   "opp_version_no": 5,
+   "opp_name": "被当成狗遛的感觉好爽汪",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 16,
+   "opp_rating": 1926.9,
+   "opp_se": 22.3,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/166982232?v=4",
+   "opp_author_nick": "NF_Elvis",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/166982232?v=4",
+   "games": 4,
+   "wins": 1,
+   "draws": 3,
+   "losses": 0,
+   "win_rate": 62.5,
+   "expected_win_rate": 44.3
+  },
+  {
+   "opp_bot_id": "b_be4359adb44f",
+   "opp_version_id": "v_e536ceda4e1d",
+   "opp_version_no": 9,
+   "opp_name": "Sun的足球队",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 33,
+   "opp_rating": 1804.6,
+   "opp_se": 25.2,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/38909807?v=4",
+   "opp_author_nick": "Sun",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/38909807?v=4",
+   "games": 4,
+   "wins": 4,
+   "draws": 0,
+   "losses": 0,
+   "win_rate": 100.0,
+   "expected_win_rate": 61.7
+  },
+  {
+   "opp_bot_id": "b_cb1bc805ae09",
+   "opp_version_id": "v_efbf4ec5798c",
+   "opp_version_no": 8,
+   "opp_name": "6.3astra",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 13,
+   "opp_rating": 1942.3,
+   "opp_se": 24.6,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/245800481?v=4",
+   "opp_author_nick": "AnctyEnly453",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/245800481?v=4",
+   "games": 4,
+   "wins": 2,
+   "draws": 1,
+   "losses": 1,
+   "win_rate": 62.5,
+   "expected_win_rate": 42.1
+  },
+  {
+   "opp_bot_id": "b_71433a36699b",
+   "opp_version_id": "v_f83706e76b0b",
+   "opp_version_no": 2,
+   "opp_name": "豆包不是区",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 12,
+   "opp_rating": 1953.8,
+   "opp_se": 22.3,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/59919547?v=4",
+   "opp_author_nick": "豆包不是区",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/59919547?v=4",
+   "games": 4,
+   "wins": 0,
+   "draws": 1,
+   "losses": 3,
+   "win_rate": 12.5,
+   "expected_win_rate": 40.5
+  },
+  {
+   "opp_bot_id": "b_d958f2930699",
+   "opp_version_id": "v_fcd8a0c2dc59",
+   "opp_version_no": 4,
+   "opp_name": "Wangzhonghan311的足球队",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 24,
+   "opp_rating": 1884.5,
+   "opp_se": 28.3,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/56447467?v=4",
+   "opp_author_nick": "Wangzhonghan311",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/56447467?v=4",
+   "games": 4,
+   "wins": 2,
+   "draws": 1,
+   "losses": 1,
+   "win_rate": 62.5,
+   "expected_win_rate": 50.4
+  },
+  {
+   "opp_bot_id": "b_e8591f1a63c6",
+   "opp_version_id": "v_fdded6e7540a",
+   "opp_version_no": 5,
+   "opp_name": "霓虹猫猫天下第一",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 25,
+   "opp_rating": 1851.0,
+   "opp_se": 32.4,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/287298548?v=4",
+   "opp_author_nick": "sooya7",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/287298548?v=4",
+   "games": 4,
+   "wins": 3,
+   "draws": 0,
+   "losses": 1,
+   "win_rate": 75.0,
+   "expected_win_rate": 55.2
+  },
+  {
+   "opp_bot_id": "ai:soccer:ep8-team6",
+   "opp_version_id": "v:official:soccer:ep8-team6",
+   "opp_version_no": 1,
+   "opp_name": "第 8 集 · DeepSeek×Haiku",
+   "opp_is_official": true,
+   "opp_official_group": "ep8",
+   "opp_rank": 184,
+   "opp_rating": 92.9,
+   "opp_se": 11.1,
+   "opp_avatar": "/img/avatars/DeepSeek.webp",
+   "opp_author_nick": "官方 AI",
+   "opp_github_avatar_url": null,
+   "games": 2,
+   "wins": 2,
+   "draws": 0,
+   "losses": 0,
+   "win_rate": 100.0,
+   "expected_win_rate": 100.0
+  },
+  {
+   "opp_bot_id": "b_4c559e88ca13",
+   "opp_version_id": "v_2a11a9beecfc",
+   "opp_version_no": 5,
+   "opp_name": "低调的黑客",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 3,
+   "opp_rating": 2124.0,
+   "opp_se": 24.1,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/188903344?v=4",
+   "opp_author_nick": "clawd-kaozi",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/188903344?v=4",
+   "games": 2,
+   "wins": 0,
+   "draws": 0,
+   "losses": 2,
+   "win_rate": 0.0,
+   "expected_win_rate": 20.4
+  },
+  {
+   "opp_bot_id": "b_afb5c65e7440",
+   "opp_version_id": "v_3ad993826800",
+   "opp_version_no": 8,
+   "opp_name": "启发式是对的?",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 7,
+   "opp_rating": 2047.2,
+   "opp_se": 27.3,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/52388513?v=4",
+   "opp_author_nick": "YizhiJiao",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/52388513?v=4",
+   "games": 2,
+   "wins": 1,
+   "draws": 0,
+   "losses": 1,
+   "win_rate": 50.0,
+   "expected_win_rate": 28.5
+  },
+  {
+   "opp_bot_id": "b_0e32b087fb6b",
+   "opp_version_id": "v_3f9d80458849",
+   "opp_version_no": 3,
+   "opp_name": "laile",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 8,
+   "opp_rating": 2014.1,
+   "opp_se": 48.0,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/313212155?v=4",
+   "opp_author_nick": "ashchiam",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/313212155?v=4",
+   "games": 2,
+   "wins": 0,
+   "draws": 0,
+   "losses": 2,
+   "win_rate": 0.0,
+   "expected_win_rate": 32.5
+  },
+  {
+   "opp_bot_id": "b_b8d870007124",
+   "opp_version_id": "v_6cfe5adf1816",
+   "opp_version_no": 41,
+   "opp_name": "老实RL,很枯燥吧",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 10,
+   "opp_rating": 1965.5,
+   "opp_se": 38.2,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/226848228?v=4",
+   "opp_author_nick": "老实RL,很枯燥吧",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/226848228?v=4",
+   "games": 2,
+   "wins": 0,
+   "draws": 0,
+   "losses": 2,
+   "win_rate": 0.0,
+   "expected_win_rate": 38.9
+  },
+  {
+   "opp_bot_id": "b_9cb51a5a463b",
+   "opp_version_id": "v_6e5edf1c202e",
+   "opp_version_no": 6,
+   "opp_name": "重生之我在国足吃海参",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 107,
+   "opp_rating": 1391.2,
+   "opp_se": 34.8,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/77829043?v=4",
+   "opp_author_nick": "yifgu",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/77829043?v=4",
+   "games": 2,
+   "wins": 2,
+   "draws": 0,
+   "losses": 0,
+   "win_rate": 100.0,
+   "expected_win_rate": 94.6
+  },
+  {
+   "opp_bot_id": "b_065ba3f17bb3",
+   "opp_version_id": "v_76b346b56a52",
+   "opp_version_no": 10,
+   "opp_name": "PRTS",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 5,
+   "opp_rating": 2081.0,
+   "opp_se": 27.3,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/61944203?v=4",
+   "opp_author_nick": "PRTS",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/61944203?v=4",
+   "games": 2,
+   "wins": 0,
+   "draws": 1,
+   "losses": 1,
+   "win_rate": 25.0,
+   "expected_win_rate": 24.7
+  },
+  {
+   "opp_bot_id": "b_d22ea8585060",
+   "opp_version_id": "v_82171ae86add",
+   "opp_version_no": 1,
+   "opp_name": "肥波6-rollwood的足球队",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 40,
+   "opp_rating": 1776.5,
+   "opp_se": 35.4,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/247189041?v=4",
+   "opp_author_nick": "肥波6-rollwood",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/247189041?v=4",
+   "games": 2,
+   "wins": 1,
+   "draws": 0,
+   "losses": 1,
+   "win_rate": 50.0,
+   "expected_win_rate": 65.4
+  },
+  {
+   "opp_bot_id": "b_4629e826dce4",
+   "opp_version_id": "v_8924a000e0ac",
+   "opp_version_no": 13,
+   "opp_name": "弱陪练",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 2,
+   "opp_rating": 2158.2,
+   "opp_se": 28.0,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/104993499?v=4",
+   "opp_author_nick": "HaharryrY",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/104993499?v=4",
+   "games": 2,
+   "wins": 0,
+   "draws": 0,
+   "losses": 2,
+   "win_rate": 0.0,
+   "expected_win_rate": 17.4
+  },
+  {
+   "opp_bot_id": "b_519e587cdc24",
+   "opp_version_id": "v_b7430c6f48f5",
+   "opp_version_no": 4,
+   "opp_name": "fable5.3",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 37,
+   "opp_rating": 1799.0,
+   "opp_se": 27.4,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/259328821?v=4",
+   "opp_author_nick": "Lucifer121383",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/259328821?v=4",
+   "games": 2,
+   "wins": 1,
+   "draws": 1,
+   "losses": 0,
+   "win_rate": 75.0,
+   "expected_win_rate": 62.4
+  },
+  {
+   "opp_bot_id": "b_cc6d07a796b7",
+   "opp_version_id": "v_be345c191ba5",
+   "opp_version_no": 9,
+   "opp_name": "老吴!",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 116,
+   "opp_rating": 1308.0,
+   "opp_se": 17.4,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/270073192?v=4",
+   "opp_author_nick": "叽里咕噜",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/270073192?v=4",
+   "games": 2,
+   "wins": 2,
+   "draws": 0,
+   "losses": 0,
+   "win_rate": 100.0,
+   "expected_win_rate": 96.6
+  },
+  {
+   "opp_bot_id": "b_17fa8adda062",
+   "opp_version_id": "v_c850fc481ab3",
+   "opp_version_no": 15,
+   "opp_name": "van-zxc",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 38,
+   "opp_rating": 1793.6,
+   "opp_se": 35.1,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/140184735?v=4",
+   "opp_author_nick": "van-zxc",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/140184735?v=4",
+   "games": 2,
+   "wins": 1,
+   "draws": 1,
+   "losses": 0,
+   "win_rate": 75.0,
+   "expected_win_rate": 63.2
+  },
+  {
+   "opp_bot_id": "b_d5cf01a3b007",
+   "opp_version_id": "v_cebf7ad20b66",
+   "opp_version_no": 6,
+   "opp_name": "Sariabell的足球队",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 4,
+   "opp_rating": 2082.9,
+   "opp_se": 45.1,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/13956832?v=4",
+   "opp_author_nick": "Sariabell",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/13956832?v=4",
+   "games": 2,
+   "wins": 0,
+   "draws": 0,
+   "losses": 2,
+   "win_rate": 0.0,
+   "expected_win_rate": 24.5
+  },
+  {
+   "opp_bot_id": "b_42aff10bf0d4",
+   "opp_version_id": "v_d928d208af3e",
+   "opp_version_no": 20,
+   "opp_name": "NotTheCommissar",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 113,
+   "opp_rating": 1341.6,
+   "opp_se": 24.6,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/360607317?v=4",
+   "opp_author_nick": "NotTheCommissar",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/360607317?v=4",
+   "games": 2,
+   "wins": 2,
+   "draws": 0,
+   "losses": 0,
+   "win_rate": 100.0,
+   "expected_win_rate": 95.9
+  },
+  {
+   "opp_bot_id": "b_9854310ca058",
+   "opp_version_id": "v_e0941914272c",
+   "opp_version_no": 8,
+   "opp_name": "xiaokuanye",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 39,
+   "opp_rating": 1788.9,
+   "opp_se": 28.1,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/62132047?v=4",
+   "opp_author_nick": "xiaokuanye",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/62132047?v=4",
+   "games": 2,
+   "wins": 1,
+   "draws": 0,
+   "losses": 1,
+   "win_rate": 50.0,
+   "expected_win_rate": 63.8
+  },
+  {
+   "opp_bot_id": "b_43981b48ad17",
+   "opp_version_id": "v_e559651bbcf7",
+   "opp_version_no": 2,
+   "opp_name": "Valkyrie",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 34,
+   "opp_rating": 1802.5,
+   "opp_se": 27.9,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/97577928?v=4",
+   "opp_author_nick": "Episode9X",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/97577928?v=4",
+   "games": 2,
+   "wins": 2,
+   "draws": 0,
+   "losses": 0,
+   "win_rate": 100.0,
+   "expected_win_rate": 62.0
+  },
+  {
+   "opp_bot_id": "b_8f459704d07e",
+   "opp_version_id": "v_e9078d703115",
+   "opp_version_no": 1,
+   "opp_name": "serendipityco的足球队",
+   "opp_is_official": false,
+   "opp_official_group": null,
+   "opp_rank": 195,
+   "opp_rating": -623.1,
+   "opp_se": 41.6,
+   "opp_avatar": "https://avatars.githubusercontent.com/u/257440125?v=4",
+   "opp_author_nick": "serendipityco",
+   "opp_github_avatar_url": "https://avatars.githubusercontent.com/u/257440125?v=4",
+   "games": 2,
+   "wins": 2,
+   "draws": 0,
+   "losses": 0,
+   "win_rate": 100.0,
+   "expected_win_rate": 100.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "m_7330e439682a5ef0",
+   "pair_id": "pair_c4cbf0aadea6806c",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 265064122,
+   "steps": 1200,
+   "seat": 0,
+   "score": 0.0,
+   "score_goals": [
+    12,
+    15
+   ],
+   "match_score": [
+    12,
+    15
+   ],
+   "opp_bot_id": "b_e39d7192140c",
+   "opp_name": "MegumiSFC",
+   "opp_is_official": false,
+   "max_step_ms": 6.22,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_7330e439682a5ef0.txt.gz",
+   "created_at": 1796652836
+  },
+  {
+   "match_id": "m_5858c4acc9573aaa",
+   "pair_id": "pair_c4cbf0aadea6806c",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 265064122,
+   "steps": 1200,
+   "seat": 1,
+   "score": 0.0,
+   "score_goals": [
+    12,
+    14
+   ],
+   "match_score": [
+    14,
+    12
+   ],
+   "opp_bot_id": "b_e39d7192140c",
+   "opp_name": "MegumiSFC",
+   "opp_is_official": false,
+   "max_step_ms": 1.59,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_5858c4acc9573aaa.txt.gz",
+   "created_at": 1796652836
+  },
+  {
+   "match_id": "m_d40a76d8d09b6e01",
+   "pair_id": "pair_1af76b7d98608a06",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 302129887,
+   "steps": 1200,
+   "seat": 0,
+   "score": 0.5,
+   "score_goals": [
+    1,
+    1
+   ],
+   "match_score": [
+    1,
+    1
+   ],
+   "opp_bot_id": "b_763abc4a7ad3",
+   "opp_name": "D8.7-遛狗流",
+   "opp_is_official": false,
+   "max_step_ms": 1.45,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_d40a76d8d09b6e01.txt.gz",
+   "created_at": 1796652797
+  },
+  {
+   "match_id": "m_3a047496e44752fa",
+   "pair_id": "pair_1af76b7d98608a06",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 302129887,
+   "steps": 1200,
+   "seat": 1,
+   "score": 0.5,
+   "score_goals": [
+    0,
+    0
+   ],
+   "match_score": [
+    0,
+    0
+   ],
+   "opp_bot_id": "b_763abc4a7ad3",
+   "opp_name": "D8.7-遛狗流",
+   "opp_is_official": false,
+   "max_step_ms": 0.39,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_3a047496e44752fa.txt.gz",
+   "created_at": 1796652797
+  },
+  {
+   "match_id": "m_d8b4e442f5e719e1",
+   "pair_id": "pair_7d8de54ffc111f08",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1787511094,
+   "steps": 1200,
+   "seat": 1,
+   "score": 1.0,
+   "score_goals": [
+    13,
+    12
+   ],
+   "match_score": [
+    12,
+    13
+   ],
+   "opp_bot_id": "b_e39d7192140c",
+   "opp_name": "MegumiSFC",
+   "opp_is_official": false,
+   "max_step_ms": 1.77,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_d8b4e442f5e719e1.txt.gz",
+   "created_at": 1796652751
+  },
+  {
+   "match_id": "m_76751fc53b225f39",
+   "pair_id": "pair_7d8de54ffc111f08",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1787511094,
+   "steps": 1200,
+   "seat": 0,
+   "score": 0.0,
+   "score_goals": [
+    12,
+    13
+   ],
+   "match_score": [
+    12,
+    13
+   ],
+   "opp_bot_id": "b_e39d7192140c",
+   "opp_name": "MegumiSFC",
+   "opp_is_official": false,
+   "max_step_ms": 1.7,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_76751fc53b225f39.txt.gz",
+   "created_at": 1796652751
+  },
+  {
+   "match_id": "m_ce4867dbd4dd6c3b",
+   "pair_id": "pair_50c329426411b160",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1426896248,
+   "steps": 1200,
+   "seat": 1,
+   "score": 0.0,
+   "score_goals": [
+    16,
+    17
+   ],
+   "match_score": [
+    17,
+    16
+   ],
+   "opp_bot_id": "b_d8b7c58318b7",
+   "opp_name": "帶著氖貓闖天下",
+   "opp_is_official": false,
+   "max_step_ms": 1.61,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_ce4867dbd4dd6c3b.txt.gz",
+   "created_at": 1796652701
+  },
+  {
+   "match_id": "m_15f5ace90598fc66",
+   "pair_id": "pair_50c329426411b160",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1426896248,
+   "steps": 1200,
+   "seat": 0,
+   "score": 1.0,
+   "score_goals": [
+    1,
+    0
+   ],
+   "match_score": [
+    1,
+    0
+   ],
+   "opp_bot_id": "b_d8b7c58318b7",
+   "opp_name": "帶著氖貓闖天下",
+   "opp_is_official": false,
+   "max_step_ms": 1.06,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_15f5ace90598fc66.txt.gz",
+   "created_at": 1796652701
+  },
+  {
+   "match_id": "m_d099d6caf5a79822",
+   "pair_id": "pair_7c1b9d0c75d58290",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 33303567,
+   "steps": 1200,
+   "seat": 1,
+   "score": 0.0,
+   "score_goals": [
+    16,
+    17
+   ],
+   "match_score": [
+    17,
+    16
+   ],
+   "opp_bot_id": "b_71433a36699b",
+   "opp_name": "豆包不是区",
+   "opp_is_official": false,
+   "max_step_ms": 1.62,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_d099d6caf5a79822.txt.gz",
+   "created_at": 1796652687
+  },
+  {
+   "match_id": "m_12b88667ac024268",
+   "pair_id": "pair_7c1b9d0c75d58290",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 33303567,
+   "steps": 1200,
+   "seat": 0,
+   "score": 0.0,
+   "score_goals": [
+    9,
+    11
+   ],
+   "match_score": [
+    9,
+    11
+   ],
+   "opp_bot_id": "b_71433a36699b",
+   "opp_name": "豆包不是区",
+   "opp_is_official": false,
+   "max_step_ms": 1.64,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_12b88667ac024268.txt.gz",
+   "created_at": 1796652687
+  },
+  {
+   "match_id": "m_9e8e0e13e274547f",
+   "pair_id": "pair_a32b209fa4674e02",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1458320365,
+   "steps": 1200,
+   "seat": 1,
+   "score": 0.0,
+   "score_goals": [
+    4,
+    5
+   ],
+   "match_score": [
+    5,
+    4
+   ],
+   "opp_bot_id": "b_252104564cb9",
+   "opp_name": "opus5.5-high",
+   "opp_is_official": false,
+   "max_step_ms": 1.57,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_9e8e0e13e274547f.txt.gz",
+   "created_at": 1796652622
+  },
+  {
+   "match_id": "m_0566a377d7f1ca2b",
+   "pair_id": "pair_a32b209fa4674e02",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1458320365,
+   "steps": 1200,
+   "seat": 0,
+   "score": 1.0,
+   "score_goals": [
+    9,
+    7
+   ],
+   "match_score": [
+    9,
+    7
+   ],
+   "opp_bot_id": "b_252104564cb9",
+   "opp_name": "opus5.5-high",
+   "opp_is_official": false,
+   "max_step_ms": 1.61,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_0566a377d7f1ca2b.txt.gz",
+   "created_at": 1796652622
+  },
+  {
+   "match_id": "m_ce1710682775dda0",
+   "pair_id": "pair_13f2a7858edc0ad3",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 209088634,
+   "steps": 1200,
+   "seat": 1,
+   "score": 1.0,
+   "score_goals": [
+    2,
+    1
+   ],
+   "match_score": [
+    1,
+    2
+   ],
+   "opp_bot_id": "b_572a1acec52f",
+   "opp_name": "yogudamee",
+   "opp_is_official": false,
+   "max_step_ms": 1.02,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_ce1710682775dda0.txt.gz",
+   "created_at": 1796652616
+  },
+  {
+   "match_id": "m_bbe5e9e7800d2eb3",
+   "pair_id": "pair_13f2a7858edc0ad3",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 209088634,
+   "steps": 1200,
+   "seat": 0,
+   "score": 1.0,
+   "score_goals": [
+    9,
+    8
+   ],
+   "match_score": [
+    9,
+    8
+   ],
+   "opp_bot_id": "b_572a1acec52f",
+   "opp_name": "yogudamee",
+   "opp_is_official": false,
+   "max_step_ms": 1.65,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_bbe5e9e7800d2eb3.txt.gz",
+   "created_at": 1796652616
+  },
+  {
+   "match_id": "m_8d3fe23bcca35293",
+   "pair_id": "pair_e7785bcbfade5a59",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 536820803,
+   "steps": 1200,
+   "seat": 0,
+   "score": 0.5,
+   "score_goals": [
+    1,
+    1
+   ],
+   "match_score": [
+    1,
+    1
+   ],
+   "opp_bot_id": "b_8342a92ee55b",
+   "opp_name": "JohnBrown2022",
+   "opp_is_official": false,
+   "max_step_ms": 1.64,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_8d3fe23bcca35293.txt.gz",
+   "created_at": 1796652591
+  },
+  {
+   "match_id": "m_14455373802c8e56",
+   "pair_id": "pair_e7785bcbfade5a59",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 536820803,
+   "steps": 1200,
+   "seat": 1,
+   "score": 0.5,
+   "score_goals": [
+    0,
+    0
+   ],
+   "match_score": [
+    0,
+    0
+   ],
+   "opp_bot_id": "b_8342a92ee55b",
+   "opp_name": "JohnBrown2022",
+   "opp_is_official": false,
+   "max_step_ms": 0.42,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_14455373802c8e56.txt.gz",
+   "created_at": 1796652591
+  },
+  {
+   "match_id": "m_2eba0ca1c1d51e46",
+   "pair_id": "pair_96f204560d813acd",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1790874065,
+   "steps": 1200,
+   "seat": 1,
+   "score": 1.0,
+   "score_goals": [
+    12,
+    10
+   ],
+   "match_score": [
+    10,
+    12
+   ],
+   "opp_bot_id": "b_7f850e2c6ccb",
+   "opp_name": "基米基米基米基米",
+   "opp_is_official": false,
+   "max_step_ms": 1.72,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_2eba0ca1c1d51e46.txt.gz",
+   "created_at": 1796652520
+  },
+  {
+   "match_id": "m_0c1acd386ecd8eae",
+   "pair_id": "pair_96f204560d813acd",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1790874065,
+   "steps": 1200,
+   "seat": 0,
+   "score": 1.0,
+   "score_goals": [
+    12,
+    10
+   ],
+   "match_score": [
+    12,
+    10
+   ],
+   "opp_bot_id": "b_7f850e2c6ccb",
+   "opp_name": "基米基米基米基米",
+   "opp_is_official": false,
+   "max_step_ms": 1.91,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_0c1acd386ecd8eae.txt.gz",
+   "created_at": 1796652520
+  },
+  {
+   "match_id": "m_e96d336bab2087f3",
+   "pair_id": "pair_5f2c37257d057815",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 901512758,
+   "steps": 1200,
+   "seat": 1,
+   "score": 1.0,
+   "score_goals": [
+    5,
+    1
+   ],
+   "match_score": [
+    1,
+    5
+   ],
+   "opp_bot_id": "b_be4359adb44f",
+   "opp_name": "Sun的足球队",
+   "opp_is_official": false,
+   "max_step_ms": 1.5,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_e96d336bab2087f3.txt.gz",
+   "created_at": 1796652506
+  },
+  {
+   "match_id": "m_525ae5457cb6b029",
+   "pair_id": "pair_5f2c37257d057815",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 901512758,
+   "steps": 1200,
+   "seat": 0,
+   "score": 1.0,
+   "score_goals": [
+    8,
+    0
+   ],
+   "match_score": [
+    8,
+    0
+   ],
+   "opp_bot_id": "b_be4359adb44f",
+   "opp_name": "Sun的足球队",
+   "opp_is_official": false,
+   "max_step_ms": 1.7,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_525ae5457cb6b029.txt.gz",
+   "created_at": 1796652506
+  },
+  {
+   "match_id": "m_650b0f762dd94198",
+   "pair_id": "pair_c8dfe7f24e326a69",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1157372082,
+   "steps": 1200,
+   "seat": 0,
+   "score": 1.0,
+   "score_goals": [
+    9,
+    8
+   ],
+   "match_score": [
+    9,
+    8
+   ],
+   "opp_bot_id": "b_e8591f1a63c6",
+   "opp_name": "霓虹猫猫天下第一",
+   "opp_is_official": false,
+   "max_step_ms": 1.67,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_650b0f762dd94198.txt.gz",
+   "created_at": 1796652488
+  },
+  {
+   "match_id": "m_15275f9f270402a4",
+   "pair_id": "pair_c8dfe7f24e326a69",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1157372082,
+   "steps": 1200,
+   "seat": 1,
+   "score": 1.0,
+   "score_goals": [
+    4,
+    3
+   ],
+   "match_score": [
+    3,
+    4
+   ],
+   "opp_bot_id": "b_e8591f1a63c6",
+   "opp_name": "霓虹猫猫天下第一",
+   "opp_is_official": false,
+   "max_step_ms": 2.15,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_15275f9f270402a4.txt.gz",
+   "created_at": 1796652488
+  },
+  {
+   "match_id": "m_afe004a1bc38f59d",
+   "pair_id": "pair_6e7f10893dfc8844",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 864702799,
+   "steps": 1200,
+   "seat": 0,
+   "score": 1.0,
+   "score_goals": [
+    16,
+    13
+   ],
+   "match_score": [
+    16,
+    13
+   ],
+   "opp_bot_id": "b_17fa8adda062",
+   "opp_name": "van-zxc",
+   "opp_is_official": false,
+   "max_step_ms": 1.68,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_afe004a1bc38f59d.txt.gz",
+   "created_at": 1796652432
+  },
+  {
+   "match_id": "m_51d4bc7f43faba0a",
+   "pair_id": "pair_6e7f10893dfc8844",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 864702799,
+   "steps": 1200,
+   "seat": 1,
+   "score": 0.5,
+   "score_goals": [
+    10,
+    10
+   ],
+   "match_score": [
+    10,
+    10
+   ],
+   "opp_bot_id": "b_17fa8adda062",
+   "opp_name": "van-zxc",
+   "opp_is_official": false,
+   "max_step_ms": 1.58,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_51d4bc7f43faba0a.txt.gz",
+   "created_at": 1796652432
+  },
+  {
+   "match_id": "m_df64fc4e63654754",
+   "pair_id": "pair_97c17470c13b2a5c",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 447438694,
+   "steps": 1200,
+   "seat": 1,
+   "score": 0.0,
+   "score_goals": [
+    12,
+    13
+   ],
+   "match_score": [
+    13,
+    12
+   ],
+   "opp_bot_id": "b_40f8b9897658",
+   "opp_name": "Arietids CM S",
+   "opp_is_official": false,
+   "max_step_ms": 1.74,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_df64fc4e63654754.txt.gz",
+   "created_at": 1796652349
+  },
+  {
+   "match_id": "m_deb4d62ed22ed1cc",
+   "pair_id": "pair_97c17470c13b2a5c",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 447438694,
+   "steps": 1200,
+   "seat": 0,
+   "score": 0.0,
+   "score_goals": [
+    10,
+    12
+   ],
+   "match_score": [
+    10,
+    12
+   ],
+   "opp_bot_id": "b_40f8b9897658",
+   "opp_name": "Arietids CM S",
+   "opp_is_official": false,
+   "max_step_ms": 3.92,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_deb4d62ed22ed1cc.txt.gz",
+   "created_at": 1796652349
+  },
+  {
+   "match_id": "m_f19d434bd581d5ca",
+   "pair_id": "pair_068a21c30c92cc94",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1423361097,
+   "steps": 1200,
+   "seat": 1,
+   "score": 0.0,
+   "score_goals": [
+    11,
+    12
+   ],
+   "match_score": [
+    12,
+    11
+   ],
+   "opp_bot_id": "b_95e61454960e",
+   "opp_name": "Lite0812的足球队",
+   "opp_is_official": false,
+   "max_step_ms": 1.69,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_f19d434bd581d5ca.txt.gz",
+   "created_at": 1796652332
+  },
+  {
+   "match_id": "m_12c54706703d08a4",
+   "pair_id": "pair_068a21c30c92cc94",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 1423361097,
+   "steps": 1200,
+   "seat": 0,
+   "score": 1.0,
+   "score_goals": [
+    10,
+    8
+   ],
+   "match_score": [
+    10,
+    8
+   ],
+   "opp_bot_id": "b_95e61454960e",
+   "opp_name": "Lite0812的足球队",
+   "opp_is_official": false,
+   "max_step_ms": 1.73,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_12c54706703d08a4.txt.gz",
+   "created_at": 1796652332
+  },
+  {
+   "match_id": "m_4e9cd3b15daded8f",
+   "pair_id": "pair_3ade8c6059f826c5",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 432204784,
+   "steps": 1200,
+   "seat": 1,
+   "score": 1.0,
+   "score_goals": [
+    11,
+    9
+   ],
+   "match_score": [
+    9,
+    11
+   ],
+   "opp_bot_id": "b_4d50efb35a29",
+   "opp_name": "织梦星穹队",
+   "opp_is_official": false,
+   "max_step_ms": 1.67,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_4e9cd3b15daded8f.txt.gz",
+   "created_at": 1796652263
+  },
+  {
+   "match_id": "m_193d492a314e04dc",
+   "pair_id": "pair_3ade8c6059f826c5",
+   "match_kind": "ranked",
+   "map_id": "stadium",
+   "seed": 432204784,
+   "steps": 1200,
+   "seat": 0,
+   "score": 0.5,
+   "score_goals": [
+    15,
+    15
+   ],
+   "match_score": [
+    15,
+    15
+   ],
+   "opp_bot_id": "b_4d50efb35a29",
+   "opp_name": "织梦星穹队",
+   "opp_is_official": false,
+   "max_step_ms": 1.58,
+   "faults_count": 0,
+   "replay_available": true,
+   "replay_url": "https://rank-origin.meowllm.top/api/rank/replays/m_193d492a314e04dc.txt.gz",
+   "created_at": 1796652263
+  }
+ ],
+ "tech_stats": {
+  "games": 158,
+  "stats_games": 158,
+  "goals_for": 1354,
+  "goals_against": 1208,
+  "goal_diff": 146,
+  "goals_for_pg": 8.57,
+  "goals_against_pg": 7.65,
+  "goal_diff_pg": 0.92,
+  "non_og_goals": 1321,
+  "non_og_goals_against": 1197,
+  "possession_pct": 49.4,
+  "shots": 1394,
+  "shots_pg": 8.82,
+  "shots_on_target": 1380,
+  "shots_on_target_pg": 8.73,
+  "shot_accuracy_pct": 99.0,
+  "shot_conversion_pct": 94.8,
+  "passes_completed": 5690,
+  "passes_completed_pg": 36.01,
+  "passes_attempted": 5779,
+  "passes_attempted_pg": 36.58,
+  "pass_accuracy_pct": 98.5,
+  "assists": 1005,
+  "assists_pg": 6.36,
+  "assisted_goal_pct": 76.1,
+  "saves": 110,
+  "saves_pg": 0.7,
+  "save_pct": 8.4,
+  "kicks": 11515,
+  "kicks_pg": 72.88
+ },
+ "observed_at": "2026-12-07T22:14:33+08:00"
+}

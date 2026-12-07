@@ -1,0 +1,10082 @@
+[
+ {
+  "opponent": "astra",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   10,
+   9
+  ],
+  "score": [
+   10,
+   9
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   7,
+   5
+  ],
+  "score": [
+   7,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   10,
+   6
+  ],
+  "score": [
+   10,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   10,
+   7
+  ],
+  "score": [
+   10,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   12,
+   7
+  ],
+  "score": [
+   12,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   8,
+   4
+  ],
+  "score": [
+   8,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   9,
+   4
+  ],
+  "score": [
+   9,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   12,
+   3
+  ],
+  "score": [
+   12,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   15,
+   2
+  ],
+  "score": [
+   15,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   12,
+   2
+  ],
+  "score": [
+   12,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   12,
+   2
+  ],
+  "score": [
+   12,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   14,
+   6
+  ],
+  "score": [
+   14,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   15,
+   8
+  ],
+  "score": [
+   15,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   12,
+   4
+  ],
+  "score": [
+   12,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   15,
+   2
+  ],
+  "score": [
+   15,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   18,
+   1
+  ],
+  "score": [
+   18,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   24,
+   4
+  ],
+  "score": [
+   24,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   26,
+   4
+  ],
+  "score": [
+   26,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   22,
+   3
+  ],
+  "score": [
+   22,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   21,
+   4
+  ],
+  "score": [
+   21,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734021,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734021,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   2,
+   1
+  ],
+  "score": [
+   2,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   9,
+   7
+  ],
+  "score": [
+   9,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   9,
+   7
+  ],
+  "score": [
+   9,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   10,
+   6
+  ],
+  "score": [
+   10,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   11,
+   6
+  ],
+  "score": [
+   11,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   7,
+   2
+  ],
+  "score": [
+   7,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   9,
+   4
+  ],
+  "score": [
+   9,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   12,
+   4
+  ],
+  "score": [
+   12,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   11,
+   2
+  ],
+  "score": [
+   11,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   16,
+   3
+  ],
+  "score": [
+   16,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   13,
+   3
+  ],
+  "score": [
+   13,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   13,
+   0
+  ],
+  "score": [
+   13,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   9,
+   1
+  ],
+  "score": [
+   9,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   16,
+   2
+  ],
+  "score": [
+   16,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   15,
+   5
+  ],
+  "score": [
+   15,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   14,
+   8
+  ],
+  "score": [
+   14,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   10,
+   0
+  ],
+  "score": [
+   10,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   11,
+   4
+  ],
+  "score": [
+   11,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   9,
+   4
+  ],
+  "score": [
+   9,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   14,
+   1
+  ],
+  "score": [
+   14,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   10,
+   0
+  ],
+  "score": [
+   10,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   10,
+   0
+  ],
+  "score": [
+   10,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   13,
+   3
+  ],
+  "score": [
+   13,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   18,
+   2
+  ],
+  "score": [
+   18,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   25,
+   3
+  ],
+  "score": [
+   25,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   24,
+   2
+  ],
+  "score": [
+   24,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   22,
+   2
+  ],
+  "score": [
+   22,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   18,
+   2
+  ],
+  "score": [
+   18,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734022,
+  "side": 0,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734022,
+  "side": 1,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   9,
+   4
+  ],
+  "score": [
+   9,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   10,
+   11
+  ],
+  "score": [
+   10,
+   11
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   13,
+   7
+  ],
+  "score": [
+   13,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   11,
+   4
+  ],
+  "score": [
+   11,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   9,
+   4
+  ],
+  "score": [
+   9,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   8,
+   3
+  ],
+  "score": [
+   8,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   13,
+   4
+  ],
+  "score": [
+   13,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   10,
+   3
+  ],
+  "score": [
+   10,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   15,
+   4
+  ],
+  "score": [
+   15,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   12,
+   0
+  ],
+  "score": [
+   12,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   16,
+   2
+  ],
+  "score": [
+   16,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   15,
+   2
+  ],
+  "score": [
+   15,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   15,
+   2
+  ],
+  "score": [
+   15,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   13,
+   9
+  ],
+  "score": [
+   13,
+   9
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   13,
+   9
+  ],
+  "score": [
+   13,
+   9
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   12,
+   3
+  ],
+  "score": [
+   12,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   13,
+   6
+  ],
+  "score": [
+   13,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   15,
+   2
+  ],
+  "score": [
+   15,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   16,
+   1
+  ],
+  "score": [
+   16,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   25,
+   6
+  ],
+  "score": [
+   25,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   25,
+   6
+  ],
+  "score": [
+   25,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   18,
+   1
+  ],
+  "score": [
+   18,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   23,
+   6
+  ],
+  "score": [
+   23,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   23,
+   6
+  ],
+  "score": [
+   23,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734023,
+  "side": 0,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734023,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   10,
+   11
+  ],
+  "score": [
+   10,
+   11
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   9,
+   2
+  ],
+  "score": [
+   9,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   10,
+   3
+  ],
+  "score": [
+   10,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   13,
+   4
+  ],
+  "score": [
+   13,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   9,
+   5
+  ],
+  "score": [
+   9,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   8,
+   2
+  ],
+  "score": [
+   8,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   11,
+   2
+  ],
+  "score": [
+   11,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   12,
+   0
+  ],
+  "score": [
+   12,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   9,
+   1
+  ],
+  "score": [
+   9,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   9,
+   1
+  ],
+  "score": [
+   9,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   11,
+   0
+  ],
+  "score": [
+   11,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   15,
+   6
+  ],
+  "score": [
+   15,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   12,
+   8
+  ],
+  "score": [
+   12,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   11,
+   6
+  ],
+  "score": [
+   11,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   14,
+   1
+  ],
+  "score": [
+   14,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   6,
+   0
+  ],
+  "score": [
+   6,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   23,
+   0
+  ],
+  "score": [
+   23,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   22,
+   0
+  ],
+  "score": [
+   22,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   16,
+   1
+  ],
+  "score": [
+   16,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734024,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734024,
+  "side": 1,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   9,
+   7
+  ],
+  "score": [
+   9,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   12,
+   8
+  ],
+  "score": [
+   12,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   10,
+   6
+  ],
+  "score": [
+   10,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   10,
+   2
+  ],
+  "score": [
+   10,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   8,
+   2
+  ],
+  "score": [
+   8,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   14,
+   4
+  ],
+  "score": [
+   14,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   16,
+   4
+  ],
+  "score": [
+   16,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   15,
+   3
+  ],
+  "score": [
+   15,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   16,
+   5
+  ],
+  "score": [
+   16,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   13,
+   1
+  ],
+  "score": [
+   13,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   10,
+   2
+  ],
+  "score": [
+   10,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   8,
+   2
+  ],
+  "score": [
+   8,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   12,
+   2
+  ],
+  "score": [
+   12,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   15,
+   8
+  ],
+  "score": [
+   15,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   15,
+   8
+  ],
+  "score": [
+   15,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   5,
+   0
+  ],
+  "score": [
+   5,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   12,
+   3
+  ],
+  "score": [
+   12,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   16,
+   2
+  ],
+  "score": [
+   16,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   18,
+   2
+  ],
+  "score": [
+   18,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   25,
+   4
+  ],
+  "score": [
+   25,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   4,
+   1
+  ],
+  "score": [
+   4,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   21,
+   3
+  ],
+  "score": [
+   21,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   21,
+   4
+  ],
+  "score": [
+   21,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734025,
+  "side": 0,
+  "baseline": [
+   20,
+   0
+  ],
+  "score": [
+   20,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734025,
+  "side": 1,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   9,
+   8
+  ],
+  "score": [
+   9,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   10,
+   6
+  ],
+  "score": [
+   10,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   14,
+   8
+  ],
+  "score": [
+   14,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   13,
+   7
+  ],
+  "score": [
+   13,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   11,
+   4
+  ],
+  "score": [
+   11,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   10,
+   5
+  ],
+  "score": [
+   10,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   15,
+   2
+  ],
+  "score": [
+   15,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   12,
+   4
+  ],
+  "score": [
+   12,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   16,
+   3
+  ],
+  "score": [
+   16,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   16,
+   3
+  ],
+  "score": [
+   16,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   12,
+   0
+  ],
+  "score": [
+   12,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   15,
+   6
+  ],
+  "score": [
+   15,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   11,
+   3
+  ],
+  "score": [
+   11,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   14,
+   3
+  ],
+  "score": [
+   14,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   13,
+   3
+  ],
+  "score": [
+   13,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   14,
+   7
+  ],
+  "score": [
+   14,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   16,
+   6
+  ],
+  "score": [
+   16,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   12,
+   5
+  ],
+  "score": [
+   12,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   12,
+   5
+  ],
+  "score": [
+   12,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   16,
+   1
+  ],
+  "score": [
+   16,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   16,
+   1
+  ],
+  "score": [
+   16,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   18,
+   1
+  ],
+  "score": [
+   18,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   24,
+   2
+  ],
+  "score": [
+   24,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   24,
+   2
+  ],
+  "score": [
+   24,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   21,
+   3
+  ],
+  "score": [
+   21,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   22,
+   3
+  ],
+  "score": [
+   22,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734026,
+  "side": 0,
+  "baseline": [
+   21,
+   0
+  ],
+  "score": [
+   21,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734026,
+  "side": 1,
+  "baseline": [
+   21,
+   0
+  ],
+  "score": [
+   21,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   9,
+   6
+  ],
+  "score": [
+   9,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   9,
+   6
+  ],
+  "score": [
+   9,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   13,
+   4
+  ],
+  "score": [
+   13,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   9,
+   3
+  ],
+  "score": [
+   9,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   11,
+   3
+  ],
+  "score": [
+   11,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   12,
+   2
+  ],
+  "score": [
+   12,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   10,
+   4
+  ],
+  "score": [
+   10,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   13,
+   1
+  ],
+  "score": [
+   13,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   14,
+   1
+  ],
+  "score": [
+   14,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   13,
+   0
+  ],
+  "score": [
+   13,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   18,
+   2
+  ],
+  "score": [
+   18,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   12,
+   2
+  ],
+  "score": [
+   12,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   16,
+   5
+  ],
+  "score": [
+   16,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   16,
+   5
+  ],
+  "score": [
+   16,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   12,
+   2
+  ],
+  "score": [
+   12,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   12,
+   4
+  ],
+  "score": [
+   12,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   17,
+   2
+  ],
+  "score": [
+   17,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   6,
+   0
+  ],
+  "score": [
+   6,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   26,
+   3
+  ],
+  "score": [
+   26,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   25,
+   3
+  ],
+  "score": [
+   25,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   19,
+   1
+  ],
+  "score": [
+   19,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   21,
+   3
+  ],
+  "score": [
+   21,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   21,
+   3
+  ],
+  "score": [
+   21,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734027,
+  "side": 0,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734027,
+  "side": 1,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   10,
+   4
+  ],
+  "score": [
+   10,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   8,
+   3
+  ],
+  "score": [
+   8,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   12,
+   4
+  ],
+  "score": [
+   12,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   11,
+   4
+  ],
+  "score": [
+   11,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   10,
+   4
+  ],
+  "score": [
+   10,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   12,
+   3
+  ],
+  "score": [
+   12,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   13,
+   0
+  ],
+  "score": [
+   13,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   13,
+   0
+  ],
+  "score": [
+   13,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   10,
+   0
+  ],
+  "score": [
+   10,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   10,
+   0
+  ],
+  "score": [
+   10,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   12,
+   0
+  ],
+  "score": [
+   12,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   11,
+   0
+  ],
+  "score": [
+   11,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   12,
+   2
+  ],
+  "score": [
+   12,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   4,
+   0
+  ],
+  "score": [
+   4,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   11,
+   6
+  ],
+  "score": [
+   11,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   10,
+   5
+  ],
+  "score": [
+   10,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   14,
+   1
+  ],
+  "score": [
+   14,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   18,
+   2
+  ],
+  "score": [
+   18,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   22,
+   2
+  ],
+  "score": [
+   22,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   22,
+   1
+  ],
+  "score": [
+   22,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   20,
+   2
+  ],
+  "score": [
+   20,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   20,
+   2
+  ],
+  "score": [
+   20,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734028,
+  "side": 0,
+  "baseline": [
+   18,
+   1
+  ],
+  "score": [
+   18,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734028,
+  "side": 1,
+  "baseline": [
+   18,
+   1
+  ],
+  "score": [
+   18,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   2,
+   1
+  ],
+  "score": [
+   2,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   9,
+   8
+  ],
+  "score": [
+   9,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   9,
+   5
+  ],
+  "score": [
+   9,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   13,
+   4
+  ],
+  "score": [
+   13,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   10,
+   7
+  ],
+  "score": [
+   10,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   8,
+   2
+  ],
+  "score": [
+   8,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   7,
+   1
+  ],
+  "score": [
+   7,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   9,
+   2
+  ],
+  "score": [
+   9,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   9,
+   1
+  ],
+  "score": [
+   9,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   17,
+   2
+  ],
+  "score": [
+   17,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   15,
+   2
+  ],
+  "score": [
+   15,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   14,
+   7
+  ],
+  "score": [
+   14,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   12,
+   6
+  ],
+  "score": [
+   12,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   12,
+   3
+  ],
+  "score": [
+   12,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   17,
+   2
+  ],
+  "score": [
+   17,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   15,
+   2
+  ],
+  "score": [
+   15,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   24,
+   3
+  ],
+  "score": [
+   24,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   21,
+   2
+  ],
+  "score": [
+   21,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   19,
+   2
+  ],
+  "score": [
+   19,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   18,
+   2
+  ],
+  "score": [
+   18,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734029,
+  "side": 0,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734029,
+  "side": 1,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   8,
+   3
+  ],
+  "score": [
+   8,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   11,
+   6
+  ],
+  "score": [
+   11,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   16,
+   4
+  ],
+  "score": [
+   16,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   14,
+   5
+  ],
+  "score": [
+   14,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   8,
+   1
+  ],
+  "score": [
+   8,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   15,
+   2
+  ],
+  "score": [
+   15,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   12,
+   0
+  ],
+  "score": [
+   12,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   18,
+   1
+  ],
+  "score": [
+   18,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   13,
+   7
+  ],
+  "score": [
+   13,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   13,
+   7
+  ],
+  "score": [
+   13,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   6,
+   0
+  ],
+  "score": [
+   6,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   11,
+   4
+  ],
+  "score": [
+   11,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   18,
+   1
+  ],
+  "score": [
+   18,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   20,
+   2
+  ],
+  "score": [
+   20,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   21,
+   2
+  ],
+  "score": [
+   21,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   21,
+   1
+  ],
+  "score": [
+   21,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   22,
+   1
+  ],
+  "score": [
+   22,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734030,
+  "side": 0,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734030,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   12,
+   13
+  ],
+  "score": [
+   12,
+   13
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   9,
+   6
+  ],
+  "score": [
+   9,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   8,
+   6
+  ],
+  "score": [
+   8,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   12,
+   4
+  ],
+  "score": [
+   12,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   12,
+   3
+  ],
+  "score": [
+   12,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   8,
+   2
+  ],
+  "score": [
+   8,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   10,
+   4
+  ],
+  "score": [
+   10,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   11,
+   2
+  ],
+  "score": [
+   11,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   14,
+   3
+  ],
+  "score": [
+   14,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   11,
+   0
+  ],
+  "score": [
+   11,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   3,
+   1
+  ],
+  "score": [
+   3,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   16,
+   2
+  ],
+  "score": [
+   16,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   11,
+   2
+  ],
+  "score": [
+   11,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   16,
+   2
+  ],
+  "score": [
+   16,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   15,
+   4
+  ],
+  "score": [
+   15,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   5,
+   0
+  ],
+  "score": [
+   5,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   13,
+   1
+  ],
+  "score": [
+   13,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   13,
+   1
+  ],
+  "score": [
+   13,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   16,
+   2
+  ],
+  "score": [
+   16,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   15,
+   2
+  ],
+  "score": [
+   15,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   11,
+   0
+  ],
+  "score": [
+   11,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   24,
+   2
+  ],
+  "score": [
+   24,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   23,
+   2
+  ],
+  "score": [
+   23,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   19,
+   2
+  ],
+  "score": [
+   19,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   20,
+   2
+  ],
+  "score": [
+   20,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734031,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734031,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   8,
+   8
+  ],
+  "score": [
+   8,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   10,
+   7
+  ],
+  "score": [
+   10,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   10,
+   6
+  ],
+  "score": [
+   10,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   10,
+   4
+  ],
+  "score": [
+   10,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   11,
+   5
+  ],
+  "score": [
+   11,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   11,
+   4
+  ],
+  "score": [
+   11,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   12,
+   7
+  ],
+  "score": [
+   12,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   11,
+   3
+  ],
+  "score": [
+   11,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   14,
+   3
+  ],
+  "score": [
+   14,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   13,
+   3
+  ],
+  "score": [
+   13,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   12,
+   0
+  ],
+  "score": [
+   12,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   8,
+   1
+  ],
+  "score": [
+   8,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   12,
+   2
+  ],
+  "score": [
+   12,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   14,
+   6
+  ],
+  "score": [
+   14,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   12,
+   7
+  ],
+  "score": [
+   12,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   12,
+   3
+  ],
+  "score": [
+   12,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   12,
+   5
+  ],
+  "score": [
+   12,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   16,
+   1
+  ],
+  "score": [
+   16,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   10,
+   0
+  ],
+  "score": [
+   10,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   9,
+   1
+  ],
+  "score": [
+   9,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   18,
+   3
+  ],
+  "score": [
+   18,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   16,
+   1
+  ],
+  "score": [
+   16,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   24,
+   1
+  ],
+  "score": [
+   24,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   22,
+   1
+  ],
+  "score": [
+   22,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   22,
+   2
+  ],
+  "score": [
+   22,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   18,
+   2
+  ],
+  "score": [
+   18,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734032,
+  "side": 0,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734032,
+  "side": 1,
+  "baseline": [
+   21,
+   0
+  ],
+  "score": [
+   21,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   7,
+   5
+  ],
+  "score": [
+   7,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   9,
+   5
+  ],
+  "score": [
+   9,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   12,
+   7
+  ],
+  "score": [
+   12,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   11,
+   5
+  ],
+  "score": [
+   11,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   10,
+   0
+  ],
+  "score": [
+   10,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   7,
+   1
+  ],
+  "score": [
+   7,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   11,
+   2
+  ],
+  "score": [
+   11,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   15,
+   3
+  ],
+  "score": [
+   15,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   13,
+   3
+  ],
+  "score": [
+   13,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   13,
+   0
+  ],
+  "score": [
+   13,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   10,
+   2
+  ],
+  "score": [
+   10,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   10,
+   2
+  ],
+  "score": [
+   10,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   14,
+   3
+  ],
+  "score": [
+   14,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   14,
+   3
+  ],
+  "score": [
+   14,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   14,
+   5
+  ],
+  "score": [
+   14,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   15,
+   4
+  ],
+  "score": [
+   15,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   10,
+   4
+  ],
+  "score": [
+   10,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   11,
+   3
+  ],
+  "score": [
+   11,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   14,
+   1
+  ],
+  "score": [
+   14,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   23,
+   1
+  ],
+  "score": [
+   23,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   16,
+   2
+  ],
+  "score": [
+   16,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   20,
+   2
+  ],
+  "score": [
+   20,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   21,
+   2
+  ],
+  "score": [
+   21,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734033,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734033,
+  "side": 1,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   10,
+   4
+  ],
+  "score": [
+   10,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   10,
+   10
+  ],
+  "score": [
+   10,
+   10
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   14,
+   5
+  ],
+  "score": [
+   14,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   11,
+   2
+  ],
+  "score": [
+   11,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   9,
+   2
+  ],
+  "score": [
+   9,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   9,
+   1
+  ],
+  "score": [
+   9,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   11,
+   0
+  ],
+  "score": [
+   11,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   11,
+   0
+  ],
+  "score": [
+   11,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   13,
+   1
+  ],
+  "score": [
+   13,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   14,
+   3
+  ],
+  "score": [
+   14,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   11,
+   0
+  ],
+  "score": [
+   11,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   10,
+   0
+  ],
+  "score": [
+   10,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   14,
+   1
+  ],
+  "score": [
+   14,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   13,
+   1
+  ],
+  "score": [
+   13,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   15,
+   8
+  ],
+  "score": [
+   15,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   14,
+   5
+  ],
+  "score": [
+   14,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   11,
+   3
+  ],
+  "score": [
+   11,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   10,
+   2
+  ],
+  "score": [
+   10,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   8,
+   0
+  ],
+  "score": [
+   8,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   24,
+   1
+  ],
+  "score": [
+   24,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   21,
+   1
+  ],
+  "score": [
+   21,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   20,
+   0
+  ],
+  "score": [
+   20,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   22,
+   1
+  ],
+  "score": [
+   22,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   23,
+   1
+  ],
+  "score": [
+   23,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734034,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734034,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   10,
+   2
+  ],
+  "score": [
+   10,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   9,
+   8
+  ],
+  "score": [
+   9,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   11,
+   6
+  ],
+  "score": [
+   11,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   11,
+   8
+  ],
+  "score": [
+   11,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   9,
+   1
+  ],
+  "score": [
+   9,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   9,
+   2
+  ],
+  "score": [
+   9,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   14,
+   1
+  ],
+  "score": [
+   14,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   14,
+   3
+  ],
+  "score": [
+   14,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   11,
+   1
+  ],
+  "score": [
+   11,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   10,
+   2
+  ],
+  "score": [
+   10,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   17,
+   2
+  ],
+  "score": [
+   17,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   15,
+   3
+  ],
+  "score": [
+   15,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   14,
+   1
+  ],
+  "score": [
+   14,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   16,
+   5
+  ],
+  "score": [
+   16,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   16,
+   3
+  ],
+  "score": [
+   16,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   6,
+   0
+  ],
+  "score": [
+   6,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   12,
+   3
+  ],
+  "score": [
+   12,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   10,
+   3
+  ],
+  "score": [
+   10,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   13,
+   0
+  ],
+  "score": [
+   13,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   15,
+   0
+  ],
+  "score": [
+   15,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   5,
+   0
+  ],
+  "score": [
+   5,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   18,
+   1
+  ],
+  "score": [
+   18,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   22,
+   4
+  ],
+  "score": [
+   22,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   23,
+   3
+  ],
+  "score": [
+   23,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   15,
+   1
+  ],
+  "score": [
+   15,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   21,
+   3
+  ],
+  "score": [
+   21,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   19,
+   3
+  ],
+  "score": [
+   19,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734035,
+  "side": 0,
+  "baseline": [
+   20,
+   0
+  ],
+  "score": [
+   20,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734035,
+  "side": 1,
+  "baseline": [
+   20,
+   0
+  ],
+  "score": [
+   20,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   9,
+   6
+  ],
+  "score": [
+   9,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-astra",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   10,
+   7
+  ],
+  "score": [
+   10,
+   7
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   12,
+   3
+  ],
+  "score": [
+   12,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-neon",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   14,
+   2
+  ],
+  "score": [
+   14,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "opus",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   12,
+   1
+  ],
+  "score": [
+   12,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "neon",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   14,
+   4
+  ],
+  "score": [
+   14,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team4",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   13,
+   4
+  ],
+  "score": [
+   13,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   14,
+   0
+  ],
+  "score": [
+   14,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "qwen",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   13,
+   0
+  ],
+  "score": [
+   13,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   10,
+   1
+  ],
+  "score": [
+   10,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "minimax",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   14,
+   1
+  ],
+  "score": [
+   14,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team5",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   13,
+   1
+  ],
+  "score": [
+   13,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team3",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   13,
+   2
+  ],
+  "score": [
+   13,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   11,
+   6
+  ],
+  "score": [
+   11,
+   6
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "sparring",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   15,
+   5
+  ],
+  "score": [
+   15,
+   5
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "deepseek",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   12,
+   4
+  ],
+  "score": [
+   12,
+   4
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "kimi",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   11,
+   3
+  ],
+  "score": [
+   11,
+   3
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   14,
+   1
+  ],
+  "score": [
+   14,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ctl-deepseek",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   17,
+   1
+  ],
+  "score": [
+   17,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "midfield",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   7,
+   0
+  ],
+  "score": [
+   7,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "glm",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   9,
+   0
+  ],
+  "score": [
+   9,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   16,
+   0
+  ],
+  "score": [
+   16,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "baseline",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   24,
+   1
+  ],
+  "score": [
+   24,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team2",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   23,
+   1
+  ],
+  "score": [
+   23,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   18,
+   0
+  ],
+  "score": [
+   18,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team1",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   17,
+   0
+  ],
+  "score": [
+   17,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   21,
+   2
+  ],
+  "score": [
+   21,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "ep8-team6",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   19,
+   2
+  ],
+  "score": [
+   19,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734036,
+  "side": 0,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "doubao",
+  "seed": 734036,
+  "side": 1,
+  "baseline": [
+   19,
+   0
+  ],
+  "score": [
+   19,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ }
+]

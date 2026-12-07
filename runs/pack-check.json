@@ -1,0 +1,27 @@
+{
+  "decoded_sha256": "e9cc911da0bedda7bd30366e344a8ed56d2b4d90ec3fe094530efe2264026620",
+  "replay_seats": [
+    {
+      "seat": 0,
+      "identical_to_v1": 1200,
+      "identical_to_server_actions": 1200
+    },
+    {
+      "seat": 1,
+      "identical_to_v1": 1200,
+      "identical_to_server_actions": 1200
+    }
+  ],
+  "source": [
+    {
+      "file": "player.cpp",
+      "characters": 150690,
+      "bytes": 150690
+    },
+    {
+      "file": "player-packed.cpp",
+      "characters": 61655,
+      "bytes": 137293
+    }
+  ]
+}

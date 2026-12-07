@@ -1,0 +1,352 @@
+{
+ "observed_at": [
+  "2026-12-07T22:14:33+08:00",
+  "2026-12-07T22:59:21+08:00"
+ ],
+ "opponents": 21,
+ "v5_games": 78,
+ "v6_games": 52,
+ "v5_equal_weight": 0.6071428571428571,
+ "v6_equal_weight": 0.5714285714285714,
+ "improved": 8,
+ "tied": 4,
+ "regressed": 9,
+ "rows": [
+  {
+   "name": "霓虹猫猫天下第一",
+   "bot_id": "b_e8591f1a63c6",
+   "opponent_version": "v_fdded6e7540a",
+   "v5": [
+    3,
+    0,
+    1
+   ],
+   "v6": [
+    0,
+    0,
+    2
+   ],
+   "difference": -0.75
+  },
+  {
+   "name": "van-zxc",
+   "bot_id": "b_17fa8adda062",
+   "opponent_version": "v_c850fc481ab3",
+   "v5": [
+    1,
+    1,
+    0
+   ],
+   "v6": [
+    0,
+    1,
+    1
+   ],
+   "difference": -0.5
+  },
+  {
+   "name": "基米基米基米基米",
+   "bot_id": "b_7f850e2c6ccb",
+   "opponent_version": "v_a95880a9959b",
+   "v5": [
+    3,
+    1,
+    0
+   ],
+   "v6": [
+    0,
+    4,
+    0
+   ],
+   "difference": -0.375
+  },
+  {
+   "name": "Ruidus8",
+   "bot_id": "b_e90b5dd35d5f",
+   "opponent_version": "v_c3c61b97f174",
+   "v5": [
+    2,
+    1,
+    1
+   ],
+   "v6": [
+    0,
+    1,
+    1
+   ],
+   "difference": -0.375
+  },
+  {
+   "name": "Sun的足球队",
+   "bot_id": "b_be4359adb44f",
+   "opponent_version": "v_e536ceda4e1d",
+   "v5": [
+    4,
+    0,
+    0
+   ],
+   "v6": [
+    1,
+    1,
+    0
+   ],
+   "difference": -0.25
+  },
+  {
+   "name": "D8.7-遛狗流",
+   "bot_id": "b_763abc4a7ad3",
+   "opponent_version": "v_3ea2a92defda",
+   "v5": [
+    1,
+    3,
+    0
+   ],
+   "v6": [
+    0,
+    2,
+    0
+   ],
+   "difference": -0.125
+  },
+  {
+   "name": "被当成狗遛的感觉好爽汪",
+   "bot_id": "b_a32020b05776",
+   "opponent_version": "v_dd3ee2298340",
+   "v5": [
+    1,
+    3,
+    0
+   ],
+   "v6": [
+    1,
+    0,
+    1
+   ],
+   "difference": -0.125
+  },
+  {
+   "name": "帶著氖貓闖天下",
+   "bot_id": "b_d8b7c58318b7",
+   "opponent_version": "v_0bb946c1d92a",
+   "v5": [
+    3,
+    1,
+    2
+   ],
+   "v6": [
+    2,
+    0,
+    2
+   ],
+   "difference": -0.08333333333333337
+  },
+  {
+   "name": "yogudamee",
+   "bot_id": "b_572a1acec52f",
+   "opponent_version": "v_1bd48ce56080",
+   "v5": [
+    4,
+    0,
+    2
+   ],
+   "v6": [
+    2,
+    1,
+    1
+   ],
+   "difference": -0.04166666666666663
+  },
+  {
+   "name": "Valkyrie",
+   "bot_id": "b_43981b48ad17",
+   "opponent_version": "v_e559651bbcf7",
+   "v5": [
+    2,
+    0,
+    0
+   ],
+   "v6": [
+    4,
+    0,
+    0
+   ],
+   "difference": 0.0
+  },
+  {
+   "name": "GeminiTwins FC",
+   "bot_id": "b_7633f6db4b17",
+   "opponent_version": "v_a02bf71ca4d2",
+   "v5": [
+    1,
+    0,
+    3
+   ],
+   "v6": [
+    0,
+    1,
+    1
+   ],
+   "difference": 0.0
+  },
+  {
+   "name": "serendipityco的足球队",
+   "bot_id": "b_8f459704d07e",
+   "opponent_version": "v_e9078d703115",
+   "v5": [
+    2,
+    0,
+    0
+   ],
+   "v6": [
+    2,
+    0,
+    0
+   ],
+   "difference": 0.0
+  },
+  {
+   "name": "肥波6-rollwood的足球队",
+   "bot_id": "b_d22ea8585060",
+   "opponent_version": "v_82171ae86add",
+   "v5": [
+    1,
+    0,
+    1
+   ],
+   "v6": [
+    1,
+    0,
+    1
+   ],
+   "difference": 0.0
+  },
+  {
+   "name": "yfc7878的足球队",
+   "bot_id": "b_51294b768dd5",
+   "opponent_version": "v_717cb48c34c2",
+   "v5": [
+    0,
+    2,
+    2
+   ],
+   "v6": [
+    0,
+    3,
+    1
+   ],
+   "difference": 0.125
+  },
+  {
+   "name": "727",
+   "bot_id": "b_cace5a829126",
+   "opponent_version": "v_051fc2f9410a",
+   "v5": [
+    0,
+    1,
+    3
+   ],
+   "v6": [
+    0,
+    1,
+    1
+   ],
+   "difference": 0.125
+  },
+  {
+   "name": "Wangzhonghan311的足球队",
+   "bot_id": "b_d958f2930699",
+   "opponent_version": "v_fcd8a0c2dc59",
+   "v5": [
+    2,
+    1,
+    1
+   ],
+   "v6": [
+    1,
+    1,
+    0
+   ],
+   "difference": 0.125
+  },
+  {
+   "name": "opus5.5-high",
+   "bot_id": "b_252104564cb9",
+   "opponent_version": "v_b109fcf8b3ef",
+   "v5": [
+    2,
+    2,
+    2
+   ],
+   "v6": [
+    1,
+    1,
+    0
+   ],
+   "difference": 0.25
+  },
+  {
+   "name": "Arietids CM S",
+   "bot_id": "b_40f8b9897658",
+   "opponent_version": "v_4b5abbd67ecd",
+   "v5": [
+    1,
+    0,
+    3
+   ],
+   "v6": [
+    1,
+    0,
+    1
+   ],
+   "difference": 0.25
+  },
+  {
+   "name": "fable5.3",
+   "bot_id": "b_519e587cdc24",
+   "opponent_version": "v_b7430c6f48f5",
+   "v5": [
+    1,
+    1,
+    0
+   ],
+   "v6": [
+    2,
+    0,
+    0
+   ],
+   "difference": 0.25
+  },
+  {
+   "name": "Astra守门员",
+   "bot_id": "b_8c113e0f45dd",
+   "opponent_version": "v_ae5c9bc8c65a",
+   "v5": [
+    2,
+    0,
+    2
+   ],
+   "v6": [
+    1,
+    1,
+    0
+   ],
+   "difference": 0.25
+  },
+  {
+   "name": "xiaokuanye",
+   "bot_id": "b_9854310ca058",
+   "opponent_version": "v_e0941914272c",
+   "v5": [
+    1,
+    0,
+    1
+   ],
+   "v6": [
+    2,
+    0,
+    0
+   ],
+   "difference": 0.5
+  }
+ ]
+}

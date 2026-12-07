@@ -1,0 +1,2050 @@
+[
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 602712,
+  "side": 0,
+  "gf": 20,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 602712,
+  "side": 1,
+  "gf": 11,
+  "ga": 5
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 602713,
+  "side": 0,
+  "gf": 13,
+  "ga": 4
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 602713,
+  "side": 1,
+  "gf": 13,
+  "ga": 5
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 602712,
+  "side": 0,
+  "gf": 21,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 602712,
+  "side": 1,
+  "gf": 20,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 602713,
+  "side": 0,
+  "gf": 16,
+  "ga": 4
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 602713,
+  "side": 1,
+  "gf": 16,
+  "ga": 4
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 603165,
+  "side": 0,
+  "gf": 11,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 603165,
+  "side": 1,
+  "gf": 11,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 603166,
+  "side": 0,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 603166,
+  "side": 1,
+  "gf": 15,
+  "ga": 1
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 603165,
+  "side": 0,
+  "gf": 11,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 603165,
+  "side": 1,
+  "gf": 11,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 603166,
+  "side": 0,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 603166,
+  "side": 1,
+  "gf": 16,
+  "ga": 1
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701104,
+  "side": 0,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701104,
+  "side": 1,
+  "gf": 10,
+  "ga": 6
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701105,
+  "side": 0,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701105,
+  "side": 1,
+  "gf": 7,
+  "ga": 5
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701104,
+  "side": 0,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701104,
+  "side": 1,
+  "gf": 20,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701105,
+  "side": 0,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701105,
+  "side": 1,
+  "gf": 15,
+  "ga": 4
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701108,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701108,
+  "side": 1,
+  "gf": 17,
+  "ga": 3
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701109,
+  "side": 0,
+  "gf": 16,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701109,
+  "side": 1,
+  "gf": 10,
+  "ga": 5
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701108,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701108,
+  "side": 1,
+  "gf": 17,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701109,
+  "side": 0,
+  "gf": 16,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701109,
+  "side": 1,
+  "gf": 20,
+  "ga": 3
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701112,
+  "side": 0,
+  "gf": 21,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701112,
+  "side": 1,
+  "gf": 22,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701113,
+  "side": 0,
+  "gf": 17,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701113,
+  "side": 1,
+  "gf": 12,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701112,
+  "side": 0,
+  "gf": 21,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701112,
+  "side": 1,
+  "gf": 22,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701113,
+  "side": 0,
+  "gf": 18,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701113,
+  "side": 1,
+  "gf": 17,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701116,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701116,
+  "side": 1,
+  "gf": 21,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701117,
+  "side": 0,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701117,
+  "side": 1,
+  "gf": 16,
+  "ga": 1
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701116,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701116,
+  "side": 1,
+  "gf": 21,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701117,
+  "side": 0,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701117,
+  "side": 1,
+  "gf": 19,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701120,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701120,
+  "side": 1,
+  "gf": 9,
+  "ga": 5
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701121,
+  "side": 0,
+  "gf": 18,
+  "ga": 1
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701121,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701120,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701120,
+  "side": 1,
+  "gf": 15,
+  "ga": 1
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701121,
+  "side": 0,
+  "gf": 18,
+  "ga": 1
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701121,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701124,
+  "side": 0,
+  "gf": 21,
+  "ga": 1
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701124,
+  "side": 1,
+  "gf": 7,
+  "ga": 7
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701125,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 0,
+  "seed": 701125,
+  "side": 1,
+  "gf": 17,
+  "ga": 2
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701124,
+  "side": 0,
+  "gf": 22,
+  "ga": 1
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701124,
+  "side": 1,
+  "gf": 18,
+  "ga": 1
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701125,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "rail",
+  "policy": 1,
+  "seed": 701125,
+  "side": 1,
+  "gf": 18,
+  "ga": 2
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 602712,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 602712,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 602713,
+  "side": 0,
+  "gf": 11,
+  "ga": 9
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 602713,
+  "side": 1,
+  "gf": 2,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 602712,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 602712,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 602713,
+  "side": 0,
+  "gf": 11,
+  "ga": 9
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 602713,
+  "side": 1,
+  "gf": 2,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 603165,
+  "side": 0,
+  "gf": 13,
+  "ga": 13
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 603165,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 603166,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 603166,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 603165,
+  "side": 0,
+  "gf": 13,
+  "ga": 13
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 603165,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 603166,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 603166,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701104,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701104,
+  "side": 1,
+  "gf": 2,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701105,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701105,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701104,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701104,
+  "side": 1,
+  "gf": 2,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701105,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701105,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701108,
+  "side": 0,
+  "gf": 10,
+  "ga": 9
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701108,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701109,
+  "side": 0,
+  "gf": 9,
+  "ga": 8
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701109,
+  "side": 1,
+  "gf": 2,
+  "ga": 2
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701108,
+  "side": 0,
+  "gf": 10,
+  "ga": 9
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701108,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701109,
+  "side": 0,
+  "gf": 9,
+  "ga": 8
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701109,
+  "side": 1,
+  "gf": 2,
+  "ga": 2
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701112,
+  "side": 0,
+  "gf": 8,
+  "ga": 8
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701112,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701113,
+  "side": 0,
+  "gf": 13,
+  "ga": 11
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701113,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701112,
+  "side": 0,
+  "gf": 13,
+  "ga": 12
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701112,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701113,
+  "side": 0,
+  "gf": 13,
+  "ga": 11
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701113,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701116,
+  "side": 0,
+  "gf": 11,
+  "ga": 10
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701116,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701117,
+  "side": 0,
+  "gf": 14,
+  "ga": 13
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701117,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701116,
+  "side": 0,
+  "gf": 11,
+  "ga": 10
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701116,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701117,
+  "side": 0,
+  "gf": 14,
+  "ga": 13
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701117,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701120,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701120,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701121,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701121,
+  "side": 1,
+  "gf": 2,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701120,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701120,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701121,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701121,
+  "side": 1,
+  "gf": 2,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701124,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701124,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701125,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 0,
+  "seed": 701125,
+  "side": 1,
+  "gf": 8,
+  "ga": 7
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701124,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701124,
+  "side": 1,
+  "gf": 1,
+  "ga": 1
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701125,
+  "side": 0,
+  "gf": 1,
+  "ga": 0
+ },
+ {
+  "opponent": "astra",
+  "policy": 1,
+  "seed": 701125,
+  "side": 1,
+  "gf": 8,
+  "ga": 7
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 602712,
+  "side": 0,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 602712,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 602713,
+  "side": 0,
+  "gf": 26,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 602713,
+  "side": 1,
+  "gf": 22,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 602712,
+  "side": 0,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 602712,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 602713,
+  "side": 0,
+  "gf": 26,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 602713,
+  "side": 1,
+  "gf": 22,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 603165,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 603165,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 603166,
+  "side": 0,
+  "gf": 26,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 603166,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 603165,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 603165,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 603166,
+  "side": 0,
+  "gf": 26,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 603166,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701104,
+  "side": 0,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701104,
+  "side": 1,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701105,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701105,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701104,
+  "side": 0,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701104,
+  "side": 1,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701105,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701105,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701108,
+  "side": 0,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701108,
+  "side": 1,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701109,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701109,
+  "side": 1,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701108,
+  "side": 0,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701108,
+  "side": 1,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701109,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701109,
+  "side": 1,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701112,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701112,
+  "side": 1,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701113,
+  "side": 0,
+  "gf": 23,
+  "ga": 1
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701113,
+  "side": 1,
+  "gf": 22,
+  "ga": 1
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701112,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701112,
+  "side": 1,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701113,
+  "side": 0,
+  "gf": 23,
+  "ga": 1
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701113,
+  "side": 1,
+  "gf": 22,
+  "ga": 1
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701116,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701116,
+  "side": 1,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701117,
+  "side": 0,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701117,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701116,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701116,
+  "side": 1,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701117,
+  "side": 0,
+  "gf": 25,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701117,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701120,
+  "side": 0,
+  "gf": 26,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701120,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701121,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701121,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701120,
+  "side": 0,
+  "gf": 26,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701120,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701121,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701121,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701124,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701124,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701125,
+  "side": 0,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 0,
+  "seed": 701125,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701124,
+  "side": 0,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701124,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701125,
+  "side": 0,
+  "gf": 23,
+  "ga": 0
+ },
+ {
+  "opponent": "roles",
+  "policy": 1,
+  "seed": 701125,
+  "side": 1,
+  "gf": 24,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 602712,
+  "side": 0,
+  "gf": 18,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 602712,
+  "side": 1,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 602713,
+  "side": 0,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 602713,
+  "side": 1,
+  "gf": 13,
+  "ga": 2
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 602712,
+  "side": 0,
+  "gf": 18,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 602712,
+  "side": 1,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 602713,
+  "side": 0,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 602713,
+  "side": 1,
+  "gf": 13,
+  "ga": 2
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 603165,
+  "side": 0,
+  "gf": 15,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 603165,
+  "side": 1,
+  "gf": 16,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 603166,
+  "side": 0,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 603166,
+  "side": 1,
+  "gf": 19,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 603165,
+  "side": 0,
+  "gf": 15,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 603165,
+  "side": 1,
+  "gf": 16,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 603166,
+  "side": 0,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 603166,
+  "side": 1,
+  "gf": 19,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701104,
+  "side": 0,
+  "gf": 20,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701104,
+  "side": 1,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701105,
+  "side": 0,
+  "gf": 18,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701105,
+  "side": 1,
+  "gf": 15,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701104,
+  "side": 0,
+  "gf": 20,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701104,
+  "side": 1,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701105,
+  "side": 0,
+  "gf": 18,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701105,
+  "side": 1,
+  "gf": 15,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701108,
+  "side": 0,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701108,
+  "side": 1,
+  "gf": 17,
+  "ga": 2
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701109,
+  "side": 0,
+  "gf": 16,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701109,
+  "side": 1,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701108,
+  "side": 0,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701108,
+  "side": 1,
+  "gf": 17,
+  "ga": 2
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701109,
+  "side": 0,
+  "gf": 16,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701109,
+  "side": 1,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701112,
+  "side": 0,
+  "gf": 20,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701112,
+  "side": 1,
+  "gf": 16,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701113,
+  "side": 0,
+  "gf": 15,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701113,
+  "side": 1,
+  "gf": 14,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701112,
+  "side": 0,
+  "gf": 20,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701112,
+  "side": 1,
+  "gf": 16,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701113,
+  "side": 0,
+  "gf": 15,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701113,
+  "side": 1,
+  "gf": 14,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701116,
+  "side": 0,
+  "gf": 15,
+  "ga": 2
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701116,
+  "side": 1,
+  "gf": 15,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701117,
+  "side": 0,
+  "gf": 16,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701117,
+  "side": 1,
+  "gf": 14,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701116,
+  "side": 0,
+  "gf": 15,
+  "ga": 2
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701116,
+  "side": 1,
+  "gf": 15,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701117,
+  "side": 0,
+  "gf": 16,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701117,
+  "side": 1,
+  "gf": 14,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701120,
+  "side": 0,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701120,
+  "side": 1,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701121,
+  "side": 0,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701121,
+  "side": 1,
+  "gf": 17,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701120,
+  "side": 0,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701120,
+  "side": 1,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701121,
+  "side": 0,
+  "gf": 18,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701121,
+  "side": 1,
+  "gf": 17,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701124,
+  "side": 0,
+  "gf": 14,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701124,
+  "side": 1,
+  "gf": 16,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701125,
+  "side": 0,
+  "gf": 14,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 0,
+  "seed": 701125,
+  "side": 1,
+  "gf": 17,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701124,
+  "side": 0,
+  "gf": 14,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701124,
+  "side": 1,
+  "gf": 16,
+  "ga": 0
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701125,
+  "side": 0,
+  "gf": 14,
+  "ga": 1
+ },
+ {
+  "opponent": "plan16",
+  "policy": 1,
+  "seed": 701125,
+  "side": 1,
+  "gf": 17,
+  "ga": 1
+ }
+]

@@ -1,0 +1,231 @@
+{
+ "candidate_sha256": "8862132810fc4f0e3d4aedc14d1d17e13f424d9185b83d5842d5eaba2758dd93",
+ "opponent_sha256": {
+  "astra": [
+   "5f9a980291aea46ab31c6ee48f5f811944b01bb6622eb53afde1ed977b786664",
+   "5f9a980291aea46ab31c6ee48f5f811944b01bb6622eb53afde1ed977b786664"
+  ],
+  "player-v5.cpp": [
+   "2c884ca9d96c0c0fdf65fc938c21a3f39e6abbb110b986221872c02921547895",
+   "2c884ca9d96c0c0fdf65fc938c21a3f39e6abbb110b986221872c02921547895"
+  ]
+ },
+ "games": [
+  {
+   "rival": "astra",
+   "seed": 681410,
+   "side": 0,
+   "gf": 1,
+   "ga": 0,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.45367
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.68691
+   },
+   "digest": "2521c64fba9ee08f"
+  },
+  {
+   "rival": "astra",
+   "seed": 681410,
+   "side": 1,
+   "gf": 1,
+   "ga": 1,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.558391
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.6615
+   },
+   "digest": "288cc3834197b2c1"
+  },
+  {
+   "rival": "player-v5.cpp",
+   "seed": 681410,
+   "side": 0,
+   "gf": 3,
+   "ga": 3,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.0856
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.94427
+   },
+   "digest": "4c680eb7f25342fd"
+  },
+  {
+   "rival": "player-v5.cpp",
+   "seed": 681410,
+   "side": 1,
+   "gf": 23,
+   "ga": 23,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.985851
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.12065
+   },
+   "digest": "447ade30f55b0a0c"
+  },
+  {
+   "rival": "astra",
+   "seed": 681411,
+   "side": 0,
+   "gf": 1,
+   "ga": 0,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.5233
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.65781
+   },
+   "digest": "e318384ae8ffd257"
+  },
+  {
+   "rival": "astra",
+   "seed": 681411,
+   "side": 1,
+   "gf": 1,
+   "ga": 1,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.45644
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.89733
+   },
+   "digest": "1449e927adf5fe1a"
+  },
+  {
+   "rival": "player-v5.cpp",
+   "seed": 681411,
+   "side": 0,
+   "gf": 21,
+   "ga": 22,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.31851
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.95975
+   },
+   "digest": "89cfc0ecc257e0ca"
+  },
+  {
+   "rival": "player-v5.cpp",
+   "seed": 681411,
+   "side": 1,
+   "gf": 20,
+   "ga": 19,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.93663
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.98046
+   },
+   "digest": "aca2588a2409aa53"
+  },
+  {
+   "rival": "astra",
+   "seed": 681412,
+   "side": 0,
+   "gf": 1,
+   "ga": 0,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.537519
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.59382
+   },
+   "digest": "db85dc84ddf8a50d"
+  },
+  {
+   "rival": "astra",
+   "seed": 681412,
+   "side": 1,
+   "gf": 1,
+   "ga": 1,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.49777
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.74369
+   },
+   "digest": "c72af0519bc4eeab"
+  },
+  {
+   "rival": "player-v5.cpp",
+   "seed": 681412,
+   "side": 0,
+   "gf": 4,
+   "ga": 4,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.90976
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.31815
+   },
+   "digest": "103e8913ceac3905"
+  },
+  {
+   "rival": "player-v5.cpp",
+   "seed": 681412,
+   "side": 1,
+   "gf": 25,
+   "ga": 24,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.93351
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.02496
+   },
+   "digest": "81e395d0cc87a316"
+  }
+ ]
+}

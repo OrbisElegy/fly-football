@@ -1,0 +1,372 @@
+[
+ {
+  "id": "m_997ce7520c6d9ef6",
+  "name": "PRTS",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_5f6b996d18f44be4",
+  "name": "PRTS",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_c73444285be1f8bc",
+  "name": "弱陪练",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_7c723672ed34215f",
+  "name": "弱陪练",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_13c1db8bc43fb777",
+  "name": "Sariabell的足球队",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_02a660b707d62fd0",
+  "name": "Sariabell的足球队",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_c4800ade4e0a5408",
+  "name": "Phase",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_4827cbbba3966d2e",
+  "name": "Phase",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_93bf8241ee931652",
+  "name": "豆包不是区",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_490349474e57eeeb",
+  "name": "豆包不是区",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_cf429e677bc26e05",
+  "name": "低调的黑客",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_6f4ef7bb06f0f45a",
+  "name": "低调的黑客",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_af27493eba11bb8d",
+  "name": "启发式是对的?",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_012f04db8ba9f596",
+  "name": "启发式是对的?",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_6761ce0be088d222",
+  "name": "PRTS",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_647cff8d1adfb012",
+  "name": "PRTS",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_9bc35a1d63e42772",
+  "name": "Sariabell的足球队",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_52fca2abb2b7d8b5",
+  "name": "Sariabell的足球队",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_f3fc1438defce847",
+  "name": "豆包不是区",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_89e6b8b6991380ca",
+  "name": "豆包不是区",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_8f4d91a6ba9efd0c",
+  "name": "弱陪练",
+  "seat": 0,
+  "spans": [
+   [
+    348,
+    1199
+   ]
+  ]
+ },
+ {
+  "id": "m_8c655c4dc6a5c100",
+  "name": "弱陪练",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_755f434276a08741",
+  "name": "低调的黑客",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_38ac846b5ad5fa73",
+  "name": "低调的黑客",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_9d91d9e401a56bb4",
+  "name": "老实RL,很枯燥吧",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_10c63d86f7ae797e",
+  "name": "老实RL,很枯燥吧",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_cc5af554f526fd94",
+  "name": "启发式是对的?",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_20eb827abf552159",
+  "name": "启发式是对的?",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_39c26286ddfe02d7",
+  "name": "PRTS",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_0033046d3265cd41",
+  "name": "PRTS",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_de320fd054a8a0d0",
+  "name": "Phase",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_bbfae5453ceef5ff",
+  "name": "Phase",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_dc112c4ace67a20e",
+  "name": "MegumiSFC",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_1870a6e9af942939",
+  "name": "MegumiSFC",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_f618767cdd2c434a",
+  "name": "老实RL,很枯燥吧",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_31de849739b4dc18",
+  "name": "老实RL,很枯燥吧",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_9be09cd6281a931b",
+  "name": "MegumiSFC",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_77905ace30b8b588",
+  "name": "MegumiSFC",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_d3dc37aef7426bdc",
+  "name": "212",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_3350807fc9fcc294",
+  "name": "212",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_4c7f4b967e5f23bf",
+  "name": "Neon-High 继续工程师",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_20d691a93b6f467d",
+  "name": "Neon-High 继续工程师",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_bcaf79fe32d3ea25",
+  "name": "Animal279",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_a599c7e93fb8ab00",
+  "name": "Animal279",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_3a055925be35a161",
+  "name": "Alen",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_217c3726f3d5c5eb",
+  "name": "Alen",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_ea3cdc048691f87a",
+  "name": "弱陪练",
+  "seat": 0,
+  "spans": [
+   [
+    431,
+    1199
+   ]
+  ]
+ },
+ {
+  "id": "m_e073d9cb70ff4a71",
+  "name": "弱陪练",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_8d91f1a2b68f0446",
+  "name": "6.3大人神力,您是一点网络不用啊",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_7b858c1ea64388e0",
+  "name": "6.3大人神力,您是一点网络不用啊",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_fda27883cad98250",
+  "name": "Phase",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_ad426974d5fe95f3",
+  "name": "Phase",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_6a198ebd928704ab",
+  "name": "老实RL,很枯燥吧",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_655dd3773d54730e",
+  "name": "老实RL,很枯燥吧",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_c032c37330097857",
+  "name": "低调的黑客",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_b2abe8ce1293e382",
+  "name": "低调的黑客",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_8be561fa8cb021e0",
+  "name": "6.3大人神力,您是一点网络不用啊",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_87ba5fce8a2ef5c0",
+  "name": "6.3大人神力,您是一点网络不用啊",
+  "seat": 1,
+  "spans": []
+ },
+ {
+  "id": "m_3db87245e13434a1",
+  "name": "溺死在三代的世界了吧(悲)",
+  "seat": 0,
+  "spans": []
+ },
+ {
+  "id": "m_2910088a427a2c16",
+  "name": "溺死在三代的世界了吧(悲)",
+  "seat": 1,
+  "spans": []
+ }
+]

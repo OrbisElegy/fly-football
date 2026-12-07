@@ -1,0 +1,267 @@
+[
+ {
+  "opponent": "PRTS",
+  "seed": 925031,
+  "seat": 0,
+  "same_opponent_version": true,
+  "v3": {
+   "gf": 3,
+   "ga": 4,
+   "version": "v_76b346b56a52",
+   "id": "tg_97a4ae25458c6aa2",
+   "origin": "private",
+   "trace": "b_065ba3f17bb3-eeef1847d38c-925031-0.txt",
+   "errors": 0,
+   "stderr_bytes": [
+    0,
+    0
+   ],
+   "opponent_pin_frames": 881,
+   "longest_opponent_pin": 838,
+   "opponent_goal_ticks": [
+    97,
+    154,
+    224,
+    1192
+   ]
+  },
+  "v4": {
+   "gf": 13,
+   "ga": 12,
+   "version": "v_76b346b56a52",
+   "id": "tg_149acf9d5df08e0f",
+   "origin": "private",
+   "trace": "b_065ba3f17bb3-650b0c804877-925031-0.txt",
+   "errors": 0,
+   "stderr_bytes": [
+    1502,
+    1495
+   ],
+   "opponent_pin_frames": 0,
+   "longest_opponent_pin": 0,
+   "opponent_goal_ticks": [
+    98,
+    215,
+    403,
+    444,
+    486,
+    558,
+    627,
+    737,
+    800,
+    873,
+    1034,
+    1165
+   ]
+  }
+ },
+ {
+  "opponent": "PRTS",
+  "seed": 925031,
+  "seat": 1,
+  "same_opponent_version": true,
+  "v3": {
+   "gf": 0,
+   "ga": 1,
+   "version": "v_76b346b56a52",
+   "id": "tg_3bca6c3a4cd2d877",
+   "origin": "private",
+   "trace": "b_065ba3f17bb3-eeef1847d38c-925031-1.txt",
+   "errors": 0,
+   "stderr_bytes": [
+    0,
+    0
+   ],
+   "opponent_pin_frames": 1172,
+   "longest_opponent_pin": 1054,
+   "opponent_goal_ticks": [
+    1193
+   ]
+  },
+  "v4": {
+   "gf": 13,
+   "ga": 12,
+   "version": "v_76b346b56a52",
+   "id": "tg_fe330799a48a7af6",
+   "origin": "private",
+   "trace": "b_065ba3f17bb3-650b0c804877-925031-1.txt",
+   "errors": 0,
+   "stderr_bytes": [
+    1498,
+    1492
+   ],
+   "opponent_pin_frames": 197,
+   "longest_opponent_pin": 197,
+   "opponent_goal_ticks": [
+    279,
+    337,
+    427,
+    468,
+    510,
+    582,
+    656,
+    738,
+    913,
+    987,
+    1091,
+    1165
+   ]
+  }
+ },
+ {
+  "opponent": "DSN90",
+  "seed": 602398762,
+  "seat": 0,
+  "same_opponent_version": true,
+  "v3": {
+   "gf": 11,
+   "ga": 11,
+   "id": "m_4513d75286902664",
+   "version": "v_8c6089c46c43",
+   "origin": "ranked"
+  },
+  "v4": {
+   "gf": 9,
+   "ga": 8,
+   "version": "v_8c6089c46c43",
+   "id": "tg_ca3171985b31c492",
+   "origin": "private",
+   "trace": "b_33c6296f5415-650b0c804877-602398762-0.txt",
+   "errors": 0,
+   "stderr_bytes": [
+    1505,
+    1399
+   ]
+  }
+ },
+ {
+  "opponent": "DSN90",
+  "seed": 602398762,
+  "seat": 1,
+  "same_opponent_version": true,
+  "v3": {
+   "gf": 0,
+   "ga": 1,
+   "id": "m_c1b0f3ad7c21aba3",
+   "version": "v_8c6089c46c43",
+   "origin": "ranked"
+  },
+  "v4": {
+   "gf": 7,
+   "ga": 4,
+   "version": "v_8c6089c46c43",
+   "id": "tg_ff38e5de8d971987",
+   "origin": "private",
+   "trace": "b_33c6296f5415-650b0c804877-602398762-1.txt",
+   "errors": 0,
+   "stderr_bytes": [
+    1499,
+    1186
+   ]
+  }
+ },
+ {
+  "opponent": "yfc7878",
+  "seed": 223602057,
+  "seat": 0,
+  "same_opponent_version": true,
+  "v3": {
+   "gf": 9,
+   "ga": 10,
+   "id": "m_04397f76b2c8ce48",
+   "version": "v_717cb48c34c2",
+   "origin": "ranked"
+  },
+  "v4": {
+   "gf": 12,
+   "ga": 11,
+   "version": "v_717cb48c34c2",
+   "id": "tg_0c8c4cc27d7a082a",
+   "origin": "private",
+   "trace": "b_51294b768dd5-650b0c804877-223602057-0.txt",
+   "errors": 0,
+   "stderr_bytes": [
+    1497,
+    1297
+   ]
+  }
+ },
+ {
+  "opponent": "yfc7878",
+  "seed": 223602057,
+  "seat": 1,
+  "same_opponent_version": true,
+  "v3": {
+   "gf": 5,
+   "ga": 6,
+   "id": "m_6dba97be61783c9a",
+   "version": "v_717cb48c34c2",
+   "origin": "ranked"
+  },
+  "v4": {
+   "gf": 8,
+   "ga": 10,
+   "version": "v_717cb48c34c2",
+   "id": "tg_ec7878c8ae4d081a",
+   "origin": "private",
+   "trace": "b_51294b768dd5-650b0c804877-223602057-1.txt",
+   "errors": 0,
+   "stderr_bytes": [
+    1495,
+    1235
+   ]
+  }
+ },
+ {
+  "opponent": "Lite0812",
+  "seed": 415891139,
+  "seat": 0,
+  "same_opponent_version": true,
+  "v3": {
+   "gf": 11,
+   "ga": 12,
+   "id": "m_9ca1d96029e687b0",
+   "version": "v_7cd6016b481a",
+   "origin": "ranked"
+  },
+  "v4": {
+   "gf": 14,
+   "ga": 14,
+   "version": "v_7cd6016b481a",
+   "id": "tg_2c7789fde15c1131",
+   "origin": "private",
+   "trace": "b_95e61454960e-650b0c804877-415891139-0.txt",
+   "errors": 0,
+   "stderr_bytes": [
+    1498,
+    1494
+   ]
+  }
+ },
+ {
+  "opponent": "Lite0812",
+  "seed": 415891139,
+  "seat": 1,
+  "same_opponent_version": true,
+  "v3": {
+   "gf": 10,
+   "ga": 11,
+   "id": "m_c3282c6354d8a39d",
+   "version": "v_7cd6016b481a",
+   "origin": "ranked"
+  },
+  "v4": {
+   "gf": 12,
+   "ga": 12,
+   "version": "v_7cd6016b481a",
+   "id": "tg_dc7853205b39c4ac",
+   "origin": "private",
+   "trace": "b_95e61454960e-650b0c804877-415891139-1.txt",
+   "errors": 0,
+   "stderr_bytes": [
+    1500,
+    1493
+   ]
+  }
+ }
+]

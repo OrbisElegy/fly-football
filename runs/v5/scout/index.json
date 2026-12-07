@@ -1,0 +1,784 @@
+[
+ {
+  "id": "m_997ce7520c6d9ef6",
+  "pair": "pair_bf5c3acbc857726b",
+  "seed": 917655891,
+  "seat": 0,
+  "name": "PRTS",
+  "bot_id": "b_065ba3f17bb3",
+  "opp_version": "v_76b346b56a52",
+  "published": 1796646727,
+  "score": [
+   9,
+   9
+  ],
+  "gf": 9,
+  "ga": 9,
+  "path": "runs/v5/scout/replays/m_997ce7520c6d9ef6.txt"
+ },
+ {
+  "id": "m_5f6b996d18f44be4",
+  "pair": "pair_bf5c3acbc857726b",
+  "seed": 917655891,
+  "seat": 1,
+  "name": "PRTS",
+  "bot_id": "b_065ba3f17bb3",
+  "opp_version": "v_76b346b56a52",
+  "published": 1796646727,
+  "score": [
+   8,
+   4
+  ],
+  "gf": 4,
+  "ga": 8,
+  "path": "runs/v5/scout/replays/m_5f6b996d18f44be4.txt"
+ },
+ {
+  "id": "m_c73444285be1f8bc",
+  "pair": "pair_cd93c0b63de979ab",
+  "seed": 351680287,
+  "seat": 0,
+  "name": "弱陪练",
+  "bot_id": "b_4629e826dce4",
+  "opp_version": "v_8924a000e0ac",
+  "published": 1796646695,
+  "score": [
+   13,
+   15
+  ],
+  "gf": 13,
+  "ga": 15,
+  "path": "runs/v5/scout/replays/m_c73444285be1f8bc.txt"
+ },
+ {
+  "id": "m_7c723672ed34215f",
+  "pair": "pair_cd93c0b63de979ab",
+  "seed": 351680287,
+  "seat": 1,
+  "name": "弱陪练",
+  "bot_id": "b_4629e826dce4",
+  "opp_version": "v_8924a000e0ac",
+  "published": 1796646695,
+  "score": [
+   16,
+   14
+  ],
+  "gf": 14,
+  "ga": 16,
+  "path": "runs/v5/scout/replays/m_7c723672ed34215f.txt"
+ },
+ {
+  "id": "m_13c1db8bc43fb777",
+  "pair": "pair_ffcc23b3b51ca106",
+  "seed": 1319930470,
+  "seat": 1,
+  "name": "Sariabell的足球队",
+  "bot_id": "b_d5cf01a3b007",
+  "opp_version": "v_e6d767cef239",
+  "published": 1796646663,
+  "score": [
+   4,
+   3
+  ],
+  "gf": 3,
+  "ga": 4,
+  "path": "runs/v5/scout/replays/m_13c1db8bc43fb777.txt"
+ },
+ {
+  "id": "m_02a660b707d62fd0",
+  "pair": "pair_ffcc23b3b51ca106",
+  "seed": 1319930470,
+  "seat": 0,
+  "name": "Sariabell的足球队",
+  "bot_id": "b_d5cf01a3b007",
+  "opp_version": "v_e6d767cef239",
+  "published": 1796646663,
+  "score": [
+   13,
+   12
+  ],
+  "gf": 13,
+  "ga": 12,
+  "path": "runs/v5/scout/replays/m_02a660b707d62fd0.txt"
+ },
+ {
+  "id": "m_c4800ade4e0a5408",
+  "pair": "pair_31dc9d7c5020ef30",
+  "seed": 339081066,
+  "seat": 1,
+  "name": "Phase",
+  "bot_id": "b_213db2ab320c",
+  "opp_version": "v_4c8579eb772c",
+  "published": 1796646655,
+  "score": [
+   1,
+   0
+  ],
+  "gf": 0,
+  "ga": 1,
+  "path": "runs/v5/scout/replays/m_c4800ade4e0a5408.txt"
+ },
+ {
+  "id": "m_4827cbbba3966d2e",
+  "pair": "pair_31dc9d7c5020ef30",
+  "seed": 339081066,
+  "seat": 0,
+  "name": "Phase",
+  "bot_id": "b_213db2ab320c",
+  "opp_version": "v_4c8579eb772c",
+  "published": 1796646655,
+  "score": [
+   15,
+   16
+  ],
+  "gf": 15,
+  "ga": 16,
+  "path": "runs/v5/scout/replays/m_4827cbbba3966d2e.txt"
+ },
+ {
+  "id": "m_93bf8241ee931652",
+  "pair": "pair_e2184de9a56341bd",
+  "seed": 1973996381,
+  "seat": 1,
+  "name": "豆包不是区",
+  "bot_id": "b_71433a36699b",
+  "opp_version": "v_f83706e76b0b",
+  "published": 1796646650,
+  "score": [
+   13,
+   12
+  ],
+  "gf": 12,
+  "ga": 13,
+  "path": "runs/v5/scout/replays/m_93bf8241ee931652.txt"
+ },
+ {
+  "id": "m_490349474e57eeeb",
+  "pair": "pair_e2184de9a56341bd",
+  "seed": 1973996381,
+  "seat": 0,
+  "name": "豆包不是区",
+  "bot_id": "b_71433a36699b",
+  "opp_version": "v_f83706e76b0b",
+  "published": 1796646650,
+  "score": [
+   8,
+   10
+  ],
+  "gf": 8,
+  "ga": 10,
+  "path": "runs/v5/scout/replays/m_490349474e57eeeb.txt"
+ },
+ {
+  "id": "m_cf429e677bc26e05",
+  "pair": "pair_b95ca996457e7104",
+  "seed": 1887078340,
+  "seat": 1,
+  "name": "低调的黑客",
+  "bot_id": "b_4c559e88ca13",
+  "opp_version": "v_2a11a9beecfc",
+  "published": 1796646627,
+  "score": [
+   13,
+   9
+  ],
+  "gf": 9,
+  "ga": 13,
+  "path": "runs/v5/scout/replays/m_cf429e677bc26e05.txt"
+ },
+ {
+  "id": "m_6f4ef7bb06f0f45a",
+  "pair": "pair_b95ca996457e7104",
+  "seed": 1887078340,
+  "seat": 0,
+  "name": "低调的黑客",
+  "bot_id": "b_4c559e88ca13",
+  "opp_version": "v_2a11a9beecfc",
+  "published": 1796646627,
+  "score": [
+   7,
+   10
+  ],
+  "gf": 7,
+  "ga": 10,
+  "path": "runs/v5/scout/replays/m_6f4ef7bb06f0f45a.txt"
+ },
+ {
+  "id": "m_af27493eba11bb8d",
+  "pair": "pair_1f99a5e8478168ec",
+  "seed": 1496806383,
+  "seat": 1,
+  "name": "启发式是对的?",
+  "bot_id": "b_afb5c65e7440",
+  "opp_version": "v_3ad993826800",
+  "published": 1796646601,
+  "score": [
+   1,
+   0
+  ],
+  "gf": 0,
+  "ga": 1,
+  "path": "runs/v5/scout/replays/m_af27493eba11bb8d.txt"
+ },
+ {
+  "id": "m_012f04db8ba9f596",
+  "pair": "pair_1f99a5e8478168ec",
+  "seed": 1496806383,
+  "seat": 0,
+  "name": "启发式是对的?",
+  "bot_id": "b_afb5c65e7440",
+  "opp_version": "v_3ad993826800",
+  "published": 1796646601,
+  "score": [
+   1,
+   1
+  ],
+  "gf": 1,
+  "ga": 1,
+  "path": "runs/v5/scout/replays/m_012f04db8ba9f596.txt"
+ },
+ {
+  "id": "m_6761ce0be088d222",
+  "pair": "pair_f1f94d94ef7969bb",
+  "seed": 1899075174,
+  "seat": 1,
+  "name": "PRTS",
+  "bot_id": "b_065ba3f17bb3",
+  "opp_version": "v_76b346b56a52",
+  "published": 1796646584,
+  "score": [
+   7,
+   7
+  ],
+  "gf": 7,
+  "ga": 7,
+  "path": "runs/v5/scout/replays/m_6761ce0be088d222.txt"
+ },
+ {
+  "id": "m_647cff8d1adfb012",
+  "pair": "pair_f1f94d94ef7969bb",
+  "seed": 1899075174,
+  "seat": 0,
+  "name": "PRTS",
+  "bot_id": "b_065ba3f17bb3",
+  "opp_version": "v_76b346b56a52",
+  "published": 1796646584,
+  "score": [
+   10,
+   10
+  ],
+  "gf": 10,
+  "ga": 10,
+  "path": "runs/v5/scout/replays/m_647cff8d1adfb012.txt"
+ },
+ {
+  "id": "m_9bc35a1d63e42772",
+  "pair": "pair_c786bc51f73e498a",
+  "seed": 1704539239,
+  "seat": 1,
+  "name": "Sariabell的足球队",
+  "bot_id": "b_d5cf01a3b007",
+  "opp_version": "v_e6d767cef239",
+  "published": 1796646540,
+  "score": [
+   16,
+   9
+  ],
+  "gf": 9,
+  "ga": 16,
+  "path": "runs/v5/scout/replays/m_9bc35a1d63e42772.txt"
+ },
+ {
+  "id": "m_52fca2abb2b7d8b5",
+  "pair": "pair_c786bc51f73e498a",
+  "seed": 1704539239,
+  "seat": 0,
+  "name": "Sariabell的足球队",
+  "bot_id": "b_d5cf01a3b007",
+  "opp_version": "v_e6d767cef239",
+  "published": 1796646540,
+  "score": [
+   10,
+   11
+  ],
+  "gf": 10,
+  "ga": 11,
+  "path": "runs/v5/scout/replays/m_52fca2abb2b7d8b5.txt"
+ },
+ {
+  "id": "m_f3fc1438defce847",
+  "pair": "pair_f8f79e0c2d595c48",
+  "seed": 669301677,
+  "seat": 0,
+  "name": "豆包不是区",
+  "bot_id": "b_71433a36699b",
+  "opp_version": "v_f83706e76b0b",
+  "published": 1796646520,
+  "score": [
+   10,
+   10
+  ],
+  "gf": 10,
+  "ga": 10,
+  "path": "runs/v5/scout/replays/m_f3fc1438defce847.txt"
+ },
+ {
+  "id": "m_89e6b8b6991380ca",
+  "pair": "pair_f8f79e0c2d595c48",
+  "seed": 669301677,
+  "seat": 1,
+  "name": "豆包不是区",
+  "bot_id": "b_71433a36699b",
+  "opp_version": "v_f83706e76b0b",
+  "published": 1796646520,
+  "score": [
+   12,
+   11
+  ],
+  "gf": 11,
+  "ga": 12,
+  "path": "runs/v5/scout/replays/m_89e6b8b6991380ca.txt"
+ },
+ {
+  "id": "m_8f4d91a6ba9efd0c",
+  "pair": "pair_ac21f0d7e35fa791",
+  "seed": 952947511,
+  "seat": 0,
+  "name": "弱陪练",
+  "bot_id": "b_4629e826dce4",
+  "opp_version": "v_8924a000e0ac",
+  "published": 1796646493,
+  "score": [
+   1,
+   2
+  ],
+  "gf": 1,
+  "ga": 2,
+  "path": "runs/v5/scout/replays/m_8f4d91a6ba9efd0c.txt"
+ },
+ {
+  "id": "m_8c655c4dc6a5c100",
+  "pair": "pair_ac21f0d7e35fa791",
+  "seed": 952947511,
+  "seat": 1,
+  "name": "弱陪练",
+  "bot_id": "b_4629e826dce4",
+  "opp_version": "v_8924a000e0ac",
+  "published": 1796646493,
+  "score": [
+   8,
+   6
+  ],
+  "gf": 6,
+  "ga": 8,
+  "path": "runs/v5/scout/replays/m_8c655c4dc6a5c100.txt"
+ },
+ {
+  "id": "m_755f434276a08741",
+  "pair": "pair_9b56167047555303",
+  "seed": 563568110,
+  "seat": 1,
+  "name": "低调的黑客",
+  "bot_id": "b_4c559e88ca13",
+  "opp_version": "v_2a11a9beecfc",
+  "published": 1796646488,
+  "score": [
+   11,
+   8
+  ],
+  "gf": 8,
+  "ga": 11,
+  "path": "runs/v5/scout/replays/m_755f434276a08741.txt"
+ },
+ {
+  "id": "m_38ac846b5ad5fa73",
+  "pair": "pair_9b56167047555303",
+  "seed": 563568110,
+  "seat": 0,
+  "name": "低调的黑客",
+  "bot_id": "b_4c559e88ca13",
+  "opp_version": "v_2a11a9beecfc",
+  "published": 1796646488,
+  "score": [
+   9,
+   9
+  ],
+  "gf": 9,
+  "ga": 9,
+  "path": "runs/v5/scout/replays/m_38ac846b5ad5fa73.txt"
+ },
+ {
+  "id": "m_9d91d9e401a56bb4",
+  "pair": "pair_e3e2c1bea84edc0e",
+  "seed": 1690980884,
+  "seat": 0,
+  "name": "老实RL,很枯燥吧",
+  "bot_id": "b_b8d870007124",
+  "opp_version": "v_6cfe5adf1816",
+  "published": 1796646462,
+  "score": [
+   9,
+   10
+  ],
+  "gf": 9,
+  "ga": 10,
+  "path": "runs/v5/scout/replays/m_9d91d9e401a56bb4.txt"
+ },
+ {
+  "id": "m_10c63d86f7ae797e",
+  "pair": "pair_e3e2c1bea84edc0e",
+  "seed": 1690980884,
+  "seat": 1,
+  "name": "老实RL,很枯燥吧",
+  "bot_id": "b_b8d870007124",
+  "opp_version": "v_6cfe5adf1816",
+  "published": 1796646462,
+  "score": [
+   6,
+   4
+  ],
+  "gf": 4,
+  "ga": 6,
+  "path": "runs/v5/scout/replays/m_10c63d86f7ae797e.txt"
+ },
+ {
+  "id": "m_cc5af554f526fd94",
+  "pair": "pair_af051f88623694e0",
+  "seed": 363448751,
+  "seat": 0,
+  "name": "启发式是对的?",
+  "bot_id": "b_afb5c65e7440",
+  "opp_version": "v_3ad993826800",
+  "published": 1796646459,
+  "score": [
+   1,
+   1
+  ],
+  "gf": 1,
+  "ga": 1,
+  "path": "runs/v5/scout/replays/m_cc5af554f526fd94.txt"
+ },
+ {
+  "id": "m_20eb827abf552159",
+  "pair": "pair_af051f88623694e0",
+  "seed": 363448751,
+  "seat": 1,
+  "name": "启发式是对的?",
+  "bot_id": "b_afb5c65e7440",
+  "opp_version": "v_3ad993826800",
+  "published": 1796646459,
+  "score": [
+   1,
+   0
+  ],
+  "gf": 0,
+  "ga": 1,
+  "path": "runs/v5/scout/replays/m_20eb827abf552159.txt"
+ },
+ {
+  "id": "m_39c26286ddfe02d7",
+  "pair": "pair_601eb2e137f29058",
+  "seed": 1665864222,
+  "seat": 0,
+  "name": "PRTS",
+  "bot_id": "b_065ba3f17bb3",
+  "opp_version": "v_76b346b56a52",
+  "published": 1796646444,
+  "score": [
+   7,
+   8
+  ],
+  "gf": 7,
+  "ga": 8,
+  "path": "runs/v5/scout/replays/m_39c26286ddfe02d7.txt"
+ },
+ {
+  "id": "m_0033046d3265cd41",
+  "pair": "pair_601eb2e137f29058",
+  "seed": 1665864222,
+  "seat": 1,
+  "name": "PRTS",
+  "bot_id": "b_065ba3f17bb3",
+  "opp_version": "v_76b346b56a52",
+  "published": 1796646444,
+  "score": [
+   7,
+   7
+  ],
+  "gf": 7,
+  "ga": 7,
+  "path": "runs/v5/scout/replays/m_0033046d3265cd41.txt"
+ },
+ {
+  "id": "m_de320fd054a8a0d0",
+  "pair": "pair_3871b0066d74db12",
+  "seed": 706284608,
+  "seat": 0,
+  "name": "Phase",
+  "bot_id": "b_213db2ab320c",
+  "opp_version": "v_4c8579eb772c",
+  "published": 1796646429,
+  "score": [
+   14,
+   14
+  ],
+  "gf": 14,
+  "ga": 14,
+  "path": "runs/v5/scout/replays/m_de320fd054a8a0d0.txt"
+ },
+ {
+  "id": "m_bbfae5453ceef5ff",
+  "pair": "pair_3871b0066d74db12",
+  "seed": 706284608,
+  "seat": 1,
+  "name": "Phase",
+  "bot_id": "b_213db2ab320c",
+  "opp_version": "v_4c8579eb772c",
+  "published": 1796646429,
+  "score": [
+   1,
+   0
+  ],
+  "gf": 0,
+  "ga": 1,
+  "path": "runs/v5/scout/replays/m_bbfae5453ceef5ff.txt"
+ },
+ {
+  "id": "m_dc112c4ace67a20e",
+  "pair": "pair_f0db5bcf132e853b",
+  "seed": 1633980456,
+  "seat": 1,
+  "name": "MegumiSFC",
+  "bot_id": "b_e39d7192140c",
+  "opp_version": "v_2cd4d4fe3ff6",
+  "published": 1796645596,
+  "score": [
+   14,
+   12
+  ],
+  "gf": 12,
+  "ga": 14,
+  "path": "runs/v5/scout/replays/m_dc112c4ace67a20e.txt"
+ },
+ {
+  "id": "m_1870a6e9af942939",
+  "pair": "pair_f0db5bcf132e853b",
+  "seed": 1633980456,
+  "seat": 0,
+  "name": "MegumiSFC",
+  "bot_id": "b_e39d7192140c",
+  "opp_version": "v_2cd4d4fe3ff6",
+  "published": 1796645596,
+  "score": [
+   16,
+   16
+  ],
+  "gf": 16,
+  "ga": 16,
+  "path": "runs/v5/scout/replays/m_1870a6e9af942939.txt"
+ },
+ {
+  "id": "m_f618767cdd2c434a",
+  "pair": "pair_03c6c5a938e1346a",
+  "seed": 1114999947,
+  "seat": 1,
+  "name": "老实RL,很枯燥吧",
+  "bot_id": "b_b8d870007124",
+  "opp_version": "v_6cfe5adf1816",
+  "published": 1796645206,
+  "score": [
+   7,
+   6
+  ],
+  "gf": 6,
+  "ga": 7,
+  "path": "runs/v5/scout/replays/m_f618767cdd2c434a.txt"
+ },
+ {
+  "id": "m_31de849739b4dc18",
+  "pair": "pair_03c6c5a938e1346a",
+  "seed": 1114999947,
+  "seat": 0,
+  "name": "老实RL,很枯燥吧",
+  "bot_id": "b_b8d870007124",
+  "opp_version": "v_6cfe5adf1816",
+  "published": 1796645206,
+  "score": [
+   9,
+   8
+  ],
+  "gf": 9,
+  "ga": 8,
+  "path": "runs/v5/scout/replays/m_31de849739b4dc18.txt"
+ },
+ {
+  "id": "m_9be09cd6281a931b",
+  "pair": "pair_938a4fb3e4ffb1cd",
+  "seed": 1312438550,
+  "seat": 1,
+  "name": "MegumiSFC",
+  "bot_id": "b_e39d7192140c",
+  "opp_version": "v_2cd4d4fe3ff6",
+  "published": 1796645060,
+  "score": [
+   14,
+   13
+  ],
+  "gf": 13,
+  "ga": 14,
+  "path": "runs/v5/scout/replays/m_9be09cd6281a931b.txt"
+ },
+ {
+  "id": "m_77905ace30b8b588",
+  "pair": "pair_938a4fb3e4ffb1cd",
+  "seed": 1312438550,
+  "seat": 0,
+  "name": "MegumiSFC",
+  "bot_id": "b_e39d7192140c",
+  "opp_version": "v_2cd4d4fe3ff6",
+  "published": 1796645060,
+  "score": [
+   12,
+   14
+  ],
+  "gf": 12,
+  "ga": 14,
+  "path": "runs/v5/scout/replays/m_77905ace30b8b588.txt"
+ },
+ {
+  "id": "m_d3dc37aef7426bdc",
+  "pair": "pair_57abd6ac6d8c64a4",
+  "seed": 1997059730,
+  "seat": 0,
+  "name": "212",
+  "bot_id": "b_cace5a829126",
+  "opp_version": "v_91c6d147f6fa",
+  "published": 1796644313,
+  "score": [
+   12,
+   12
+  ],
+  "gf": 12,
+  "ga": 12,
+  "path": "runs/v5/scout/replays/m_d3dc37aef7426bdc.txt"
+ },
+ {
+  "id": "m_3350807fc9fcc294",
+  "pair": "pair_57abd6ac6d8c64a4",
+  "seed": 1997059730,
+  "seat": 1,
+  "name": "212",
+  "bot_id": "b_cace5a829126",
+  "opp_version": "v_91c6d147f6fa",
+  "published": 1796644313,
+  "score": [
+   11,
+   9
+  ],
+  "gf": 9,
+  "ga": 11,
+  "path": "runs/v5/scout/replays/m_3350807fc9fcc294.txt"
+ },
+ {
+  "id": "m_4c7f4b967e5f23bf",
+  "pair": "pair_882199b4c6ab55d9",
+  "seed": 1294633760,
+  "seat": 0,
+  "name": "Neon-High 继续工程师",
+  "bot_id": "b_23f5ed488d7d",
+  "opp_version": "v_f7bb5aa8722e",
+  "published": 1796644240,
+  "score": [
+   11,
+   13
+  ],
+  "gf": 11,
+  "ga": 13,
+  "path": "runs/v5/scout/replays/m_4c7f4b967e5f23bf.txt"
+ },
+ {
+  "id": "m_20d691a93b6f467d",
+  "pair": "pair_882199b4c6ab55d9",
+  "seed": 1294633760,
+  "seat": 1,
+  "name": "Neon-High 继续工程师",
+  "bot_id": "b_23f5ed488d7d",
+  "opp_version": "v_f7bb5aa8722e",
+  "published": 1796644240,
+  "score": [
+   11,
+   10
+  ],
+  "gf": 10,
+  "ga": 11,
+  "path": "runs/v5/scout/replays/m_20d691a93b6f467d.txt"
+ },
+ {
+  "id": "m_bcaf79fe32d3ea25",
+  "pair": "pair_6194620f1cfc9478",
+  "seed": 817617113,
+  "seat": 1,
+  "name": "Animal279",
+  "bot_id": "b_736f870709e2",
+  "opp_version": "v_8411a0d3124d",
+  "published": 1796644204,
+  "score": [
+   14,
+   13
+  ],
+  "gf": 13,
+  "ga": 14,
+  "path": "runs/v5/scout/replays/m_bcaf79fe32d3ea25.txt"
+ },
+ {
+  "id": "m_a599c7e93fb8ab00",
+  "pair": "pair_6194620f1cfc9478",
+  "seed": 817617113,
+  "seat": 0,
+  "name": "Animal279",
+  "bot_id": "b_736f870709e2",
+  "opp_version": "v_8411a0d3124d",
+  "published": 1796644204,
+  "score": [
+   14,
+   14
+  ],
+  "gf": 14,
+  "ga": 14,
+  "path": "runs/v5/scout/replays/m_a599c7e93fb8ab00.txt"
+ },
+ {
+  "id": "m_3a055925be35a161",
+  "pair": "pair_90114ce139c0312d",
+  "seed": 501658372,
+  "seat": 1,
+  "name": "Alen",
+  "bot_id": "b_d166e7561f13",
+  "opp_version": "v_9da10eb64d90",
+  "published": 1796644160,
+  "score": [
+   1,
+   1
+  ],
+  "gf": 1,
+  "ga": 1,
+  "path": "runs/v5/scout/replays/m_3a055925be35a161.txt"
+ },
+ {
+  "id": "m_217c3726f3d5c5eb",
+  "pair": "pair_90114ce139c0312d",
+  "seed": 501658372,
+  "seat": 0,
+  "name": "Alen",
+  "bot_id": "b_d166e7561f13",
+  "opp_version": "v_9da10eb64d90",
+  "published": 1796644160,
+  "score": [
+   12,
+   12
+  ],
+  "gf": 12,
+  "ga": 12,
+  "path": "runs/v5/scout/replays/m_217c3726f3d5c5eb.txt"
+ }
+]

@@ -1,0 +1,1027 @@
+{
+  "possessions": [
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 0,
+      "age": 45,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 4
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 46,
+      "age": 32,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 5
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 79,
+      "age": 66,
+      "kind": "own",
+      "outcome": "ga",
+      "kicks": 7
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 146,
+      "age": 65,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 8
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 212,
+      "age": 257,
+      "kind": "slow_diagonal",
+      "outcome": "gf",
+      "kicks": 68
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 470,
+      "age": 39,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 5
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 510,
+      "age": 37,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 5
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 548,
+      "age": 27,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 4
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 576,
+      "age": 65,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 9
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 642,
+      "age": 49,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 8
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 692,
+      "age": 95,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 14
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 788,
+      "age": 63,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 9
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 852,
+      "age": 61,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 10
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 914,
+      "age": 51,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 7
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 966,
+      "age": 30,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 3
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 997,
+      "age": 98,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 15
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 1096,
+      "age": 63,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 11
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 1160,
+      "age": 33,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 4
+    },
+    {
+      "match": "m_997ce7520c6d9ef6",
+      "seed": 917655891,
+      "seat": 0,
+      "t": 1194,
+      "age": 6,
+      "kind": "own",
+      "outcome": "end",
+      "kicks": 1
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 0,
+      "age": 313,
+      "kind": "slow_diagonal",
+      "outcome": "ga",
+      "kicks": 80
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 314,
+      "age": 40,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 5
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 355,
+      "age": 249,
+      "kind": "slow_diagonal",
+      "outcome": "ga",
+      "kicks": 73
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 605,
+      "age": 50,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 7
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 656,
+      "age": 8,
+      "kind": "direct",
+      "outcome": "ga",
+      "kicks": 1
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 665,
+      "age": 38,
+      "kind": "own",
+      "outcome": "ga",
+      "kicks": 8
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 704,
+      "age": 70,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 9
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 775,
+      "age": 32,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 4
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 808,
+      "age": 70,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 8
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 879,
+      "age": 72,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 12
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 952,
+      "age": 139,
+      "kind": "own",
+      "outcome": "ga",
+      "kicks": 19
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 1092,
+      "age": 78,
+      "kind": "own",
+      "outcome": "ga",
+      "kicks": 10
+    },
+    {
+      "match": "m_5f6b996d18f44be4",
+      "seed": 917655891,
+      "seat": 1,
+      "t": 1171,
+      "age": 29,
+      "kind": "own",
+      "outcome": "end",
+      "kicks": 3
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 0,
+      "age": 295,
+      "kind": "slow_diagonal",
+      "outcome": "ga",
+      "kicks": 76
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 296,
+      "age": 47,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 6
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 344,
+      "age": 242,
+      "kind": "slow_diagonal",
+      "outcome": "ga",
+      "kicks": 72
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 587,
+      "age": 59,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 6
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 647,
+      "age": 58,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 9
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 706,
+      "age": 45,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 6
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 752,
+      "age": 38,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 5
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 791,
+      "age": 102,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 16
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 894,
+      "age": 38,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 7
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 933,
+      "age": 65,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 11
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 999,
+      "age": 27,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 4
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 1027,
+      "age": 36,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 4
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 1064,
+      "age": 63,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 7
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 1128,
+      "age": 62,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 9
+    },
+    {
+      "match": "m_6761ce0be088d222",
+      "seed": 1899075174,
+      "seat": 1,
+      "t": 1191,
+      "age": 9,
+      "kind": "other",
+      "outcome": "end",
+      "kicks": 2
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 0,
+      "age": 72,
+      "kind": "own",
+      "outcome": "ga",
+      "kicks": 10
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 73,
+      "age": 100,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 16
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 174,
+      "age": 77,
+      "kind": "slow_diagonal",
+      "outcome": "ga",
+      "kicks": 12
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 252,
+      "age": 33,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 4
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 286,
+      "age": 240,
+      "kind": "slow_diagonal",
+      "outcome": "ga",
+      "kicks": 71
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 527,
+      "age": 42,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 5
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 570,
+      "age": 38,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 5
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 609,
+      "age": 102,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 16
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 712,
+      "age": 38,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 7
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 751,
+      "age": 65,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 11
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 817,
+      "age": 27,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 4
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 845,
+      "age": 36,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 4
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 882,
+      "age": 63,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 7
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 946,
+      "age": 62,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 9
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 1009,
+      "age": 32,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 5
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 1042,
+      "age": 61,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 9
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 1104,
+      "age": 28,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 4
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 1133,
+      "age": 8,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 1
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 1142,
+      "age": 8,
+      "kind": "direct",
+      "outcome": "ga",
+      "kicks": 1
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 1151,
+      "age": 42,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 6
+    },
+    {
+      "match": "m_647cff8d1adfb012",
+      "seed": 1899075174,
+      "seat": 0,
+      "t": 1194,
+      "age": 6,
+      "kind": "other",
+      "outcome": "end",
+      "kicks": 1
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 0,
+      "age": 82,
+      "kind": "own",
+      "outcome": "ga",
+      "kicks": 12
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 83,
+      "age": 38,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 5
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 122,
+      "age": 255,
+      "kind": "slow_diagonal",
+      "outcome": "ga",
+      "kicks": 74
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 378,
+      "age": 73,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 10
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 452,
+      "age": 246,
+      "kind": "slow_diagonal",
+      "outcome": "ga",
+      "kicks": 73
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 699,
+      "age": 30,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 4
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 730,
+      "age": 56,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 8
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 787,
+      "age": 56,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 7
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 844,
+      "age": 34,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 4
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 879,
+      "age": 99,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 16
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 979,
+      "age": 34,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 5
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 1014,
+      "age": 45,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 7
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 1060,
+      "age": 52,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 8
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 1113,
+      "age": 60,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 8
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 1174,
+      "age": 23,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 3
+    },
+    {
+      "match": "m_39c26286ddfe02d7",
+      "seed": 1665864222,
+      "seat": 0,
+      "t": 1198,
+      "age": 2,
+      "kind": "own",
+      "outcome": "end",
+      "kicks": 1
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 0,
+      "age": 242,
+      "kind": "slow_diagonal",
+      "outcome": "ga",
+      "kicks": 72
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 243,
+      "age": 57,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 8
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 301,
+      "age": 233,
+      "kind": "slow_diagonal",
+      "outcome": "ga",
+      "kicks": 69
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 535,
+      "age": 85,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 12
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 621,
+      "age": 32,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 5
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 654,
+      "age": 76,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 10
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 731,
+      "age": 37,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 7
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 769,
+      "age": 51,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 7
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 821,
+      "age": 50,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 7
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 872,
+      "age": 95,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 12
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 968,
+      "age": 27,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 4
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 996,
+      "age": 33,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 5
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 1030,
+      "age": 86,
+      "kind": "fast_bank",
+      "outcome": "ga",
+      "kicks": 14
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 1117,
+      "age": 58,
+      "kind": "own",
+      "outcome": "gf",
+      "kicks": 6
+    },
+    {
+      "match": "m_0033046d3265cd41",
+      "seed": 1665864222,
+      "seat": 1,
+      "t": 1176,
+      "age": 24,
+      "kind": "fast_bank",
+      "outcome": "end",
+      "kicks": 2
+    }
+  ],
+  "by_type": {
+    "own": {
+      "gf": 43,
+      "ga": 6,
+      "end": 3
+    },
+    "fast_bank": {
+      "ga": 31,
+      "end": 1
+    },
+    "slow_diagonal": {
+      "gf": 1,
+      "ga": 10
+    },
+    "direct": {
+      "ga": 2
+    },
+    "other": {
+      "end": 2
+    }
+  },
+  "moving_trigger_all_opponents": {
+    "PRTS": {
+      "matches": 6,
+      "segments": 10,
+      "frames": 944
+    },
+    "弱陪练": {
+      "matches": 4,
+      "segments": 4,
+      "frames": 357
+    }
+  }
+}

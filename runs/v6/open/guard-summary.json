@@ -1,0 +1,54 @@
+{
+  "sha256": "caf6cc6670575ee1c1f70003a9ad8f6d99e373db7f922b5af00a9c84ff262ced",
+  "astra_v5": {
+    "win": 17,
+    "draw": 10,
+    "loss": 1,
+    "goal_difference": 18,
+    "faults": 0,
+    "peak_ms": 1.43061
+  },
+  "astra_candidate": {
+    "win": 17,
+    "draw": 10,
+    "loss": 1,
+    "goal_difference": 18,
+    "faults": 0,
+    "peak_ms": 1.35426
+  },
+  "identical_scores": 28,
+  "v26_official_baseline_replay_branches": {
+    "horizon": 100,
+    "triggered": 11,
+    "v5_next_goal_ours": 9,
+    "candidate_next_goal_ours": 11
+  },
+  "ranked_weak_replay_branches": {
+    "horizon": 100,
+    "triggered": 103,
+    "paired_reactive_results": {
+      "control": [
+        86,
+        12,
+        5
+      ],
+      "candidate": [
+        97,
+        6,
+        0
+      ]
+    },
+    "paired_fixed_action_results": {
+      "control": [
+        76,
+        20,
+        7
+      ],
+      "candidate": [
+        100,
+        3,
+        0
+      ]
+    }
+  }
+}

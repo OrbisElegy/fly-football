@@ -1,0 +1,962 @@
+[
+ {
+  "opponent": "astra",
+  "seed": 934620,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934620,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934621,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934621,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934622,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934622,
+  "side": 1,
+  "baseline": [
+   3,
+   1
+  ],
+  "score": [
+   3,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934623,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934623,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934624,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934624,
+  "side": 1,
+  "baseline": [
+   2,
+   2
+  ],
+  "score": [
+   2,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934625,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934625,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934626,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934626,
+  "side": 1,
+  "baseline": [
+   2,
+   1
+  ],
+  "score": [
+   2,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934627,
+  "side": 0,
+  "baseline": [
+   10,
+   9
+  ],
+  "score": [
+   10,
+   9
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934627,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934628,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934628,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934629,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934629,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934630,
+  "side": 0,
+  "baseline": [
+   12,
+   14
+  ],
+  "score": [
+   12,
+   14
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934630,
+  "side": 1,
+  "baseline": [
+   2,
+   1
+  ],
+  "score": [
+   2,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934631,
+  "side": 0,
+  "baseline": [
+   13,
+   14
+  ],
+  "score": [
+   13,
+   14
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934631,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934632,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934632,
+  "side": 1,
+  "baseline": [
+   2,
+   1
+  ],
+  "score": [
+   2,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934633,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934633,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934634,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934634,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934635,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934635,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934636,
+  "side": 0,
+  "baseline": [
+   13,
+   11
+  ],
+  "score": [
+   13,
+   11
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934636,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934637,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934637,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934638,
+  "side": 0,
+  "baseline": [
+   13,
+   15
+  ],
+  "score": [
+   13,
+   15
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934638,
+  "side": 1,
+  "baseline": [
+   2,
+   2
+  ],
+  "score": [
+   2,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934639,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934639,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934640,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934640,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934641,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934641,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934642,
+  "side": 0,
+  "baseline": [
+   0,
+   0
+  ],
+  "score": [
+   0,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934642,
+  "side": 1,
+  "baseline": [
+   2,
+   2
+  ],
+  "score": [
+   2,
+   2
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934643,
+  "side": 0,
+  "baseline": [
+   12,
+   8
+  ],
+  "score": [
+   12,
+   8
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934643,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934644,
+  "side": 0,
+  "baseline": [
+   12,
+   11
+  ],
+  "score": [
+   12,
+   11
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934644,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934645,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934645,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934646,
+  "side": 0,
+  "baseline": [
+   11,
+   11
+  ],
+  "score": [
+   11,
+   11
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934646,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934647,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934647,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934648,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934648,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934649,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934649,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934650,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934650,
+  "side": 1,
+  "baseline": [
+   1,
+   1
+  ],
+  "score": [
+   1,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934651,
+  "side": 0,
+  "baseline": [
+   1,
+   0
+  ],
+  "score": [
+   1,
+   0
+  ],
+  "same_digest": true,
+  "faults": 0
+ },
+ {
+  "opponent": "astra",
+  "seed": 934651,
+  "side": 1,
+  "baseline": [
+   2,
+   1
+  ],
+  "score": [
+   2,
+   1
+  ],
+  "same_digest": true,
+  "faults": 0
+ }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "opponent": "Lite0812的足球队",
+    "mode": "1",
+    "raw": {
+      "events": 2,
+      "for_us": 0,
+      "against": 2,
+      "no_goal": 0
+    },
+    "unique": {
+      "events": 2,
+      "for_us": 0,
+      "against": 2,
+      "no_goal": 0
+    }
+  },
+  {
+    "opponent": "Lite0812的足球队",
+    "mode": "2",
+    "raw": {
+      "events": 21,
+      "for_us": 21,
+      "against": 0,
+      "no_goal": 0
+    },
+    "unique": {
+      "events": 21,
+      "for_us": 21,
+      "against": 0,
+      "no_goal": 0
+    }
+  },
+  {
+    "opponent": "PRTS",
+    "mode": "2",
+    "raw": {
+      "events": 137,
+      "for_us": 104,
+      "against": 17,
+      "no_goal": 16
+    },
+    "unique": {
+      "events": 114,
+      "for_us": 86,
+      "against": 12,
+      "no_goal": 16
+    }
+  },
+  {
+    "opponent": "PRTS",
+    "mode": "5",
+    "raw": {
+      "events": 10,
+      "for_us": 4,
+      "against": 6,
+      "no_goal": 0
+    },
+    "unique": {
+      "events": 10,
+      "for_us": 4,
+      "against": 6,
+      "no_goal": 0
+    }
+  },
+  {
+    "opponent": "opus5.5-high",
+    "mode": "2",
+    "raw": {
+      "events": 31,
+      "for_us": 29,
+      "against": 1,
+      "no_goal": 1
+    },
+    "unique": {
+      "events": 29,
+      "for_us": 27,
+      "against": 1,
+      "no_goal": 1
+    }
+  },
+  {
+    "opponent": "opus5.5-high",
+    "mode": "3",
+    "raw": {
+      "events": 3,
+      "for_us": 3,
+      "against": 0,
+      "no_goal": 0
+    },
+    "unique": {
+      "events": 2,
+      "for_us": 2,
+      "against": 0,
+      "no_goal": 0
+    }
+  },
+  {
+    "opponent": "opus5.5-high",
+    "mode": "5",
+    "raw": {
+      "events": 3,
+      "for_us": 0,
+      "against": 3,
+      "no_goal": 0
+    },
+    "unique": {
+      "events": 3,
+      "for_us": 0,
+      "against": 3,
+      "no_goal": 0
+    }
+  },
+  {
+    "opponent": "帶著氖貓闖天下",
+    "mode": "2",
+    "raw": {
+      "events": 28,
+      "for_us": 24,
+      "against": 2,
+      "no_goal": 2
+    },
+    "unique": {
+      "events": 26,
+      "for_us": 23,
+      "against": 1,
+      "no_goal": 2
+    }
+  },
+  {
+    "opponent": "帶著氖貓闖天下",
+    "mode": "3",
+    "raw": {
+      "events": 2,
+      "for_us": 2,
+      "against": 0,
+      "no_goal": 0
+    },
+    "unique": {
+      "events": 1,
+      "for_us": 1,
+      "against": 0,
+      "no_goal": 0
+    }
+  },
+  {
+    "opponent": "帶著氖貓闖天下",
+    "mode": "5",
+    "raw": {
+      "events": 1,
+      "for_us": 0,
+      "against": 1,
+      "no_goal": 0
+    },
+    "unique": {
+      "events": 1,
+      "for_us": 0,
+      "against": 1,
+      "no_goal": 0
+    }
+  }
+]

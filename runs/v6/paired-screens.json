@@ -1,0 +1,127 @@
+{
+ "rows": [
+  {
+   "seed": 1608801353,
+   "seat": 0,
+   "v5": {
+    "own_restarts": 14,
+    "off_ball": 2147,
+    "own_restart_scored": 12,
+    "opponent_restarts": 12,
+    "opponent_restart_conceded": 12,
+    "close": 26,
+    "pushing": 13,
+    "own_restart_conceded": 1
+   },
+   "v6": {
+    "own_restarts": 13,
+    "off_ball": 2131,
+    "own_restart_scored": 13,
+    "opponent_restarts": 13,
+    "close": 128,
+    "pushing": 76,
+    "opponent_restart_conceded": 12,
+    "pushing_own_half": 4
+   }
+  },
+  {
+   "seed": 1608801353,
+   "seat": 1,
+   "v5": {
+    "opponent_restarts": 6,
+    "off_ball": 2211,
+    "close": 50,
+    "pushing": 41,
+    "opponent_restart_conceded": 5,
+    "own_restarts": 6,
+    "pushing_own_half": 11,
+    "own_restart_conceded": 1,
+    "own_restart_scored": 5
+   },
+   "v6": {
+    "opponent_restarts": 6,
+    "off_ball": 2253,
+    "close": 135,
+    "pushing": 56,
+    "opponent_restart_conceded": 6,
+    "own_restarts": 7,
+    "pushing_own_half": 21,
+    "own_restart_conceded": 1,
+    "own_restart_scored": 5
+   }
+  },
+  {
+   "seed": 1009242328,
+   "seat": 0,
+   "v5": {
+    "own_restarts": 16,
+    "off_ball": 2095,
+    "own_restart_scored": 16,
+    "opponent_restarts": 16,
+    "opponent_restart_conceded": 15,
+    "close": 26,
+    "pushing": 18
+   },
+   "v6": {
+    "own_restarts": 12,
+    "off_ball": 2063,
+    "own_restart_scored": 12,
+    "opponent_restarts": 12,
+    "close": 147,
+    "pushing": 59,
+    "opponent_restart_conceded": 11,
+    "pushing_own_half": 4
+   }
+  },
+  {
+   "seed": 1009242328,
+   "seat": 1,
+   "v5": {
+    "opponent_restarts": 4,
+    "off_ball": 2265,
+    "opponent_restart_conceded": 3,
+    "own_restarts": 4,
+    "close": 20,
+    "pushing": 12,
+    "pushing_own_half": 10,
+    "own_restart_conceded": 1,
+    "own_restart_scored": 3
+   },
+   "v6": {
+    "opponent_restarts": 6,
+    "off_ball": 2256,
+    "close": 84,
+    "pushing": 40,
+    "opponent_restart_conceded": 5,
+    "own_restarts": 7,
+    "pushing_own_half": 8,
+    "own_restart_conceded": 2,
+    "own_restart_scored": 5
+   }
+  }
+ ],
+ "total": {
+  "v5": {
+   "own_restarts": 40,
+   "off_ball": 8718,
+   "own_restart_scored": 36,
+   "opponent_restarts": 38,
+   "opponent_restart_conceded": 35,
+   "close": 122,
+   "pushing": 84,
+   "own_restart_conceded": 3,
+   "pushing_own_half": 21
+  },
+  "v6": {
+   "own_restarts": 39,
+   "off_ball": 8703,
+   "own_restart_scored": 35,
+   "opponent_restarts": 37,
+   "close": 494,
+   "pushing": 231,
+   "opponent_restart_conceded": 34,
+   "pushing_own_half": 37,
+   "own_restart_conceded": 3
+  }
+ }
+}

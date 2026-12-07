@@ -1,0 +1,1134 @@
+{
+  "candidate_sha256": "fb73eb8b3a737c948b80a76de764f27ded1d13d06668677f7e0783fd86cd5de9",
+  "opponent_sha256": "bf7c3f166bdcb5580ad68da3edf1f268ace2b2e4e194d9a760e373c291c2ca04",
+  "games": [
+    {
+      "seed": 37420,
+      "side": "A",
+      "gf": 8,
+      "ga": 1,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.30267,
+          "p99_step_ms": 0.22335,
+          "total_cpu_ms": 71.3072
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.35664,
+          "p99_step_ms": 0.22935,
+          "total_cpu_ms": 69.4412
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.24239,
+          "p99_step_ms": 0.189911,
+          "total_cpu_ms": 47.9557
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.26491,
+          "p99_step_ms": 0.17961,
+          "total_cpu_ms": 46.0304
+        }
+      ],
+      "digest": "31a2ab30c688f3e2"
+    },
+    {
+      "seed": 37420,
+      "side": "B",
+      "gf": 6,
+      "ga": 8,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.43743,
+          "p99_step_ms": 0.22846,
+          "total_cpu_ms": 74.7799
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.34436,
+          "p99_step_ms": 0.21474,
+          "total_cpu_ms": 66.4444
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.20325,
+          "p99_step_ms": 0.190931,
+          "total_cpu_ms": 48.5484
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.309891,
+          "p99_step_ms": 0.18455,
+          "total_cpu_ms": 45.8555
+        }
+      ],
+      "digest": "0b209a920b55e821"
+    },
+    {
+      "seed": 37421,
+      "side": "A",
+      "gf": 6,
+      "ga": 5,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.28547,
+          "p99_step_ms": 0.233741,
+          "total_cpu_ms": 71.9475
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.37787,
+          "p99_step_ms": 0.21858,
+          "total_cpu_ms": 67.6503
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.25706,
+          "p99_step_ms": 0.19307,
+          "total_cpu_ms": 48.6728
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.21943,
+          "p99_step_ms": 0.19135,
+          "total_cpu_ms": 47.191
+        }
+      ],
+      "digest": "6d320a98a237b6a5"
+    },
+    {
+      "seed": 37421,
+      "side": "B",
+      "gf": 5,
+      "ga": 3,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.370441,
+          "p99_step_ms": 0.23606,
+          "total_cpu_ms": 72.8325
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.32442,
+          "p99_step_ms": 0.226461,
+          "total_cpu_ms": 70.3704
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.33728,
+          "p99_step_ms": 0.196681,
+          "total_cpu_ms": 51.63
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.2193,
+          "p99_step_ms": 0.1888,
+          "total_cpu_ms": 48.0015
+        }
+      ],
+      "digest": "6b6ba18455266dbd"
+    },
+    {
+      "seed": 37422,
+      "side": "A",
+      "gf": 11,
+      "ga": 4,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.32821,
+          "p99_step_ms": 0.24147,
+          "total_cpu_ms": 72.1587
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.3096,
+          "p99_step_ms": 0.21929,
+          "total_cpu_ms": 68.1626
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.313671,
+          "p99_step_ms": 0.19344,
+          "total_cpu_ms": 49.6015
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.27144,
+          "p99_step_ms": 0.19018,
+          "total_cpu_ms": 47.3599
+        }
+      ],
+      "digest": "1b98683d4b2a69ba"
+    },
+    {
+      "seed": 37422,
+      "side": "B",
+      "gf": 11,
+      "ga": 4,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.29129,
+          "p99_step_ms": 0.22005,
+          "total_cpu_ms": 69.3385
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.38011,
+          "p99_step_ms": 0.21748,
+          "total_cpu_ms": 68.0925
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.262741,
+          "p99_step_ms": 0.19455,
+          "total_cpu_ms": 50.1645
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.36744,
+          "p99_step_ms": 0.18805,
+          "total_cpu_ms": 48.0402
+        }
+      ],
+      "digest": "a69f9c771953d630"
+    },
+    {
+      "seed": 37423,
+      "side": "A",
+      "gf": 4,
+      "ga": 5,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.35936,
+          "p99_step_ms": 0.241321,
+          "total_cpu_ms": 76.3826
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.364151,
+          "p99_step_ms": 0.215671,
+          "total_cpu_ms": 66.5745
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.241121,
+          "p99_step_ms": 0.19583,
+          "total_cpu_ms": 47.1848
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.24665,
+          "p99_step_ms": 0.18545,
+          "total_cpu_ms": 45.5315
+        }
+      ],
+      "digest": "c627d32ab9e3a024"
+    },
+    {
+      "seed": 37423,
+      "side": "B",
+      "gf": 4,
+      "ga": 5,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.34951,
+          "p99_step_ms": 0.2306,
+          "total_cpu_ms": 74.6802
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.28742,
+          "p99_step_ms": 0.21749,
+          "total_cpu_ms": 69.7819
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.34056,
+          "p99_step_ms": 0.19387,
+          "total_cpu_ms": 47.0037
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.24221,
+          "p99_step_ms": 0.17866,
+          "total_cpu_ms": 45.5416
+        }
+      ],
+      "digest": "8e38c2a9a4069eec"
+    },
+    {
+      "seed": 37424,
+      "side": "A",
+      "gf": 10,
+      "ga": 6,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.28154,
+          "p99_step_ms": 0.224811,
+          "total_cpu_ms": 72.2913
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.25735,
+          "p99_step_ms": 0.21525,
+          "total_cpu_ms": 66.8251
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.32981,
+          "p99_step_ms": 0.193751,
+          "total_cpu_ms": 47.8772
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.20077,
+          "p99_step_ms": 0.179161,
+          "total_cpu_ms": 43.4393
+        }
+      ],
+      "digest": "7161bfb50ed41cd5"
+    },
+    {
+      "seed": 37424,
+      "side": "B",
+      "gf": 10,
+      "ga": 6,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.38707,
+          "p99_step_ms": 0.25854,
+          "total_cpu_ms": 74.0104
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.4277,
+          "p99_step_ms": 0.23233,
+          "total_cpu_ms": 71.0537
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.32985,
+          "p99_step_ms": 0.202491,
+          "total_cpu_ms": 46.9975
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.26747,
+          "p99_step_ms": 0.18676,
+          "total_cpu_ms": 45.5173
+        }
+      ],
+      "digest": "a8596a4cf9c082c9"
+    },
+    {
+      "seed": 37425,
+      "side": "A",
+      "gf": 8,
+      "ga": 7,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.40031,
+          "p99_step_ms": 0.25564,
+          "total_cpu_ms": 77.9407
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.39165,
+          "p99_step_ms": 0.22019,
+          "total_cpu_ms": 69.3232
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.33093,
+          "p99_step_ms": 0.20219,
+          "total_cpu_ms": 48.9254
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.310701,
+          "p99_step_ms": 0.19149,
+          "total_cpu_ms": 45.5699
+        }
+      ],
+      "digest": "c3e946e021ebdee1"
+    },
+    {
+      "seed": 37425,
+      "side": "B",
+      "gf": 7,
+      "ga": 4,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.38324,
+          "p99_step_ms": 0.229301,
+          "total_cpu_ms": 72.2328
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.24495,
+          "p99_step_ms": 0.21475,
+          "total_cpu_ms": 67.6897
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.37364,
+          "p99_step_ms": 0.19908,
+          "total_cpu_ms": 46.6619
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.301421,
+          "p99_step_ms": 0.19193,
+          "total_cpu_ms": 46.035
+        }
+      ],
+      "digest": "b370af169025f5d9"
+    },
+    {
+      "seed": 37426,
+      "side": "A",
+      "gf": 9,
+      "ga": 4,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.408881,
+          "p99_step_ms": 0.248641,
+          "total_cpu_ms": 73.5878
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.25234,
+          "p99_step_ms": 0.22048,
+          "total_cpu_ms": 68.4564
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.29329,
+          "p99_step_ms": 0.19374,
+          "total_cpu_ms": 47.7968
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.28137,
+          "p99_step_ms": 0.19004,
+          "total_cpu_ms": 45.1986
+        }
+      ],
+      "digest": "b27c92d3c7f0f926"
+    },
+    {
+      "seed": 37426,
+      "side": "B",
+      "gf": 10,
+      "ga": 4,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.37284,
+          "p99_step_ms": 0.22473,
+          "total_cpu_ms": 72.2808
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.29295,
+          "p99_step_ms": 0.21983,
+          "total_cpu_ms": 70.2896
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.31004,
+          "p99_step_ms": 0.1952,
+          "total_cpu_ms": 49.038
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.252724,
+          "p99_step_ms": 0.18676,
+          "total_cpu_ms": 45.5744
+        }
+      ],
+      "digest": "40e698de9a363a78"
+    },
+    {
+      "seed": 37427,
+      "side": "A",
+      "gf": 9,
+      "ga": 7,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.39879,
+          "p99_step_ms": 0.25267,
+          "total_cpu_ms": 77.1388
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.390821,
+          "p99_step_ms": 0.2158,
+          "total_cpu_ms": 66.3548
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.25106,
+          "p99_step_ms": 0.19798,
+          "total_cpu_ms": 48.2044
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.30448,
+          "p99_step_ms": 0.18879,
+          "total_cpu_ms": 45.6513
+        }
+      ],
+      "digest": "947e413d10a461af"
+    },
+    {
+      "seed": 37427,
+      "side": "B",
+      "gf": 4,
+      "ga": 9,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.42057,
+          "p99_step_ms": 0.24152,
+          "total_cpu_ms": 74.2612
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.29594,
+          "p99_step_ms": 0.215411,
+          "total_cpu_ms": 66.6664
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.2888,
+          "p99_step_ms": 0.19305,
+          "total_cpu_ms": 46.6848
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.26925,
+          "p99_step_ms": 0.19794,
+          "total_cpu_ms": 46.3163
+        }
+      ],
+      "digest": "8931f0844c37c82b"
+    },
+    {
+      "seed": 37428,
+      "side": "A",
+      "gf": 11,
+      "ga": 5,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.379031,
+          "p99_step_ms": 0.23247,
+          "total_cpu_ms": 75.5205
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.3489,
+          "p99_step_ms": 0.213301,
+          "total_cpu_ms": 66.4908
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.31168,
+          "p99_step_ms": 0.19738,
+          "total_cpu_ms": 48.4124
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.30848,
+          "p99_step_ms": 0.193221,
+          "total_cpu_ms": 45.6537
+        }
+      ],
+      "digest": "50ec765b4f246ef9"
+    },
+    {
+      "seed": 37428,
+      "side": "B",
+      "gf": 11,
+      "ga": 5,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.632541,
+          "p99_step_ms": 0.23175,
+          "total_cpu_ms": 73.7688
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.35135,
+          "p99_step_ms": 0.21357,
+          "total_cpu_ms": 66.7459
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.270851,
+          "p99_step_ms": 0.19871,
+          "total_cpu_ms": 47.6578
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.24151,
+          "p99_step_ms": 0.18867,
+          "total_cpu_ms": 45.0671
+        }
+      ],
+      "digest": "356a91ac33da18b6"
+    },
+    {
+      "seed": 37429,
+      "side": "A",
+      "gf": 4,
+      "ga": 5,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.39877,
+          "p99_step_ms": 0.24118,
+          "total_cpu_ms": 76.1698
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.33004,
+          "p99_step_ms": 0.239441,
+          "total_cpu_ms": 70.5116
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.514281,
+          "p99_step_ms": 0.20311,
+          "total_cpu_ms": 48.1638
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.671807,
+          "p99_step_ms": 0.19463,
+          "total_cpu_ms": 46.8328
+        }
+      ],
+      "digest": "b69d8a76cab7cb82"
+    },
+    {
+      "seed": 37429,
+      "side": "B",
+      "gf": 10,
+      "ga": 7,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.385151,
+          "p99_step_ms": 0.25131,
+          "total_cpu_ms": 75.9125
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.320061,
+          "p99_step_ms": 0.21679,
+          "total_cpu_ms": 69.2365
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.32396,
+          "p99_step_ms": 0.19772,
+          "total_cpu_ms": 49.7399
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.29406,
+          "p99_step_ms": 0.18938,
+          "total_cpu_ms": 46.318
+        }
+      ],
+      "digest": "f22a28582caa1b1f"
+    },
+    {
+      "seed": 37430,
+      "side": "A",
+      "gf": 9,
+      "ga": 6,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.365382,
+          "p99_step_ms": 0.26432,
+          "total_cpu_ms": 76.8619
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.371001,
+          "p99_step_ms": 0.22386,
+          "total_cpu_ms": 70.077
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.42667,
+          "p99_step_ms": 0.19624,
+          "total_cpu_ms": 48.3979
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.296231,
+          "p99_step_ms": 0.18736,
+          "total_cpu_ms": 46.8664
+        }
+      ],
+      "digest": "55f1e863cd32d6cf"
+    },
+    {
+      "seed": 37430,
+      "side": "B",
+      "gf": 9,
+      "ga": 6,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.575501,
+          "p99_step_ms": 0.242761,
+          "total_cpu_ms": 76.7093
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.40235,
+          "p99_step_ms": 0.22425,
+          "total_cpu_ms": 71.7597
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.316571,
+          "p99_step_ms": 0.20056,
+          "total_cpu_ms": 50.0293
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.36004,
+          "p99_step_ms": 0.1902,
+          "total_cpu_ms": 48.9648
+        }
+      ],
+      "digest": "ec55c5da99beb899"
+    },
+    {
+      "seed": 37431,
+      "side": "A",
+      "gf": 11,
+      "ga": 5,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.38927,
+          "p99_step_ms": 0.26175,
+          "total_cpu_ms": 77.9588
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.35616,
+          "p99_step_ms": 0.24391,
+          "total_cpu_ms": 73.1517
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.2913,
+          "p99_step_ms": 0.19841,
+          "total_cpu_ms": 50.0708
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.34754,
+          "p99_step_ms": 0.20249,
+          "total_cpu_ms": 49.4135
+        }
+      ],
+      "digest": "8417ef3ae4b77892"
+    },
+    {
+      "seed": 37431,
+      "side": "B",
+      "gf": 6,
+      "ga": 2,
+      "players": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.38971,
+          "p99_step_ms": 0.2504,
+          "total_cpu_ms": 76.6369
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.375621,
+          "p99_step_ms": 0.25831,
+          "total_cpu_ms": 76.4668
+        }
+      ],
+      "opponents": [
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.30829,
+          "p99_step_ms": 0.19805,
+          "total_cpu_ms": 49.847
+        },
+        {
+          "retired": false,
+          "timeouts": 0,
+          "invalid": 0,
+          "faults": [],
+          "max_step_ms": 0.436971,
+          "p99_step_ms": 0.20028,
+          "total_cpu_ms": 48.8149
+        }
+      ],
+      "digest": "21ce7d280ef91979"
+    }
+  ]
+}

@@ -1,0 +1,1265 @@
+{
+ "standalone_branches_verified": 408,
+ "rows": [
+  {
+   "opponent": "Alen",
+   "feedback": 0,
+   "arm": 0,
+   "n": 1,
+   "gf": 0,
+   "ga": 1,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 0,
+   "arm": 1,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 0,
+   "arm": 2,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 0,
+   "arm": 3,
+   "n": 1,
+   "gf": 0,
+   "ga": 0,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 0,
+   "arm": 4,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 0,
+   "arm": 5,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 1,
+   "arm": 0,
+   "n": 1,
+   "gf": 0,
+   "ga": 1,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 1,
+   "arm": 1,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 1,
+   "arm": 2,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 1,
+   "arm": 3,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 1,
+   "arm": 4,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 1,
+   "arm": 5,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 2,
+   "arm": 0,
+   "n": 1,
+   "gf": 0,
+   "ga": 1,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 2,
+   "arm": 1,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 2,
+   "arm": 2,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 2,
+   "arm": 3,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 2,
+   "arm": 4,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Alen",
+   "feedback": 2,
+   "arm": 5,
+   "n": 1,
+   "gf": 1,
+   "ga": 0,
+   "touch": 1,
+   "clean": 1
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 0,
+   "arm": 0,
+   "n": 24,
+   "gf": 0,
+   "ga": 20,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 0,
+   "arm": 1,
+   "n": 24,
+   "gf": 18,
+   "ga": 4,
+   "touch": 20,
+   "clean": 19
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 0,
+   "arm": 2,
+   "n": 24,
+   "gf": 17,
+   "ga": 1,
+   "touch": 24,
+   "clean": 17
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 0,
+   "arm": 3,
+   "n": 24,
+   "gf": 21,
+   "ga": 1,
+   "touch": 24,
+   "clean": 15
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 0,
+   "arm": 4,
+   "n": 24,
+   "gf": 18,
+   "ga": 3,
+   "touch": 23,
+   "clean": 16
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 0,
+   "arm": 5,
+   "n": 24,
+   "gf": 18,
+   "ga": 4,
+   "touch": 19,
+   "clean": 18
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 1,
+   "arm": 0,
+   "n": 24,
+   "gf": 0,
+   "ga": 20,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 1,
+   "arm": 1,
+   "n": 24,
+   "gf": 18,
+   "ga": 4,
+   "touch": 20,
+   "clean": 18
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 1,
+   "arm": 2,
+   "n": 24,
+   "gf": 18,
+   "ga": 2,
+   "touch": 23,
+   "clean": 14
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 1,
+   "arm": 3,
+   "n": 24,
+   "gf": 19,
+   "ga": 2,
+   "touch": 24,
+   "clean": 13
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 1,
+   "arm": 4,
+   "n": 24,
+   "gf": 17,
+   "ga": 3,
+   "touch": 23,
+   "clean": 15
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 1,
+   "arm": 5,
+   "n": 24,
+   "gf": 18,
+   "ga": 5,
+   "touch": 18,
+   "clean": 15
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 2,
+   "arm": 0,
+   "n": 24,
+   "gf": 0,
+   "ga": 20,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 2,
+   "arm": 1,
+   "n": 24,
+   "gf": 16,
+   "ga": 5,
+   "touch": 19,
+   "clean": 17
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 2,
+   "arm": 2,
+   "n": 24,
+   "gf": 14,
+   "ga": 2,
+   "touch": 23,
+   "clean": 14
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 2,
+   "arm": 3,
+   "n": 24,
+   "gf": 15,
+   "ga": 3,
+   "touch": 24,
+   "clean": 13
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 2,
+   "arm": 4,
+   "n": 24,
+   "gf": 17,
+   "ga": 3,
+   "touch": 23,
+   "clean": 15
+  },
+  {
+   "opponent": "Animal279",
+   "feedback": 2,
+   "arm": 5,
+   "n": 24,
+   "gf": 15,
+   "ga": 7,
+   "touch": 16,
+   "clean": 15
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 0,
+   "arm": 0,
+   "n": 20,
+   "gf": 0,
+   "ga": 16,
+   "touch": 4,
+   "clean": 4
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 0,
+   "arm": 1,
+   "n": 20,
+   "gf": 16,
+   "ga": 1,
+   "touch": 19,
+   "clean": 19
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 0,
+   "arm": 2,
+   "n": 20,
+   "gf": 17,
+   "ga": 1,
+   "touch": 19,
+   "clean": 17
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 0,
+   "arm": 3,
+   "n": 20,
+   "gf": 18,
+   "ga": 0,
+   "touch": 20,
+   "clean": 17
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 0,
+   "arm": 4,
+   "n": 20,
+   "gf": 16,
+   "ga": 1,
+   "touch": 19,
+   "clean": 14
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 0,
+   "arm": 5,
+   "n": 20,
+   "gf": 18,
+   "ga": 2,
+   "touch": 18,
+   "clean": 18
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 1,
+   "arm": 0,
+   "n": 20,
+   "gf": 0,
+   "ga": 16,
+   "touch": 4,
+   "clean": 4
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 1,
+   "arm": 1,
+   "n": 20,
+   "gf": 13,
+   "ga": 5,
+   "touch": 15,
+   "clean": 10
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 1,
+   "arm": 2,
+   "n": 20,
+   "gf": 17,
+   "ga": 2,
+   "touch": 18,
+   "clean": 17
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 1,
+   "arm": 3,
+   "n": 20,
+   "gf": 15,
+   "ga": 0,
+   "touch": 20,
+   "clean": 17
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 1,
+   "arm": 4,
+   "n": 20,
+   "gf": 13,
+   "ga": 1,
+   "touch": 19,
+   "clean": 14
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 1,
+   "arm": 5,
+   "n": 20,
+   "gf": 17,
+   "ga": 2,
+   "touch": 18,
+   "clean": 17
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 2,
+   "arm": 0,
+   "n": 20,
+   "gf": 0,
+   "ga": 16,
+   "touch": 4,
+   "clean": 4
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 2,
+   "arm": 1,
+   "n": 20,
+   "gf": 12,
+   "ga": 5,
+   "touch": 15,
+   "clean": 10
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 2,
+   "arm": 2,
+   "n": 20,
+   "gf": 18,
+   "ga": 2,
+   "touch": 18,
+   "clean": 17
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 2,
+   "arm": 3,
+   "n": 20,
+   "gf": 15,
+   "ga": 0,
+   "touch": 20,
+   "clean": 17
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 2,
+   "arm": 4,
+   "n": 20,
+   "gf": 13,
+   "ga": 1,
+   "touch": 18,
+   "clean": 13
+  },
+  {
+   "opponent": "Neon-High 继续工程师",
+   "feedback": 2,
+   "arm": 5,
+   "n": 20,
+   "gf": 18,
+   "ga": 2,
+   "touch": 18,
+   "clean": 17
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 0,
+   "arm": 0,
+   "n": 32,
+   "gf": 0,
+   "ga": 28,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 0,
+   "arm": 1,
+   "n": 32,
+   "gf": 28,
+   "ga": 0,
+   "touch": 32,
+   "clean": 25
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 0,
+   "arm": 2,
+   "n": 32,
+   "gf": 28,
+   "ga": 2,
+   "touch": 28,
+   "clean": 27
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 0,
+   "arm": 3,
+   "n": 32,
+   "gf": 27,
+   "ga": 2,
+   "touch": 30,
+   "clean": 21
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 0,
+   "arm": 4,
+   "n": 32,
+   "gf": 27,
+   "ga": 2,
+   "touch": 28,
+   "clean": 24
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 0,
+   "arm": 5,
+   "n": 32,
+   "gf": 27,
+   "ga": 2,
+   "touch": 27,
+   "clean": 27
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 1,
+   "arm": 0,
+   "n": 32,
+   "gf": 7,
+   "ga": 16,
+   "touch": 11,
+   "clean": 11
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 1,
+   "arm": 1,
+   "n": 32,
+   "gf": 29,
+   "ga": 0,
+   "touch": 29,
+   "clean": 25
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 1,
+   "arm": 2,
+   "n": 32,
+   "gf": 28,
+   "ga": 2,
+   "touch": 28,
+   "clean": 27
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 1,
+   "arm": 3,
+   "n": 32,
+   "gf": 28,
+   "ga": 1,
+   "touch": 30,
+   "clean": 20
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 1,
+   "arm": 4,
+   "n": 32,
+   "gf": 27,
+   "ga": 2,
+   "touch": 29,
+   "clean": 24
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 1,
+   "arm": 5,
+   "n": 32,
+   "gf": 26,
+   "ga": 3,
+   "touch": 27,
+   "clean": 27
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 2,
+   "arm": 0,
+   "n": 32,
+   "gf": 7,
+   "ga": 16,
+   "touch": 11,
+   "clean": 11
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 2,
+   "arm": 1,
+   "n": 32,
+   "gf": 25,
+   "ga": 3,
+   "touch": 29,
+   "clean": 25
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 2,
+   "arm": 2,
+   "n": 32,
+   "gf": 27,
+   "ga": 3,
+   "touch": 28,
+   "clean": 27
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 2,
+   "arm": 3,
+   "n": 32,
+   "gf": 23,
+   "ga": 2,
+   "touch": 29,
+   "clean": 19
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 2,
+   "arm": 4,
+   "n": 32,
+   "gf": 27,
+   "ga": 3,
+   "touch": 28,
+   "clean": 23
+  },
+  {
+   "opponent": "PRTS",
+   "feedback": 2,
+   "arm": 5,
+   "n": 32,
+   "gf": 25,
+   "ga": 4,
+   "touch": 26,
+   "clean": 26
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 0,
+   "arm": 0,
+   "n": 4,
+   "gf": 0,
+   "ga": 4,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 0,
+   "arm": 1,
+   "n": 4,
+   "gf": 4,
+   "ga": 0,
+   "touch": 4,
+   "clean": 2
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 0,
+   "arm": 2,
+   "n": 4,
+   "gf": 3,
+   "ga": 1,
+   "touch": 3,
+   "clean": 3
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 0,
+   "arm": 3,
+   "n": 4,
+   "gf": 4,
+   "ga": 0,
+   "touch": 4,
+   "clean": 4
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 0,
+   "arm": 4,
+   "n": 4,
+   "gf": 4,
+   "ga": 0,
+   "touch": 4,
+   "clean": 3
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 0,
+   "arm": 5,
+   "n": 4,
+   "gf": 4,
+   "ga": 0,
+   "touch": 3,
+   "clean": 1
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 1,
+   "arm": 0,
+   "n": 4,
+   "gf": 2,
+   "ga": 2,
+   "touch": 2,
+   "clean": 2
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 1,
+   "arm": 1,
+   "n": 4,
+   "gf": 2,
+   "ga": 1,
+   "touch": 3,
+   "clean": 1
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 1,
+   "arm": 2,
+   "n": 4,
+   "gf": 2,
+   "ga": 2,
+   "touch": 2,
+   "clean": 2
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 1,
+   "arm": 3,
+   "n": 4,
+   "gf": 2,
+   "ga": 2,
+   "touch": 2,
+   "clean": 1
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 1,
+   "arm": 4,
+   "n": 4,
+   "gf": 2,
+   "ga": 2,
+   "touch": 2,
+   "clean": 2
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 1,
+   "arm": 5,
+   "n": 4,
+   "gf": 3,
+   "ga": 0,
+   "touch": 4,
+   "clean": 2
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 2,
+   "arm": 0,
+   "n": 4,
+   "gf": 1,
+   "ga": 2,
+   "touch": 2,
+   "clean": 2
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 2,
+   "arm": 1,
+   "n": 4,
+   "gf": 1,
+   "ga": 2,
+   "touch": 2,
+   "clean": 0
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 2,
+   "arm": 2,
+   "n": 4,
+   "gf": 2,
+   "ga": 2,
+   "touch": 2,
+   "clean": 2
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 2,
+   "arm": 3,
+   "n": 4,
+   "gf": 2,
+   "ga": 2,
+   "touch": 2,
+   "clean": 1
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 2,
+   "arm": 4,
+   "n": 4,
+   "gf": 2,
+   "ga": 2,
+   "touch": 2,
+   "clean": 2
+  },
+  {
+   "opponent": "Phase",
+   "feedback": 2,
+   "arm": 5,
+   "n": 4,
+   "gf": 2,
+   "ga": 1,
+   "touch": 3,
+   "clean": 2
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 0,
+   "arm": 0,
+   "n": 47,
+   "gf": 0,
+   "ga": 46,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 0,
+   "arm": 1,
+   "n": 47,
+   "gf": 45,
+   "ga": 1,
+   "touch": 44,
+   "clean": 38
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 0,
+   "arm": 2,
+   "n": 47,
+   "gf": 46,
+   "ga": 0,
+   "touch": 47,
+   "clean": 44
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 0,
+   "arm": 3,
+   "n": 47,
+   "gf": 46,
+   "ga": 0,
+   "touch": 46,
+   "clean": 42
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 0,
+   "arm": 4,
+   "n": 47,
+   "gf": 46,
+   "ga": 0,
+   "touch": 47,
+   "clean": 47
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 0,
+   "arm": 5,
+   "n": 47,
+   "gf": 45,
+   "ga": 0,
+   "touch": 46,
+   "clean": 43
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 1,
+   "arm": 0,
+   "n": 47,
+   "gf": 7,
+   "ga": 39,
+   "touch": 7,
+   "clean": 7
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 1,
+   "arm": 1,
+   "n": 47,
+   "gf": 37,
+   "ga": 3,
+   "touch": 41,
+   "clean": 28
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 1,
+   "arm": 2,
+   "n": 47,
+   "gf": 41,
+   "ga": 0,
+   "touch": 45,
+   "clean": 35
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 1,
+   "arm": 3,
+   "n": 47,
+   "gf": 43,
+   "ga": 0,
+   "touch": 44,
+   "clean": 36
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 1,
+   "arm": 4,
+   "n": 47,
+   "gf": 44,
+   "ga": 0,
+   "touch": 45,
+   "clean": 43
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 1,
+   "arm": 5,
+   "n": 47,
+   "gf": 42,
+   "ga": 1,
+   "touch": 44,
+   "clean": 35
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 2,
+   "arm": 0,
+   "n": 47,
+   "gf": 7,
+   "ga": 39,
+   "touch": 7,
+   "clean": 7
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 2,
+   "arm": 1,
+   "n": 47,
+   "gf": 31,
+   "ga": 6,
+   "touch": 41,
+   "clean": 29
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 2,
+   "arm": 2,
+   "n": 47,
+   "gf": 40,
+   "ga": 0,
+   "touch": 47,
+   "clean": 37
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 2,
+   "arm": 3,
+   "n": 47,
+   "gf": 37,
+   "ga": 1,
+   "touch": 43,
+   "clean": 34
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 2,
+   "arm": 4,
+   "n": 47,
+   "gf": 43,
+   "ga": 1,
+   "touch": 44,
+   "clean": 42
+  },
+  {
+   "opponent": "低调的黑客",
+   "feedback": 2,
+   "arm": 5,
+   "n": 47,
+   "gf": 42,
+   "ga": 1,
+   "touch": 46,
+   "clean": 37
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 0,
+   "arm": 0,
+   "n": 8,
+   "gf": 0,
+   "ga": 7,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 0,
+   "arm": 1,
+   "n": 8,
+   "gf": 7,
+   "ga": 0,
+   "touch": 7,
+   "clean": 7
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 0,
+   "arm": 2,
+   "n": 8,
+   "gf": 8,
+   "ga": 0,
+   "touch": 8,
+   "clean": 8
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 0,
+   "arm": 3,
+   "n": 8,
+   "gf": 7,
+   "ga": 0,
+   "touch": 8,
+   "clean": 5
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 0,
+   "arm": 4,
+   "n": 8,
+   "gf": 8,
+   "ga": 0,
+   "touch": 8,
+   "clean": 8
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 0,
+   "arm": 5,
+   "n": 8,
+   "gf": 7,
+   "ga": 0,
+   "touch": 6,
+   "clean": 6
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 1,
+   "arm": 0,
+   "n": 8,
+   "gf": 0,
+   "ga": 7,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 1,
+   "arm": 1,
+   "n": 8,
+   "gf": 8,
+   "ga": 0,
+   "touch": 8,
+   "clean": 8
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 1,
+   "arm": 2,
+   "n": 8,
+   "gf": 8,
+   "ga": 0,
+   "touch": 7,
+   "clean": 7
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 1,
+   "arm": 3,
+   "n": 8,
+   "gf": 8,
+   "ga": 0,
+   "touch": 8,
+   "clean": 6
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 1,
+   "arm": 4,
+   "n": 8,
+   "gf": 8,
+   "ga": 0,
+   "touch": 8,
+   "clean": 8
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 1,
+   "arm": 5,
+   "n": 8,
+   "gf": 6,
+   "ga": 0,
+   "touch": 7,
+   "clean": 5
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 2,
+   "arm": 0,
+   "n": 8,
+   "gf": 0,
+   "ga": 7,
+   "touch": 0,
+   "clean": 0
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 2,
+   "arm": 1,
+   "n": 8,
+   "gf": 7,
+   "ga": 0,
+   "touch": 8,
+   "clean": 7
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 2,
+   "arm": 2,
+   "n": 8,
+   "gf": 7,
+   "ga": 1,
+   "touch": 7,
+   "clean": 7
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 2,
+   "arm": 3,
+   "n": 8,
+   "gf": 6,
+   "ga": 1,
+   "touch": 8,
+   "clean": 6
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 2,
+   "arm": 4,
+   "n": 8,
+   "gf": 8,
+   "ga": 0,
+   "touch": 8,
+   "clean": 8
+  },
+  {
+   "opponent": "老实RL,很枯燥吧",
+   "feedback": 2,
+   "arm": 5,
+   "n": 8,
+   "gf": 5,
+   "ga": 1,
+   "touch": 6,
+   "clean": 4
+  }
+ ]
+}

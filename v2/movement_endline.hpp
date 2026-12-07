@@ -1,0 +1,1 @@
+#define DEFENSE_SETTINGS {2500,.18,0,90,.45,1,14,10,0,0}

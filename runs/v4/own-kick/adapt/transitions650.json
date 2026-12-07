@@ -1,0 +1,346 @@
+{
+ "counts": [
+  {
+   "opponent": "PRTS",
+   "mode": "2",
+   "results": {
+    "1": 62,
+    "-1": 3,
+    "0": 1
+   }
+  },
+  {
+   "opponent": "DSN90的足球队",
+   "mode": "2",
+   "results": {
+    "1": 21,
+    "-1": 1,
+    "0": 1
+   }
+  },
+  {
+   "opponent": "yfc7878的足球队",
+   "mode": "2",
+   "results": {
+    "1": 4,
+    "-1": 1,
+    "0": 1
+   }
+  },
+  {
+   "opponent": "yfc7878的足球队",
+   "mode": "3",
+   "results": {
+    "1": 1
+   }
+  },
+  {
+   "opponent": "Lite0812的足球队",
+   "mode": "1",
+   "results": {
+    "-1": 2
+   }
+  },
+  {
+   "opponent": "Lite0812的足球队",
+   "mode": "2",
+   "results": {
+    "1": 21
+   }
+  }
+ ],
+ "concessions": [
+  {
+   "opponent": "PRTS",
+   "seed": "602712",
+   "side": 1,
+   "mode": "2",
+   "start": 666,
+   "goal": 755,
+   "own_touch_n": 5,
+   "last_own_touch": [
+    702,
+    0,
+    8845,
+    901,
+    603,
+    378
+   ],
+   "scoring_touch": [
+    752,
+    0,
+    2537,
+    3041,
+    -800,
+    -11
+   ],
+   "opponent_touches_after_last_own": 7
+  },
+  {
+   "opponent": "PRTS",
+   "seed": "603165",
+   "side": 0,
+   "mode": "2",
+   "start": 97,
+   "goal": 199,
+   "own_touch_n": 11,
+   "last_own_touch": [
+    166,
+    1,
+    10482,
+    5143,
+    796,
+    -75
+   ],
+   "scoring_touch": [
+    168,
+    0,
+    11850,
+    5002,
+    -581,
+    -550
+   ],
+   "opponent_touches_after_last_own": 1
+  },
+  {
+   "opponent": "PRTS",
+   "seed": "603165",
+   "side": 0,
+   "mode": "2",
+   "start": 784,
+   "goal": 844,
+   "own_touch_n": 2,
+   "last_own_touch": [
+    790,
+    0,
+    6429,
+    4954,
+    268,
+    225
+   ],
+   "scoring_touch": [
+    842,
+    1,
+    1461,
+    2317,
+    -721,
+    347
+   ],
+   "opponent_touches_after_last_own": 5
+  },
+  {
+   "opponent": "DSN90的足球队",
+   "seed": "1171003498",
+   "side": 1,
+   "mode": "2",
+   "start": 66,
+   "goal": 134,
+   "own_touch_n": 1,
+   "last_own_touch": [
+    66,
+    0,
+    6000,
+    3541,
+    797,
+    -69
+   ],
+   "scoring_touch": [
+    130,
+    0,
+    3333,
+    5624,
+    -788,
+    -136
+   ],
+   "opponent_touches_after_last_own": 7
+  },
+  {
+   "opponent": "yfc7878的足球队",
+   "seed": "338623345",
+   "side": 0,
+   "mode": "2",
+   "start": 89,
+   "goal": 188,
+   "own_touch_n": 4,
+   "last_own_touch": [
+    113,
+    0,
+    9825,
+    6621,
+    0,
+    665
+   ],
+   "scoring_touch": [
+    187,
+    1,
+    693,
+    5314,
+    -532,
+    -164
+   ],
+   "opponent_touches_after_last_own": 6
+  },
+  {
+   "opponent": "Lite0812的足球队",
+   "seed": "415891139",
+   "side": 0,
+   "mode": "1",
+   "start": 0,
+   "goal": 44,
+   "own_touch_n": 3,
+   "last_own_touch": [
+    22,
+    0,
+    3684,
+    265,
+    0,
+    -17
+   ],
+   "scoring_touch": [
+    33,
+    1,
+    7368,
+    2876,
+    -773,
+    206
+   ],
+   "opponent_touches_after_last_own": 2
+  },
+  {
+   "opponent": "Lite0812的足球队",
+   "seed": "415891139",
+   "side": 0,
+   "mode": "1",
+   "start": 45,
+   "goal": 77,
+   "own_touch_n": 3,
+   "last_own_touch": [
+    66,
+    1,
+    3825,
+    196,
+    0,
+    -6
+   ],
+   "scoring_touch": [
+    70,
+    0,
+    3882,
+    155,
+    -561,
+    570
+   ],
+   "opponent_touches_after_last_own": 1
+  }
+ ],
+ "online": [
+  {
+   "version": "5970f0db8c0e",
+   "side": 0,
+   "score": [
+    9,
+    10
+   ],
+   "first_four": [
+    [
+     44,
+     1
+    ],
+    [
+     77,
+     1
+    ],
+    [
+     227,
+     0
+    ],
+    [
+     262,
+     1
+    ]
+   ],
+   "digest": "1b04850abc698761"
+  },
+  {
+   "version": "5970f0db8c0e",
+   "side": 1,
+   "score": [
+    12,
+    12
+   ],
+   "first_four": [
+    [
+     31,
+     0
+    ],
+    [
+     40,
+     1
+    ],
+    [
+     71,
+     0
+    ],
+    [
+     111,
+     1
+    ]
+   ],
+   "digest": "acdda24c4eced67a"
+  },
+  {
+   "version": "650b0c804877",
+   "side": 0,
+   "score": [
+    14,
+    14
+   ],
+   "first_four": [
+    [
+     44,
+     1
+    ],
+    [
+     53,
+     0
+    ],
+    [
+     84,
+     1
+    ],
+    [
+     108,
+     0
+    ]
+   ],
+   "digest": "fa3321b2501b178c"
+  },
+  {
+   "version": "650b0c804877",
+   "side": 1,
+   "score": [
+    12,
+    12
+   ],
+   "first_four": [
+    [
+     31,
+     0
+    ],
+    [
+     40,
+     1
+    ],
+    [
+     71,
+     0
+    ],
+    [
+     111,
+     1
+    ]
+   ],
+   "digest": "acdda24c4eced67a"
+  }
+ ]
+}

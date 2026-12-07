@@ -1,0 +1,797 @@
+{
+ "all": {
+  "heldout": "heldout action error 27.0539 within20 1351/2400 kick decision 58/58",
+  "branches": [
+   {
+    "policy": 0,
+    "start": 0,
+    "ticks": 26,
+    "goal_side": 0,
+    "first_kick_age": 2
+   },
+   {
+    "policy": 0,
+    "start": 45,
+    "ticks": 180,
+    "goal_side": -1,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 78,
+    "ticks": 26,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 263,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 316,
+    "ticks": 45,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 452,
+    "ticks": 43,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 584,
+    "ticks": 41,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 689,
+    "ticks": 37,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 912,
+    "ticks": 49,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 1000,
+    "ticks": 36,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 1120,
+    "ticks": 40,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 0,
+    "ticks": 26,
+    "goal_side": 0,
+    "first_kick_age": 2
+   },
+   {
+    "policy": 1,
+    "start": 45,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 78,
+    "ticks": 31,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 263,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 316,
+    "ticks": 45,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 452,
+    "ticks": 43,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 584,
+    "ticks": 41,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 689,
+    "ticks": 37,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 912,
+    "ticks": 49,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 1000,
+    "ticks": 36,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 1120,
+    "ticks": 40,
+    "goal_side": 0,
+    "first_kick_age": 0
+   }
+  ]
+ },
+ "198681342": {
+  "heldout": "heldout action error 28.1839 within20 1312/2400 kick decision 58/58",
+  "branches": [
+   {
+    "policy": 0,
+    "start": 0,
+    "ticks": 34,
+    "goal_side": 0,
+    "first_kick_age": 2
+   },
+   {
+    "policy": 0,
+    "start": 45,
+    "ticks": 180,
+    "goal_side": -1,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 78,
+    "ticks": 39,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 263,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 316,
+    "ticks": 51,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 452,
+    "ticks": 27,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 584,
+    "ticks": 36,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 689,
+    "ticks": 71,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 912,
+    "ticks": 45,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 1000,
+    "ticks": 36,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 1120,
+    "ticks": 35,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 0,
+    "ticks": 34,
+    "goal_side": 0,
+    "first_kick_age": 2
+   },
+   {
+    "policy": 1,
+    "start": 45,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 78,
+    "ticks": 54,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 263,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 316,
+    "ticks": 51,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 452,
+    "ticks": 27,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 584,
+    "ticks": 36,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 689,
+    "ticks": 71,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 912,
+    "ticks": 45,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 1000,
+    "ticks": 36,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 1120,
+    "ticks": 35,
+    "goal_side": 0,
+    "first_kick_age": 0
+   }
+  ]
+ },
+ "305933535": {
+  "heldout": "heldout action error 27.989 within20 1315/2400 kick decision 58/58",
+  "branches": [
+   {
+    "policy": 0,
+    "start": 0,
+    "ticks": 33,
+    "goal_side": 0,
+    "first_kick_age": 2
+   },
+   {
+    "policy": 0,
+    "start": 45,
+    "ticks": 180,
+    "goal_side": -1,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 78,
+    "ticks": 45,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 263,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 316,
+    "ticks": 38,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 452,
+    "ticks": 41,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 584,
+    "ticks": 51,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 689,
+    "ticks": 32,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 912,
+    "ticks": 39,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 1000,
+    "ticks": 41,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 1120,
+    "ticks": 40,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 0,
+    "ticks": 33,
+    "goal_side": 0,
+    "first_kick_age": 2
+   },
+   {
+    "policy": 1,
+    "start": 45,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 78,
+    "ticks": 34,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 263,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 316,
+    "ticks": 38,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 452,
+    "ticks": 41,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 584,
+    "ticks": 51,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 689,
+    "ticks": 32,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 912,
+    "ticks": 39,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 1000,
+    "ticks": 41,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 1120,
+    "ticks": 40,
+    "goal_side": 0,
+    "first_kick_age": 0
+   }
+  ]
+ },
+ "765323008": {
+  "heldout": "heldout action error 28.0625 within20 1334/2400 kick decision 58/58",
+  "branches": [
+   {
+    "policy": 0,
+    "start": 0,
+    "ticks": 43,
+    "goal_side": 0,
+    "first_kick_age": 2
+   },
+   {
+    "policy": 0,
+    "start": 45,
+    "ticks": 180,
+    "goal_side": -1,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 78,
+    "ticks": 37,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 263,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 316,
+    "ticks": 34,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 452,
+    "ticks": 55,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 584,
+    "ticks": 28,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 689,
+    "ticks": 39,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 912,
+    "ticks": 23,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 1000,
+    "ticks": 39,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 1120,
+    "ticks": 31,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 0,
+    "ticks": 43,
+    "goal_side": 0,
+    "first_kick_age": 2
+   },
+   {
+    "policy": 1,
+    "start": 45,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 78,
+    "ticks": 31,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 263,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 316,
+    "ticks": 34,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 452,
+    "ticks": 55,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 584,
+    "ticks": 28,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 689,
+    "ticks": 39,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 912,
+    "ticks": 23,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 1000,
+    "ticks": 39,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 1120,
+    "ticks": 31,
+    "goal_side": 0,
+    "first_kick_age": 0
+   }
+  ]
+ },
+ "1346590122": {
+  "heldout": "heldout action error 29.2143 within20 1270/2400 kick decision 58/58",
+  "branches": [
+   {
+    "policy": 0,
+    "start": 0,
+    "ticks": 180,
+    "goal_side": -1,
+    "first_kick_age": 2
+   },
+   {
+    "policy": 0,
+    "start": 45,
+    "ticks": 180,
+    "goal_side": -1,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 78,
+    "ticks": 30,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 263,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 316,
+    "ticks": 30,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 452,
+    "ticks": 42,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 584,
+    "ticks": 53,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 689,
+    "ticks": 37,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 912,
+    "ticks": 33,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 1000,
+    "ticks": 55,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 0,
+    "start": 1120,
+    "ticks": 39,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 0,
+    "ticks": 180,
+    "goal_side": -1,
+    "first_kick_age": 2
+   },
+   {
+    "policy": 1,
+    "start": 45,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 78,
+    "ticks": 57,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 263,
+    "ticks": 8,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 316,
+    "ticks": 30,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 452,
+    "ticks": 42,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 584,
+    "ticks": 53,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 689,
+    "ticks": 37,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 912,
+    "ticks": 33,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 1000,
+    "ticks": 55,
+    "goal_side": 0,
+    "first_kick_age": 0
+   },
+   {
+    "policy": 1,
+    "start": 1120,
+    "ticks": 39,
+    "goal_side": 0,
+    "first_kick_age": 0
+   }
+  ]
+ }
+}

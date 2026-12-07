@@ -1,0 +1,2298 @@
+[
+ {
+  "seed": 338623345,
+  "seat": 1,
+  "opponent": "yfc7878",
+  "id": "m_bdda87b908b74480",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 37,
+    "ship": 3,
+    "result": 1,
+    "ticks": 1155,
+    "kx": -146,
+    "ky": 274
+   }
+  ]
+ },
+ {
+  "seed": 338623345,
+  "seat": 0,
+  "opponent": "yfc7878",
+  "id": "m_7d451e87c48379fb",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 49,
+    "kx": -70,
+    "ky": -193
+   },
+   {
+    "start": 92,
+    "ship": 2,
+    "result": 1,
+    "ticks": 98,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 226,
+    "ship": 2,
+    "result": -1,
+    "ticks": 43,
+    "kx": 796,
+    "ky": -75
+   },
+   {
+    "start": 270,
+    "ship": 2,
+    "result": 1,
+    "ticks": 85,
+    "kx": 0,
+    "ky": 135
+   },
+   {
+    "start": 365,
+    "ship": 2,
+    "result": 1,
+    "ticks": 56,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 470,
+    "ship": 2,
+    "result": 1,
+    "ticks": 203,
+    "kx": 798,
+    "ky": 50
+   },
+   {
+    "start": 708,
+    "ship": 2,
+    "result": 1,
+    "ticks": 95,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 838,
+    "ship": 2,
+    "result": 1,
+    "ticks": 116,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 1159,
+    "ship": 2,
+    "result": 0,
+    "ticks": 41,
+    "kx": -90,
+    "ky": 221
+   }
+  ]
+ },
+ {
+  "seed": 415891139,
+  "seat": 1,
+  "opponent": "Lite0812",
+  "id": "m_c3282c6354d8a39d",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 30,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 795,
+    "ky": -81
+   },
+   {
+    "start": 70,
+    "ship": 2,
+    "result": 1,
+    "ticks": 42,
+    "kx": 0,
+    "ky": 135
+   },
+   {
+    "start": 145,
+    "ship": 2,
+    "result": 1,
+    "ticks": 104,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 280,
+    "ship": 2,
+    "result": 1,
+    "ticks": 105,
+    "kx": -95,
+    "ky": 175
+   },
+   {
+    "start": 417,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 795,
+    "ky": -85
+   },
+   {
+    "start": 455,
+    "ship": 2,
+    "result": 1,
+    "ticks": 91,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 578,
+    "ship": 2,
+    "result": 1,
+    "ticks": 154,
+    "kx": -70,
+    "ky": 193
+   },
+   {
+    "start": 764,
+    "ship": 2,
+    "result": 1,
+    "ticks": 51,
+    "kx": -92,
+    "ky": -194
+   },
+   {
+    "start": 847,
+    "ship": 2,
+    "result": -1,
+    "ticks": 86,
+    "kx": -70,
+    "ky": -193
+   },
+   {
+    "start": 934,
+    "ship": 2,
+    "result": 1,
+    "ticks": 164,
+    "kx": -36,
+    "ky": -202
+   },
+   {
+    "start": 1130,
+    "ship": 2,
+    "result": 1,
+    "ticks": 40,
+    "kx": 0,
+    "ky": 205
+   }
+  ]
+ },
+ {
+  "seed": 415891139,
+  "seat": 0,
+  "opponent": "Lite0812",
+  "id": "m_9ca1d96029e687b0",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 1,
+    "result": -1,
+    "ticks": 44,
+    "kx": -164,
+    "ky": -309
+   },
+   {
+    "start": 45,
+    "ship": 1,
+    "result": -1,
+    "ticks": 32,
+    "kx": -146,
+    "ky": -274
+   },
+   {
+    "start": 78,
+    "ship": 2,
+    "result": 1,
+    "ticks": 149,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 261,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 796,
+    "ky": 70
+   },
+   {
+    "start": 303,
+    "ship": 2,
+    "result": 1,
+    "ticks": 67,
+    "kx": -70,
+    "ky": 193
+   },
+   {
+    "start": 403,
+    "ship": 2,
+    "result": 1,
+    "ticks": 26,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 461,
+    "ship": 2,
+    "result": 1,
+    "ticks": 56,
+    "kx": -9,
+    "ky": -185
+   },
+   {
+    "start": 549,
+    "ship": 2,
+    "result": 1,
+    "ticks": 56,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 635,
+    "ship": 2,
+    "result": 1,
+    "ticks": 41,
+    "kx": -160,
+    "ky": 158
+   },
+   {
+    "start": 709,
+    "ship": 2,
+    "result": 1,
+    "ticks": 74,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 819,
+    "ship": 2,
+    "result": 1,
+    "ticks": 122,
+    "kx": -36,
+    "ky": -202
+   },
+   {
+    "start": 973,
+    "ship": 2,
+    "result": 1,
+    "ticks": 40,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 1082,
+    "ship": 1,
+    "result": 0,
+    "ticks": 118,
+    "kx": -126,
+    "ky": -283
+   }
+  ]
+ },
+ {
+  "seed": 1171003498,
+  "seat": 0,
+  "opponent": "DSN90",
+  "id": "m_cc824bd4a2b0f5d3",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 44,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 261,
+    "ship": 2,
+    "result": -1,
+    "ticks": 52,
+    "kx": 797,
+    "ky": -69
+   },
+   {
+    "start": 314,
+    "ship": 2,
+    "result": 1,
+    "ticks": 84,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 1196,
+    "ship": 2,
+    "result": 0,
+    "ticks": 4,
+    "kx": 0,
+    "ky": -205
+   }
+  ]
+ },
+ {
+  "seed": 1171003498,
+  "seat": 1,
+  "opponent": "DSN90",
+  "id": "m_5d14a21859b60baf",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 66,
+    "ship": 2,
+    "result": -1,
+    "ticks": 74,
+    "kx": 797,
+    "ky": -69
+   },
+   {
+    "start": 141,
+    "ship": 2,
+    "result": 1,
+    "ticks": 64,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 1194,
+    "ship": 2,
+    "result": 0,
+    "ticks": 6,
+    "kx": -102,
+    "ky": 178
+   }
+  ]
+ },
+ {
+  "seed": 1164373027,
+  "seat": 1,
+  "opponent": "DSN90",
+  "id": "m_a11cfe094add21c6",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 1195,
+    "ship": 2,
+    "result": 0,
+    "ticks": 5,
+    "kx": -503,
+    "ky": 14
+   }
+  ]
+ },
+ {
+  "seed": 1164373027,
+  "seat": 0,
+  "opponent": "DSN90",
+  "id": "m_0dde2e50ef54f146",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 73,
+    "kx": -160,
+    "ky": -158
+   },
+   {
+    "start": 132,
+    "ship": 2,
+    "result": 1,
+    "ticks": 76,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 331,
+    "ship": 2,
+    "result": 1,
+    "ticks": 54,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 489,
+    "ship": 2,
+    "result": 1,
+    "ticks": 67,
+    "kx": -7,
+    "ky": -251
+   },
+   {
+    "start": 590,
+    "ship": 2,
+    "result": -1,
+    "ticks": 96,
+    "kx": 786,
+    "ky": 149
+   },
+   {
+    "start": 687,
+    "ship": 2,
+    "result": 1,
+    "ticks": 56,
+    "kx": -132,
+    "ky": 157
+   },
+   {
+    "start": 1195,
+    "ship": 2,
+    "result": 0,
+    "ticks": 5,
+    "kx": 0,
+    "ky": -205
+   }
+  ]
+ },
+ {
+  "seed": 1241167587,
+  "seat": 1,
+  "opponent": "yfc7878",
+  "id": "m_681b996b43819c6d",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 39,
+    "ship": 3,
+    "result": 1,
+    "ticks": 1153,
+    "kx": -106,
+    "ky": 291
+   }
+  ]
+ },
+ {
+  "seed": 1241167587,
+  "seat": 0,
+  "opponent": "yfc7878",
+  "id": "m_29c23cafc671c0cf",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 33,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 68,
+    "ship": 2,
+    "result": 1,
+    "ticks": 38,
+    "kx": -23,
+    "ky": 133
+   },
+   {
+    "start": 145,
+    "ship": 2,
+    "result": 1,
+    "ticks": 45,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 233,
+    "ship": 2,
+    "result": 1,
+    "ticks": 42,
+    "kx": -70,
+    "ky": 193
+   },
+   {
+    "start": 313,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 796,
+    "ky": 71
+   },
+   {
+    "start": 356,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 794,
+    "ky": 92
+   },
+   {
+    "start": 406,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 798,
+    "ky": -55
+   },
+   {
+    "start": 449,
+    "ship": 2,
+    "result": -1,
+    "ticks": 61,
+    "kx": 795,
+    "ky": -89
+   },
+   {
+    "start": 511,
+    "ship": 2,
+    "result": 1,
+    "ticks": 87,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 641,
+    "ship": 2,
+    "result": 0,
+    "ticks": 559,
+    "kx": -36,
+    "ky": -202
+   }
+  ]
+ },
+ {
+  "seed": 1728196546,
+  "seat": 0,
+  "opponent": "DSN90",
+  "id": "m_7daa68361994bbfd",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 60,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 109,
+    "ship": 2,
+    "result": 1,
+    "ticks": 78,
+    "kx": -195,
+    "ky": 120
+   },
+   {
+    "start": 221,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 797,
+    "ky": 57
+   },
+   {
+    "start": 302,
+    "ship": 2,
+    "result": 1,
+    "ticks": 37,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 374,
+    "ship": 2,
+    "result": 1,
+    "ticks": 67,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 558,
+    "ship": 2,
+    "result": -1,
+    "ticks": 73,
+    "kx": 795,
+    "ky": -82
+   },
+   {
+    "start": 632,
+    "ship": 2,
+    "result": 1,
+    "ticks": 70,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 1195,
+    "ship": 2,
+    "result": 0,
+    "ticks": 5,
+    "kx": 94,
+    "ky": 258
+   }
+  ]
+ },
+ {
+  "seed": 1728196546,
+  "seat": 1,
+  "opponent": "DSN90",
+  "id": "m_40d9dd3390da57d6",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 1195,
+    "ship": 2,
+    "result": 0,
+    "ticks": 5,
+    "kx": 48,
+    "ky": -271
+   }
+  ]
+ },
+ {
+  "seed": 1475744936,
+  "seat": 0,
+  "opponent": "yfc7878",
+  "id": "m_4e5a2fe146c4a5a3",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 40,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 82,
+    "ship": 2,
+    "result": 1,
+    "ticks": 41,
+    "kx": -36,
+    "ky": -202
+   },
+   {
+    "start": 173,
+    "ship": 2,
+    "result": 1,
+    "ticks": 19,
+    "kx": 46,
+    "ky": 127
+   },
+   {
+    "start": 226,
+    "ship": 2,
+    "result": 1,
+    "ticks": 65,
+    "kx": -160,
+    "ky": 157
+   },
+   {
+    "start": 326,
+    "ship": 2,
+    "result": 1,
+    "ticks": 83,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 450,
+    "ship": 2,
+    "result": 1,
+    "ticks": 24,
+    "kx": 70,
+    "ky": 193
+   },
+   {
+    "start": 515,
+    "ship": 2,
+    "result": 1,
+    "ticks": 51,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 607,
+    "ship": 2,
+    "result": 1,
+    "ticks": 36,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 754,
+    "ship": 2,
+    "result": 1,
+    "ticks": 72,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 870,
+    "ship": 2,
+    "result": 1,
+    "ticks": 25,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 934,
+    "ship": 2,
+    "result": 1,
+    "ticks": 94,
+    "kx": -204,
+    "ky": -175
+   },
+   {
+    "start": 1065,
+    "ship": 2,
+    "result": 1,
+    "ticks": 71,
+    "kx": -157,
+    "ky": -132
+   },
+   {
+    "start": 1178,
+    "ship": 2,
+    "result": 0,
+    "ticks": 22,
+    "kx": 0,
+    "ky": 135
+   }
+  ]
+ },
+ {
+  "seed": 1475744936,
+  "seat": 1,
+  "opponent": "yfc7878",
+  "id": "m_1eda4a32d2750d76",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 32,
+    "ship": 2,
+    "result": -1,
+    "ticks": 98,
+    "kx": 70,
+    "ky": 193
+   },
+   {
+    "start": 131,
+    "ship": 2,
+    "result": 1,
+    "ticks": 41,
+    "kx": -36,
+    "ky": -202
+   },
+   {
+    "start": 224,
+    "ship": 2,
+    "result": -1,
+    "ticks": 67,
+    "kx": 46,
+    "ky": 127
+   },
+   {
+    "start": 292,
+    "ship": 2,
+    "result": 1,
+    "ticks": 47,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 375,
+    "ship": 2,
+    "result": 1,
+    "ticks": 77,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 494,
+    "ship": 2,
+    "result": 1,
+    "ticks": 70,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 602,
+    "ship": 2,
+    "result": 1,
+    "ticks": 76,
+    "kx": 87,
+    "ky": 103
+   },
+   {
+    "start": 712,
+    "ship": 2,
+    "result": 1,
+    "ticks": 112,
+    "kx": -70,
+    "ky": 193
+   },
+   {
+    "start": 867,
+    "ship": 2,
+    "result": 1,
+    "ticks": 42,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 944,
+    "ship": 2,
+    "result": 1,
+    "ticks": 66,
+    "kx": -174,
+    "ky": -171
+   }
+  ]
+ },
+ {
+  "seed": 1346590122,
+  "seat": 1,
+  "opponent": "Lite0812",
+  "id": "m_a74397cdd81c3223",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 9,
+    "ship": 2,
+    "result": 1,
+    "ticks": 41,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 82,
+    "ship": 2,
+    "result": -1,
+    "ticks": 35,
+    "kx": 796,
+    "ky": -76
+   },
+   {
+    "start": 118,
+    "ship": 2,
+    "result": 1,
+    "ticks": 48,
+    "kx": -349,
+    "ky": -84
+   },
+   {
+    "start": 197,
+    "ship": 2,
+    "result": 1,
+    "ticks": 50,
+    "kx": -160,
+    "ky": -187
+   },
+   {
+    "start": 280,
+    "ship": 2,
+    "result": 1,
+    "ticks": 59,
+    "kx": -70,
+    "ky": 193
+   },
+   {
+    "start": 371,
+    "ship": 2,
+    "result": 1,
+    "ticks": 146,
+    "kx": 103,
+    "ky": 178
+   },
+   {
+    "start": 549,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 795,
+    "ky": -84
+   },
+   {
+    "start": 589,
+    "ship": 2,
+    "result": 1,
+    "ticks": 40,
+    "kx": 87,
+    "ky": 103
+   },
+   {
+    "start": 711,
+    "ship": 2,
+    "result": 1,
+    "ticks": 82,
+    "kx": -160,
+    "ky": 194
+   },
+   {
+    "start": 825,
+    "ship": 2,
+    "result": 1,
+    "ticks": 93,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 951,
+    "ship": 2,
+    "result": 1,
+    "ticks": 94,
+    "kx": -208,
+    "ky": -169
+   },
+   {
+    "start": 1077,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 795,
+    "ky": 82
+   },
+   {
+    "start": 1119,
+    "ship": 2,
+    "result": 0,
+    "ticks": 81,
+    "kx": -11,
+    "ky": 184
+   }
+  ]
+ },
+ {
+  "seed": 1346590122,
+  "seat": 0,
+  "opponent": "Lite0812",
+  "id": "m_7367ab254accf233",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 43,
+    "kx": -70,
+    "ky": -193
+   },
+   {
+    "start": 76,
+    "ship": 2,
+    "result": 1,
+    "ticks": 105,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 212,
+    "ship": 2,
+    "result": -1,
+    "ticks": 42,
+    "kx": -349,
+    "ky": -84
+   },
+   {
+    "start": 255,
+    "ship": 2,
+    "result": -1,
+    "ticks": 38,
+    "kx": 798,
+    "ky": -55
+   },
+   {
+    "start": 294,
+    "ship": 2,
+    "result": 1,
+    "ticks": 128,
+    "kx": -160,
+    "ky": -187
+   },
+   {
+    "start": 454,
+    "ship": 2,
+    "result": 1,
+    "ticks": 83,
+    "kx": -70,
+    "ky": 193
+   },
+   {
+    "start": 569,
+    "ship": 2,
+    "result": 1,
+    "ticks": 70,
+    "kx": 103,
+    "ky": 178
+   },
+   {
+    "start": 671,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 795,
+    "ky": -84
+   },
+   {
+    "start": 710,
+    "ship": 2,
+    "result": 1,
+    "ticks": 73,
+    "kx": 87,
+    "ky": 103
+   },
+   {
+    "start": 810,
+    "ship": 2,
+    "result": 1,
+    "ticks": 82,
+    "kx": -160,
+    "ky": 194
+   },
+   {
+    "start": 927,
+    "ship": 2,
+    "result": 1,
+    "ticks": 53,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 1013,
+    "ship": 2,
+    "result": -1,
+    "ticks": 80,
+    "kx": -208,
+    "ky": -169
+   },
+   {
+    "start": 1094,
+    "ship": 2,
+    "result": 1,
+    "ticks": 50,
+    "kx": -135,
+    "ky": 171
+   },
+   {
+    "start": 1177,
+    "ship": 2,
+    "result": 0,
+    "ticks": 23,
+    "kx": -102,
+    "ky": 178
+   }
+  ]
+ },
+ {
+  "seed": 602398762,
+  "seat": 1,
+  "opponent": "DSN90",
+  "id": "m_c1b0f3ad7c21aba3",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 1196,
+    "ship": 2,
+    "result": 0,
+    "ticks": 4,
+    "kx": 103,
+    "ky": 178
+   }
+  ]
+ },
+ {
+  "seed": 602398762,
+  "seat": 0,
+  "opponent": "DSN90",
+  "id": "m_4513d75286902664",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 79,
+    "kx": -160,
+    "ky": -156
+   },
+   {
+    "start": 113,
+    "ship": 2,
+    "result": 1,
+    "ticks": 57,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 204,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 797,
+    "ky": -62
+   },
+   {
+    "start": 295,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 798,
+    "ky": -54
+   },
+   {
+    "start": 339,
+    "ship": 2,
+    "result": 1,
+    "ticks": 66,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 488,
+    "ship": 2,
+    "result": 1,
+    "ticks": 68,
+    "kx": -70,
+    "ky": -193
+   },
+   {
+    "start": 592,
+    "ship": 2,
+    "result": 1,
+    "ticks": 113,
+    "kx": -23,
+    "ky": 133
+   },
+   {
+    "start": 738,
+    "ship": 2,
+    "result": 1,
+    "ticks": 66,
+    "kx": 70,
+    "ky": -193
+   },
+   {
+    "start": 837,
+    "ship": 2,
+    "result": 1,
+    "ticks": 57,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 927,
+    "ship": 2,
+    "result": 1,
+    "ticks": 50,
+    "kx": 70,
+    "ky": -193
+   },
+   {
+    "start": 1011,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 797,
+    "ky": 60
+   },
+   {
+    "start": 1153,
+    "ship": 2,
+    "result": 0,
+    "ticks": 47,
+    "kx": -135,
+    "ky": -169
+   }
+  ]
+ },
+ {
+  "seed": 223602057,
+  "seat": 1,
+  "opponent": "yfc7878",
+  "id": "m_6dba97be61783c9a",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 35,
+    "ship": 2,
+    "result": 1,
+    "ticks": 109,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 189,
+    "ship": 2,
+    "result": 1,
+    "ticks": 27,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 226,
+    "ship": 2,
+    "result": -1,
+    "ticks": 88,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 315,
+    "ship": 2,
+    "result": 1,
+    "ticks": 93,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 440,
+    "ship": 2,
+    "result": 1,
+    "ticks": 86,
+    "kx": -133,
+    "ky": -195
+   },
+   {
+    "start": 1175,
+    "ship": 2,
+    "result": 0,
+    "ticks": 25,
+    "kx": -36,
+    "ky": -202
+   }
+  ]
+ },
+ {
+  "seed": 223602057,
+  "seat": 0,
+  "opponent": "yfc7878",
+  "id": "m_04397f76b2c8ce48",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 48,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 84,
+    "ship": 2,
+    "result": 1,
+    "ticks": 30,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 148,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 798,
+    "ky": 54
+   },
+   {
+    "start": 200,
+    "ship": 2,
+    "result": 1,
+    "ticks": 49,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 281,
+    "ship": 2,
+    "result": 1,
+    "ticks": 57,
+    "kx": -133,
+    "ky": -195
+   },
+   {
+    "start": 386,
+    "ship": 2,
+    "result": 1,
+    "ticks": 60,
+    "kx": -267,
+    "ky": -115
+   },
+   {
+    "start": 488,
+    "ship": 2,
+    "result": 1,
+    "ticks": 79,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 606,
+    "ship": 2,
+    "result": -1,
+    "ticks": 62,
+    "kx": 70,
+    "ky": -193
+   },
+   {
+    "start": 669,
+    "ship": 2,
+    "result": 1,
+    "ticks": 69,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 775,
+    "ship": 2,
+    "result": 1,
+    "ticks": 102,
+    "kx": 70,
+    "ky": 193
+   },
+   {
+    "start": 1160,
+    "ship": 2,
+    "result": 0,
+    "ticks": 40,
+    "kx": -102,
+    "ky": 178
+   }
+  ]
+ },
+ {
+  "seed": 765323008,
+  "seat": 0,
+  "opponent": "Lite0812",
+  "id": "m_df760eeb3847bd55",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 29,
+    "kx": 36,
+    "ky": 202
+   },
+   {
+    "start": 61,
+    "ship": 2,
+    "result": 1,
+    "ticks": 74,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 167,
+    "ship": 2,
+    "result": 1,
+    "ticks": 93,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 293,
+    "ship": 2,
+    "result": -1,
+    "ticks": 84,
+    "kx": -207,
+    "ky": 136
+   },
+   {
+    "start": 378,
+    "ship": 2,
+    "result": 1,
+    "ticks": 96,
+    "kx": -209,
+    "ky": -138
+   },
+   {
+    "start": 509,
+    "ship": 2,
+    "result": 1,
+    "ticks": 97,
+    "kx": -19,
+    "ky": -220
+   },
+   {
+    "start": 672,
+    "ship": 2,
+    "result": 1,
+    "ticks": 47,
+    "kx": 70,
+    "ky": -193
+   },
+   {
+    "start": 751,
+    "ship": 2,
+    "result": 1,
+    "ticks": 86,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 870,
+    "ship": 2,
+    "result": 1,
+    "ticks": 106,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 1006,
+    "ship": 2,
+    "result": 1,
+    "ticks": 76,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 1115,
+    "ship": 2,
+    "result": 1,
+    "ticks": 68,
+    "kx": 103,
+    "ky": 178
+   }
+  ]
+ },
+ {
+  "seed": 765323008,
+  "seat": 1,
+  "opponent": "Lite0812",
+  "id": "m_67d9b03917cc4e4a",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 30,
+    "ship": 2,
+    "result": 1,
+    "ticks": 23,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 85,
+    "ship": 2,
+    "result": 1,
+    "ticks": 83,
+    "kx": -6,
+    "ky": -229
+   },
+   {
+    "start": 199,
+    "ship": 2,
+    "result": 1,
+    "ticks": 30,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 259,
+    "ship": 2,
+    "result": 1,
+    "ticks": 43,
+    "kx": -209,
+    "ky": -138
+   },
+   {
+    "start": 337,
+    "ship": 2,
+    "result": 1,
+    "ticks": 107,
+    "kx": -19,
+    "ky": -220
+   },
+   {
+    "start": 511,
+    "ship": 2,
+    "result": 1,
+    "ticks": 52,
+    "kx": 70,
+    "ky": -193
+   },
+   {
+    "start": 595,
+    "ship": 2,
+    "result": 1,
+    "ticks": 56,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 683,
+    "ship": 2,
+    "result": -1,
+    "ticks": 116,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 800,
+    "ship": 2,
+    "result": 1,
+    "ticks": 72,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 906,
+    "ship": 2,
+    "result": -1,
+    "ticks": 36,
+    "kx": 797,
+    "ky": -60
+   },
+   {
+    "start": 943,
+    "ship": 2,
+    "result": 1,
+    "ticks": 63,
+    "kx": 103,
+    "ky": 178
+   },
+   {
+    "start": 1036,
+    "ship": 2,
+    "result": 1,
+    "ticks": 69,
+    "kx": -36,
+    "ky": -202
+   },
+   {
+    "start": 1139,
+    "ship": 2,
+    "result": 0,
+    "ticks": 61,
+    "kx": -103,
+    "ky": -178
+   }
+  ]
+ },
+ {
+  "seed": 839109645,
+  "seat": 0,
+  "opponent": "yfc7878",
+  "id": "m_e82d5e1ee79b353e",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 51,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 61,
+    "ship": 2,
+    "result": -1,
+    "ticks": 66,
+    "kx": -208,
+    "ky": -139
+   },
+   {
+    "start": 128,
+    "ship": 2,
+    "result": 1,
+    "ticks": 63,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 232,
+    "ship": 2,
+    "result": 1,
+    "ticks": 122,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 398,
+    "ship": 2,
+    "result": 1,
+    "ticks": 49,
+    "kx": 68,
+    "ky": -117
+   },
+   {
+    "start": 489,
+    "ship": 2,
+    "result": 1,
+    "ticks": 110,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 638,
+    "ship": 2,
+    "result": 1,
+    "ticks": 32,
+    "kx": 70,
+    "ky": -193
+   },
+   {
+    "start": 680,
+    "ship": 2,
+    "result": 1,
+    "ticks": 39,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 759,
+    "ship": 2,
+    "result": 1,
+    "ticks": 47,
+    "kx": -269,
+    "ky": -109
+   },
+   {
+    "start": 816,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 797,
+    "ky": -63
+   },
+   {
+    "start": 834,
+    "ship": 2,
+    "result": 1,
+    "ticks": 162,
+    "kx": -160,
+    "ky": -194
+   }
+  ]
+ },
+ {
+  "seed": 839109645,
+  "seat": 1,
+  "opponent": "yfc7878",
+  "id": "m_2946a731ae6d535d",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 37,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 796,
+    "ky": -75
+   },
+   {
+    "start": 104,
+    "ship": 2,
+    "result": 1,
+    "ticks": 55,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 200,
+    "ship": 2,
+    "result": 1,
+    "ticks": 133,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 377,
+    "ship": 2,
+    "result": -1,
+    "ticks": 45,
+    "kx": 68,
+    "ky": -117
+   },
+   {
+    "start": 423,
+    "ship": 2,
+    "result": 1,
+    "ticks": 61,
+    "kx": -36,
+    "ky": -202
+   },
+   {
+    "start": 521,
+    "ship": 2,
+    "result": 1,
+    "ticks": 64,
+    "kx": -89,
+    "ky": 222
+   }
+  ]
+ },
+ {
+  "seed": 198681342,
+  "seat": 0,
+  "opponent": "Lite0812",
+  "id": "m_b7b7934a708ebede",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 66,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 97,
+    "ship": 2,
+    "result": 1,
+    "ticks": 109,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 238,
+    "ship": 2,
+    "result": 1,
+    "ticks": 61,
+    "kx": -23,
+    "ky": -133
+   },
+   {
+    "start": 331,
+    "ship": 2,
+    "result": 1,
+    "ticks": 53,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 415,
+    "ship": 2,
+    "result": 1,
+    "ticks": 61,
+    "kx": -135,
+    "ky": -171
+   },
+   {
+    "start": 510,
+    "ship": 2,
+    "result": 1,
+    "ticks": 91,
+    "kx": -238,
+    "ky": 137
+   },
+   {
+    "start": 633,
+    "ship": 2,
+    "result": -1,
+    "ticks": 67,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 701,
+    "ship": 2,
+    "result": 1,
+    "ticks": 39,
+    "kx": 79,
+    "ky": 109
+   },
+   {
+    "start": 770,
+    "ship": 2,
+    "result": 1,
+    "ticks": 102,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 904,
+    "ship": 2,
+    "result": 1,
+    "ticks": 40,
+    "kx": -70,
+    "ky": -193
+   },
+   {
+    "start": 976,
+    "ship": 2,
+    "result": 1,
+    "ticks": 54,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 1062,
+    "ship": 2,
+    "result": 1,
+    "ticks": 124,
+    "kx": -239,
+    "ky": 159
+   }
+  ]
+ },
+ {
+  "seed": 198681342,
+  "seat": 1,
+  "opponent": "Lite0812",
+  "id": "m_413e653e0357a3ca",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 32,
+    "ship": 2,
+    "result": -1,
+    "ticks": 91,
+    "kx": 103,
+    "ky": 178
+   },
+   {
+    "start": 124,
+    "ship": 2,
+    "result": 1,
+    "ticks": 137,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 293,
+    "ship": 2,
+    "result": 1,
+    "ticks": 75,
+    "kx": -23,
+    "ky": -133
+   },
+   {
+    "start": 400,
+    "ship": 2,
+    "result": 1,
+    "ticks": 39,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 470,
+    "ship": 2,
+    "result": 1,
+    "ticks": 89,
+    "kx": -135,
+    "ky": -171
+   },
+   {
+    "start": 594,
+    "ship": 2,
+    "result": 1,
+    "ticks": 101,
+    "kx": -238,
+    "ky": 137
+   },
+   {
+    "start": 727,
+    "ship": 2,
+    "result": 1,
+    "ticks": 44,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 801,
+    "ship": 2,
+    "result": 1,
+    "ticks": 228,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 1063,
+    "ship": 2,
+    "result": 1,
+    "ticks": 93,
+    "kx": -102,
+    "ky": 178
+   },
+   {
+    "start": 1187,
+    "ship": 2,
+    "result": 0,
+    "ticks": 13,
+    "kx": -46,
+    "ky": -127
+   }
+  ]
+ },
+ {
+  "seed": 1778797532,
+  "seat": 0,
+  "opponent": "yfc7878",
+  "id": "m_24ffdb48e07023ea",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 80,
+    "kx": -160,
+    "ky": -163
+   },
+   {
+    "start": 116,
+    "ship": 2,
+    "result": 1,
+    "ticks": 64,
+    "kx": -305,
+    "ky": -124
+   },
+   {
+    "start": 216,
+    "ship": 2,
+    "result": 1,
+    "ticks": 53,
+    "kx": -8,
+    "ky": -191
+   },
+   {
+    "start": 279,
+    "ship": 2,
+    "result": 1,
+    "ticks": 66,
+    "kx": 70,
+    "ky": -193
+   },
+   {
+    "start": 387,
+    "ship": 2,
+    "result": 1,
+    "ticks": 48,
+    "kx": -371,
+    "ky": -75
+   },
+   {
+    "start": 474,
+    "ship": 2,
+    "result": 1,
+    "ticks": 25,
+    "kx": 70,
+    "ky": -193
+   },
+   {
+    "start": 552,
+    "ship": 2,
+    "result": 1,
+    "ticks": 38,
+    "kx": -70,
+    "ky": 193
+   },
+   {
+    "start": 624,
+    "ship": 2,
+    "result": 1,
+    "ticks": 57,
+    "kx": -160,
+    "ky": -207
+   },
+   {
+    "start": 726,
+    "ship": 2,
+    "result": -1,
+    "ticks": 87,
+    "kx": -267,
+    "ky": -115
+   },
+   {
+    "start": 814,
+    "ship": 2,
+    "result": 1,
+    "ticks": 82,
+    "kx": -23,
+    "ky": -133
+   },
+   {
+    "start": 1169,
+    "ship": 2,
+    "result": 0,
+    "ticks": 31,
+    "kx": 0,
+    "ky": 205
+   }
+  ]
+ },
+ {
+  "seed": 1778797532,
+  "seat": 1,
+  "opponent": "yfc7878",
+  "id": "m_0e90f2281dceaee2",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 40,
+    "ship": 1,
+    "result": 1,
+    "ticks": 1152,
+    "kx": -146,
+    "ky": -274
+   }
+  ]
+ },
+ {
+  "seed": 305933535,
+  "seat": 0,
+  "opponent": "Lite0812",
+  "id": "m_f4c5f0c3ddc11c87",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 1,
+    "result": 1,
+    "ticks": 542,
+    "kx": -146,
+    "ky": -274
+   },
+   {
+    "start": 572,
+    "ship": 1,
+    "result": 1,
+    "ticks": 573,
+    "kx": -185,
+    "ky": -297
+   },
+   {
+    "start": 1178,
+    "ship": 1,
+    "result": 0,
+    "ticks": 22,
+    "kx": -120,
+    "ky": -329
+   }
+  ]
+ },
+ {
+  "seed": 305933535,
+  "seat": 1,
+  "opponent": "Lite0812",
+  "id": "m_50e26992e7065abe",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 32,
+    "ship": 2,
+    "result": 1,
+    "ticks": 63,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 128,
+    "ship": 2,
+    "result": 1,
+    "ticks": 64,
+    "kx": 0,
+    "ky": -205
+   },
+   {
+    "start": 224,
+    "ship": 2,
+    "result": 1,
+    "ticks": 30,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 287,
+    "ship": 2,
+    "result": 1,
+    "ticks": 93,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 414,
+    "ship": 2,
+    "result": 1,
+    "ticks": 40,
+    "kx": 70,
+    "ky": 193
+   },
+   {
+    "start": 486,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 798,
+    "ky": 45
+   },
+   {
+    "start": 528,
+    "ship": 2,
+    "result": 1,
+    "ticks": 46,
+    "kx": -269,
+    "ky": -111
+   },
+   {
+    "start": 604,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 777,
+    "ky": -190
+   },
+   {
+    "start": 642,
+    "ship": 2,
+    "result": 1,
+    "ticks": 98,
+    "kx": 70,
+    "ky": 193
+   },
+   {
+    "start": 772,
+    "ship": 2,
+    "result": 1,
+    "ticks": 63,
+    "kx": 70,
+    "ky": 193
+   },
+   {
+    "start": 866,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 797,
+    "ky": -67
+   },
+   {
+    "start": 906,
+    "ship": 2,
+    "result": 1,
+    "ticks": 53,
+    "kx": -103,
+    "ky": -178
+   },
+   {
+    "start": 992,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 797,
+    "ky": -61
+   },
+   {
+    "start": 1033,
+    "ship": 2,
+    "result": 1,
+    "ticks": 41,
+    "kx": 70,
+    "ky": 193
+   },
+   {
+    "start": 1108,
+    "ship": 2,
+    "result": 0,
+    "ticks": 92,
+    "kx": -36,
+    "ky": -202
+   }
+  ]
+ },
+ {
+  "seed": 1029456887,
+  "seat": 1,
+  "opponent": "DSN90",
+  "id": "m_729f90fd93b25e02",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 1196,
+    "ship": 2,
+    "result": 0,
+    "ticks": 4,
+    "kx": -103,
+    "ky": -178
+   }
+  ]
+ },
+ {
+  "seed": 1029456887,
+  "seat": 0,
+  "opponent": "DSN90",
+  "id": "m_26da219b957bd39c",
+  "mismatched_ticks": 0,
+  "openings": [
+   {
+    "start": 0,
+    "ship": 2,
+    "result": 1,
+    "ticks": 72,
+    "kx": -160,
+    "ky": -152
+   },
+   {
+    "start": 208,
+    "ship": 2,
+    "result": 1,
+    "ticks": 8,
+    "kx": 798,
+    "ky": 50
+   },
+   {
+    "start": 257,
+    "ship": 2,
+    "result": 1,
+    "ticks": 57,
+    "kx": -160,
+    "ky": -200
+   },
+   {
+    "start": 459,
+    "ship": 2,
+    "result": 1,
+    "ticks": 67,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 569,
+    "ship": 2,
+    "result": 1,
+    "ticks": 100,
+    "kx": -36,
+    "ky": 202
+   },
+   {
+    "start": 761,
+    "ship": 2,
+    "result": 1,
+    "ticks": 187,
+    "kx": -128,
+    "ky": 166
+   },
+   {
+    "start": 984,
+    "ship": 2,
+    "result": 1,
+    "ticks": 75,
+    "kx": 0,
+    "ky": 205
+   },
+   {
+    "start": 1097,
+    "ship": 2,
+    "result": 0,
+    "ticks": 103,
+    "kx": -160,
+    "ky": 160
+   }
+  ]
+ }
+]

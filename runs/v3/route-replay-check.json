@@ -1,0 +1,184 @@
+{
+  "accepted-astra-923721-A.txt": {
+    "actions": 2400,
+    "different": 0,
+    "seat_disagreements": 0,
+    "score": [
+      12,
+      11
+    ],
+    "switches": 0,
+    "ticks": [
+      0,
+      0,
+      1198,
+      0,
+      2
+    ],
+    "changes": [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "accepted-astra-923721-B.txt": {
+    "actions": 2400,
+    "different": 0,
+    "seat_disagreements": 0,
+    "score": [
+      1,
+      1
+    ],
+    "switches": 2,
+    "ticks": [
+      1163,
+      0,
+      35,
+      0,
+      2
+    ],
+    "changes": [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        30,
+        0
+      ],
+      [
+        1193,
+        2
+      ]
+    ]
+  },
+  "accepted-astra-923722-A.txt": {
+    "actions": 2400,
+    "different": 0,
+    "seat_disagreements": 0,
+    "score": [
+      1,
+      0
+    ],
+    "switches": 1,
+    "ticks": [
+      1191,
+      0,
+      7,
+      0,
+      2
+    ],
+    "changes": [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1193,
+        2
+      ]
+    ]
+  },
+  "accepted-astra-923722-B.txt": {
+    "actions": 2400,
+    "different": 0,
+    "seat_disagreements": 0,
+    "score": [
+      1,
+      1
+    ],
+    "switches": 2,
+    "ticks": [
+      1147,
+      0,
+      51,
+      0,
+      2
+    ],
+    "changes": [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        46,
+        0
+      ],
+      [
+        1193,
+        2
+      ]
+    ]
+  },
+  "accepted-neon-923721-A.txt": {
+    "actions": 2400,
+    "different": 0,
+    "seat_disagreements": 0,
+    "score": [
+      11,
+      6
+    ],
+    "switches": 0,
+    "ticks": [
+      0,
+      0,
+      1198,
+      0,
+      2
+    ],
+    "changes": [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "accepted-neon-923721-B.txt": {
+    "actions": 2400,
+    "different": 0,
+    "seat_disagreements": 0,
+    "score": [
+      11,
+      8
+    ],
+    "switches": 0,
+    "ticks": [
+      0,
+      0,
+      1198,
+      0,
+      2
+    ],
+    "changes": [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}

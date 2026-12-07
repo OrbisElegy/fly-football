@@ -1,0 +1,167 @@
+{
+ "candidate_sha256": "650b0c804877fcdc1e2abfa76a097408fe5f976ecfd934d4a7ad655b390a57a4",
+ "opponent_sha256": {
+  "ep8-team2": [
+   "be05cb1a674c150969d49d2530c3b5935d852ab30102d840f30ad91fe322f454",
+   "42e2846b2eaf431c99cca42d43afac0efd4936998ca6d2c6bd0c4cd09cddf887"
+  ],
+  "ep8-team1": [
+   "6f34c87d14c4003e4b238d48676e05bb7f13719a6725e3afa3ccfc7652f5768a",
+   "ca8507a04b27037ffd37d1ea8ce21d2743f8d3c20e0021d9de7c79d7e51aab0c"
+  ],
+  "ep8-team6": [
+   "f61ae3998be5916988717d58632e1eb26cca9a31bab41cba4c53adf741d3768e",
+   "999e796351f691be68395052e5d84b8011b7c4c3d232ffe544d0acc4d3601f0a"
+  ],
+  "doubao": [
+   "2fe99648a53d6cb4b1d086bfe76237d256d10d4663c4003757a2edf8d89eb90c",
+   "2fe99648a53d6cb4b1d086bfe76237d256d10d4663c4003757a2edf8d89eb90c"
+  ]
+ },
+ "games": [
+  {
+   "rival": "ep8-team2",
+   "seed": 734027,
+   "side": 0,
+   "gf": 26,
+   "ga": 3,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 3.19029
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.26074
+   },
+   "digest": "b99fc26b526df862"
+  },
+  {
+   "rival": "ep8-team2",
+   "seed": 734027,
+   "side": 1,
+   "gf": 25,
+   "ga": 3,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.64713
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.28186
+   },
+   "digest": "6312145a4e8cfa26"
+  },
+  {
+   "rival": "ep8-team1",
+   "seed": 734027,
+   "side": 0,
+   "gf": 19,
+   "ga": 1,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 3.00483
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.579525
+   },
+   "digest": "bd2a80f25660c673"
+  },
+  {
+   "rival": "ep8-team1",
+   "seed": 734027,
+   "side": 1,
+   "gf": 17,
+   "ga": 0,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.63323
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.562631
+   },
+   "digest": "05e666b9936292a4"
+  },
+  {
+   "rival": "ep8-team6",
+   "seed": 734027,
+   "side": 0,
+   "gf": 21,
+   "ga": 3,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 2.83078
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.09845
+   },
+   "digest": "55b4baa2aab35453"
+  },
+  {
+   "rival": "ep8-team6",
+   "seed": 734027,
+   "side": 1,
+   "gf": 21,
+   "ga": 3,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 2.79986
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.10874
+   },
+   "digest": "1c46dce62be661ae"
+  },
+  {
+   "rival": "doubao",
+   "seed": 734027,
+   "side": 0,
+   "gf": 17,
+   "ga": 1,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 2.77687
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.146381
+   },
+   "digest": "9a286e79cd534a71"
+  },
+  {
+   "rival": "doubao",
+   "seed": 734027,
+   "side": 1,
+   "gf": 18,
+   "ga": 0,
+   "own": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 1.61809
+   },
+   "opponent": {
+    "faults": 0,
+    "retired": 0,
+    "peak_ms": 0.13812
+   },
+   "digest": "285e9b7573542316"
+  }
+ ]
+}

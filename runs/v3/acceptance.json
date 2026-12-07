@@ -1,0 +1,654 @@
+{
+  "candidate_sha256": "eeef1847d38c4bc514ea2e73ce2efb16f64a439ee38d2288d7f94316c637c16e",
+  "characters": 206401,
+  "bytes": 308695,
+  "rivals": 21,
+  "games": 1472,
+  "wdl": [
+    1380,
+    83,
+    9
+  ],
+  "wins_more_than_losses": 21,
+  "player_faults": 0,
+  "opponent_faults": 0,
+  "player_retirements": 0,
+  "opponent_retirements": 0,
+  "maximum_player_step_ms": 3.98363,
+  "opponents": {
+    "astra": {
+      "games": 192,
+      "seeds": 96,
+      "wdl": [
+        103,
+        81,
+        8
+      ],
+      "as_first": [
+        82,
+        9,
+        5
+      ],
+      "as_second": [
+        21,
+        72,
+        3
+      ],
+      "gf": 583,
+      "ga": 483,
+      "point_rate": 0.7473958333333334,
+      "paired_wdl": [
+        80,
+        14,
+        2
+      ],
+      "paired_sign_test_p": 7.0393070128262655e-22,
+      "holm_adjusted_p": 1.4782544726935158e-20
+    },
+    "ctl-astra": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 556,
+      "ga": 337,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "ctl-neon": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 720,
+      "ga": 316,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "opus": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 571,
+      "ga": 128,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "neon": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 679,
+      "ga": 95,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "ep8-team4": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 898,
+      "ga": 92,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "qwen": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 768,
+      "ga": 7,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "minimax": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 628,
+      "ga": 67,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "ep8-team5": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 955,
+      "ga": 41,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "ep8-team3": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 805,
+      "ga": 65,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "sparring": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 859,
+      "ga": 305,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "deepseek": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        63,
+        1,
+        0
+      ],
+      "as_first": [
+        31,
+        1,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 448,
+      "ga": 5,
+      "point_rate": 0.9921875,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "kimi": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        63,
+        0,
+        1
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        31,
+        0,
+        1
+      ],
+      "gf": 715,
+      "ga": 191,
+      "point_rate": 0.984375,
+      "paired_wdl": [
+        31,
+        1,
+        0
+      ],
+      "paired_sign_test_p": 4.656612873077393e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "ctl-deepseek": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 971,
+      "ga": 35,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "midfield": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 995,
+      "ga": 20,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "glm": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 496,
+      "ga": 1,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "baseline": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 1051,
+      "ga": 58,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "ep8-team2": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 1488,
+      "ga": 98,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "ep8-team1": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 1061,
+      "ga": 19,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "ep8-team6": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        63,
+        1,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        31,
+        1,
+        0
+      ],
+      "gf": 1269,
+      "ga": 87,
+      "point_rate": 0.9921875,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    },
+    "doubao": {
+      "games": 64,
+      "seeds": 32,
+      "wdl": [
+        64,
+        0,
+        0
+      ],
+      "as_first": [
+        32,
+        0,
+        0
+      ],
+      "as_second": [
+        32,
+        0,
+        0
+      ],
+      "gf": 1156,
+      "ga": 2,
+      "point_rate": 1.0,
+      "paired_wdl": [
+        32,
+        0,
+        0
+      ],
+      "paired_sign_test_p": 2.3283064365386963e-10,
+      "holm_adjusted_p": 4.6566128730773926e-09
+    }
+  },
+  "source_reports": [
+    "runs\\v3\\accepted-league.json",
+    "runs\\v3\\accepted-astra-extra.json"
+  ],
+  "fixed_open_ablation": {
+    "sha256": "33145908512b1755c227c22b5cc1bf4cc6aff626d57a98d6a3a8d96ed35f3b36",
+    "games": 64,
+    "candidate_wdl": [
+      33,
+      29,
+      2
+    ],
+    "fixed_open_wdl": [
+      39,
+      15,
+      10
+    ],
+    "point_rate_delta": 0.015625,
+    "paired_bootstrap_95": [
+      -0.078125,
+      0.109375
+    ],
+    "candidate_faults": 0,
+    "fixed_open_faults": 0
+  }
+}

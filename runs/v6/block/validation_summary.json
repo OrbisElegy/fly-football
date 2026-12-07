@@ -1,0 +1,15 @@
+{
+  "exact_checks": [
+    "EXACT runs/v6/scout/replays/m_d975dbf19573f830.txt seat=1 mismatches=0",
+    "EXACT runs/v6/scout/replays/m_56ff90915f2ea5b0.txt seat=0 mismatches=0",
+    "EXACT runs/v6/scout/replays/m_d361644e5add8857.txt seat=0 mismatches=0",
+    "EXACT runs/v6/scout/replays/m_f70f4d814e5df600.txt seat=0 mismatches=0"
+  ],
+  "screen_match": [
+    "SCREEN_MATCH escape=0 games=32 W=22 D=6 L=4 GF=580 GA=524 GD=56 contact=630 push=376 trig=0",
+    "SCREEN_MATCH escape=1 games=32 W=21 D=3 L=8 GF=558 GA=496 GD=62 contact=761 push=307 trig=1073"
+  ],
+  "selfplay": [
+    "SELFPLAY games=64 W=31 D=11 L=22 GF=1079 GA=1067 trig=1359/153600 (0.8848%) base_p50=0.0694 base_p99=0.7340 base_max=1.3308 cand_p50=0.0694 cand_p99=0.7329 cand_max=2.2367"
+  ]
+}

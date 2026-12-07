@@ -1,0 +1,13 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.15.0+cu132",
+  "train_rows": 172800,
+  "validation_rows": 43200,
+  "width": 80,
+  "hidden": 96,
+  "epochs": 60,
+  "best_epoch": 60,
+  "validation_rmse": 1.9555963277816772,
+  "validation_mae": 1.2516059875488281,
+  "seed": 8903
+}

@@ -1,0 +1,86 @@
+{
+  "neurons": 138639,
+  "edges": 15091983,
+  "replay": "astra_vs_neon_s17_12\u6bd42.txt",
+  "cycles_per_ms": 4300000,
+  "measurements": [
+    {
+      "runtime": "NeuralRuntime",
+      "steps": 50,
+      "samples": 1199,
+      "cpu_mean_ms": 15.846907673060883,
+      "cpu_p99_ms": 27.438125999999997,
+      "cpu_max_ms": 30.8791,
+      "cpu_over_10ms": 807,
+      "wall_p50_ms": 19.742699980270118,
+      "wall_p99_ms": 27.616236018366177,
+      "wall_max_ms": 31.123399996431544,
+      "total_spikes": 2103376
+    },
+    {
+      "runtime": "NeuralRuntime",
+      "steps": 100,
+      "samples": 1199,
+      "cpu_mean_ms": 5.317526522101751,
+      "cpu_p99_ms": 7.146856,
+      "cpu_max_ms": 7.4015,
+      "cpu_over_10ms": 0,
+      "wall_p50_ms": 5.264400009764358,
+      "wall_p99_ms": 7.180398012278601,
+      "wall_max_ms": 7.433699996909127,
+      "total_spikes": 120126
+    },
+    {
+      "runtime": "NeuralRuntime",
+      "steps": 200,
+      "samples": 1199,
+      "cpu_mean_ms": 8.350650458715597,
+      "cpu_p99_ms": 10.04746,
+      "cpu_max_ms": 11.4649,
+      "cpu_over_10ms": 14,
+      "wall_p50_ms": 8.35479999659583,
+      "wall_p99_ms": 10.09524400695227,
+      "wall_max_ms": 11.862000013934448,
+      "total_spikes": 82660
+    },
+    {
+      "runtime": "QuietNativeRuntime",
+      "steps": 50,
+      "samples": 1199,
+      "cpu_mean_ms": 13.62760250208507,
+      "cpu_p99_ms": 20.253974,
+      "cpu_max_ms": 22.6537,
+      "cpu_over_10ms": 807,
+      "wall_p50_ms": 18.17480000318028,
+      "wall_p99_ms": 20.365046000806615,
+      "wall_max_ms": 22.85660000052303,
+      "total_spikes": 2103376
+    },
+    {
+      "runtime": "QuietNativeRuntime",
+      "steps": 100,
+      "samples": 1199,
+      "cpu_mean_ms": 5.623608090075062,
+      "cpu_p99_ms": 9.776255999999995,
+      "cpu_max_ms": 10.9294,
+      "cpu_over_10ms": 12,
+      "wall_p50_ms": 5.547699984163046,
+      "wall_p99_ms": 10.147306021535769,
+      "wall_max_ms": 11.019100027624518,
+      "total_spikes": 120126
+    },
+    {
+      "runtime": "QuietNativeRuntime",
+      "steps": 200,
+      "samples": 1199,
+      "cpu_mean_ms": 10.156600834028357,
+      "cpu_p99_ms": 16.684242,
+      "cpu_max_ms": 18.3515,
+      "cpu_over_10ms": 601,
+      "wall_p50_ms": 10.06459997734055,
+      "wall_p99_ms": 16.805121989455074,
+      "wall_max_ms": 18.519700010074303,
+      "total_spikes": 82660
+    }
+  ]
+}

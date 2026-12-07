@@ -1,0 +1,2434 @@
+[
+ {
+  "version": "5ad741b02f32",
+  "seed": 602712,
+  "side": 0,
+  "score": [
+   7,
+   9
+  ],
+  "goals": [
+   {
+    "t": 33,
+    "team": 0,
+    "by": 0,
+    "age": 33,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 64,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 34,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 128,
+    "team": 0,
+    "by": 1,
+    "age": 63,
+    "start": 65,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 170,
+    "team": 1,
+    "by": 2,
+    "age": 41,
+    "start": 129,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 383,
+    "team": 0,
+    "by": 1,
+    "age": 212,
+    "start": 171,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 415,
+    "team": 1,
+    "by": 3,
+    "age": 31,
+    "start": 384,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 528,
+    "team": 0,
+    "by": 0,
+    "age": 112,
+    "start": 416,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 559,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 529,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 620,
+    "team": 1,
+    "by": 2,
+    "age": 60,
+    "start": 560,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 709,
+    "team": 0,
+    "by": 3,
+    "age": 88,
+    "start": 621,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 977,
+    "team": 0,
+    "by": 1,
+    "age": 267,
+    "start": 710,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 1006,
+    "team": 1,
+    "by": 2,
+    "age": 28,
+    "start": 978,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 1046,
+    "team": 1,
+    "by": 2,
+    "age": 39,
+    "start": 1007,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 1097,
+    "team": 1,
+    "by": 3,
+    "age": 50,
+    "start": 1047,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1154,
+    "team": 0,
+    "by": 3,
+    "age": 56,
+    "start": 1098,
+    "starter": 0,
+    "prior": -2
+   },
+   {
+    "t": 1187,
+    "team": 1,
+    "by": 3,
+    "age": 32,
+    "start": 1155,
+    "starter": 1,
+    "prior": -1
+   }
+  ],
+  "leads_lost": [
+   {
+    "t": 64,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 34,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 170,
+    "team": 1,
+    "by": 2,
+    "age": 41,
+    "start": 129,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 415,
+    "team": 1,
+    "by": 3,
+    "age": 31,
+    "start": 384,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 559,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 529,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 1006,
+    "team": 1,
+    "by": 2,
+    "age": 28,
+    "start": 978,
+    "starter": 1,
+    "prior": 1
+   }
+  ],
+  "own_pin": [
+   [
+    193,
+    199
+   ],
+   [
+    201,
+    202
+   ],
+   [
+    204,
+    213
+   ],
+   [
+    215,
+    249
+   ],
+   [
+    251,
+    279
+   ],
+   [
+    438,
+    445
+   ],
+   [
+    447,
+    447
+   ],
+   [
+    449,
+    459
+   ],
+   [
+    461,
+    463
+   ],
+   [
+    465,
+    505
+   ],
+   [
+    507,
+    522
+   ],
+   [
+    644,
+    651
+   ],
+   [
+    653,
+    653
+   ],
+   [
+    656,
+    666
+   ]
+  ],
+  "opp_pin": [
+   [
+    731,
+    944
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "5ad741b02f32",
+  "seed": 602712,
+  "side": 1,
+  "score": [
+   5,
+   8
+  ],
+  "goals": [
+   {
+    "t": 339,
+    "team": 0,
+    "by": 0,
+    "age": 339,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 457,
+    "team": 1,
+    "by": 2,
+    "age": 117,
+    "start": 340,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 731,
+    "team": 0,
+    "by": 0,
+    "age": 273,
+    "start": 458,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 769,
+    "team": 0,
+    "by": 0,
+    "age": 37,
+    "start": 732,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 819,
+    "team": 0,
+    "by": 0,
+    "age": 49,
+    "start": 770,
+    "starter": 1,
+    "prior": -2
+   },
+   {
+    "t": 868,
+    "team": 1,
+    "by": 0,
+    "age": 48,
+    "start": 820,
+    "starter": 1,
+    "prior": -3
+   },
+   {
+    "t": 900,
+    "team": 0,
+    "by": 1,
+    "age": 31,
+    "start": 869,
+    "starter": 0,
+    "prior": -2
+   },
+   {
+    "t": 956,
+    "team": 1,
+    "by": 3,
+    "age": 55,
+    "start": 901,
+    "starter": 1,
+    "prior": -3
+   },
+   {
+    "t": 965,
+    "team": 0,
+    "by": 0,
+    "age": 8,
+    "start": 957,
+    "starter": 0,
+    "prior": -2
+   },
+   {
+    "t": 996,
+    "team": 1,
+    "by": 2,
+    "age": 30,
+    "start": 966,
+    "starter": 1,
+    "prior": -3
+   },
+   {
+    "t": 1104,
+    "team": 0,
+    "by": 1,
+    "age": 107,
+    "start": 997,
+    "starter": 0,
+    "prior": -2
+   },
+   {
+    "t": 1165,
+    "team": 1,
+    "by": 1,
+    "age": 60,
+    "start": 1105,
+    "starter": 1,
+    "prior": -3
+   },
+   {
+    "t": 1197,
+    "team": 0,
+    "by": 0,
+    "age": 31,
+    "start": 1166,
+    "starter": 0,
+    "prior": -2
+   }
+  ],
+  "leads_lost": [],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    19,
+    265
+   ],
+   [
+    268,
+    271
+   ],
+   [
+    273,
+    275
+   ],
+   [
+    277,
+    277
+   ],
+   [
+    479,
+    721
+   ],
+   [
+    723,
+    724
+   ]
+  ],
+  "own_sure": [
+   [
+    1165,
+    1165
+   ]
+  ]
+ },
+ {
+  "version": "ba41ab9e21b6",
+  "seed": 602712,
+  "side": 0,
+  "score": [
+   9,
+   10
+  ],
+  "goals": [
+   {
+    "t": 33,
+    "team": 0,
+    "by": 0,
+    "age": 33,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 64,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 34,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 128,
+    "team": 0,
+    "by": 1,
+    "age": 63,
+    "start": 65,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 258,
+    "team": 1,
+    "by": 3,
+    "age": 129,
+    "start": 129,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 324,
+    "team": 0,
+    "by": 1,
+    "age": 65,
+    "start": 259,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 356,
+    "team": 1,
+    "by": 3,
+    "age": 31,
+    "start": 325,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 387,
+    "team": 0,
+    "by": 0,
+    "age": 30,
+    "start": 357,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 419,
+    "team": 1,
+    "by": 3,
+    "age": 31,
+    "start": 388,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 428,
+    "team": 0,
+    "by": 0,
+    "age": 8,
+    "start": 420,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 462,
+    "team": 1,
+    "by": 3,
+    "age": 33,
+    "start": 429,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 512,
+    "team": 0,
+    "by": 1,
+    "age": 49,
+    "start": 463,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 544,
+    "team": 1,
+    "by": 3,
+    "age": 31,
+    "start": 513,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 638,
+    "team": 0,
+    "by": 2,
+    "age": 93,
+    "start": 545,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 672,
+    "team": 1,
+    "by": 3,
+    "age": 33,
+    "start": 639,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 727,
+    "team": 0,
+    "by": 3,
+    "age": 54,
+    "start": 673,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 760,
+    "team": 1,
+    "by": 3,
+    "age": 32,
+    "start": 728,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 825,
+    "team": 1,
+    "by": 3,
+    "age": 64,
+    "start": 761,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 874,
+    "team": 0,
+    "by": 0,
+    "age": 48,
+    "start": 826,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1191,
+    "team": 1,
+    "by": 2,
+    "age": 316,
+    "start": 875,
+    "starter": 1,
+    "prior": 0
+   }
+  ],
+  "leads_lost": [
+   {
+    "t": 64,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 34,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 258,
+    "team": 1,
+    "by": 3,
+    "age": 129,
+    "start": 129,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 356,
+    "team": 1,
+    "by": 3,
+    "age": 31,
+    "start": 325,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 419,
+    "team": 1,
+    "by": 3,
+    "age": 31,
+    "start": 388,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 462,
+    "team": 1,
+    "by": 3,
+    "age": 33,
+    "start": 429,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 544,
+    "team": 1,
+    "by": 3,
+    "age": 31,
+    "start": 513,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 672,
+    "team": 1,
+    "by": 3,
+    "age": 33,
+    "start": 639,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 760,
+    "team": 1,
+    "by": 3,
+    "age": 32,
+    "start": 728,
+    "starter": 1,
+    "prior": 1
+   }
+  ],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    897,
+    980
+   ],
+   [
+    982,
+    1188
+   ],
+   [
+    1190,
+    1190
+   ]
+  ],
+  "own_sure": [
+   [
+    727,
+    727
+   ]
+  ]
+ },
+ {
+  "version": "ba41ab9e21b6",
+  "seed": 602712,
+  "side": 1,
+  "score": [
+   1,
+   2
+  ],
+  "goals": [
+   {
+    "t": 211,
+    "team": 0,
+    "by": 0,
+    "age": 211,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 294,
+    "team": 1,
+    "by": 1,
+    "age": 82,
+    "start": 212,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 1192,
+    "team": 0,
+    "by": 0,
+    "age": 897,
+    "start": 295,
+    "starter": 0,
+    "prior": 0
+   }
+  ],
+  "leads_lost": [],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    19,
+    20
+   ],
+   [
+    24,
+    46
+   ],
+   [
+    48,
+    94
+   ],
+   [
+    96,
+    206
+   ],
+   [
+    318,
+    319
+   ],
+   [
+    323,
+    325
+   ],
+   [
+    327,
+    367
+   ],
+   [
+    369,
+    1192
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "ba41ab9e21b6",
+  "seed": 603165,
+  "side": 0,
+  "score": [
+   2,
+   3
+  ],
+  "goals": [
+   {
+    "t": 62,
+    "team": 0,
+    "by": 1,
+    "age": 62,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 96,
+    "team": 1,
+    "by": 2,
+    "age": 33,
+    "start": 63,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 199,
+    "team": 1,
+    "by": 2,
+    "age": 102,
+    "start": 97,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 240,
+    "team": 0,
+    "by": 1,
+    "age": 40,
+    "start": 200,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1194,
+    "team": 1,
+    "by": 3,
+    "age": 953,
+    "start": 241,
+    "starter": 1,
+    "prior": 0
+   }
+  ],
+  "leads_lost": [
+   {
+    "t": 96,
+    "team": 1,
+    "by": 2,
+    "age": 33,
+    "start": 63,
+    "starter": 1,
+    "prior": 1
+   }
+  ],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    261,
+    261
+   ],
+   [
+    268,
+    270
+   ],
+   [
+    272,
+    362
+   ],
+   [
+    364,
+    1188
+   ],
+   [
+    1192,
+    1194
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "ba41ab9e21b6",
+  "seed": 603165,
+  "side": 1,
+  "score": [
+   0,
+   1
+  ],
+  "goals": [
+   {
+    "t": 1191,
+    "team": 0,
+    "by": 1,
+    "age": 1191,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   }
+  ],
+  "leads_lost": [],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    20,
+    21
+   ],
+   [
+    23,
+    117
+   ],
+   [
+    119,
+    130
+   ],
+   [
+    132,
+    1191
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "c8944effdb02",
+  "seed": 603165,
+  "side": 0,
+  "score": [
+   2,
+   3
+  ],
+  "goals": [
+   {
+    "t": 62,
+    "team": 0,
+    "by": 1,
+    "age": 62,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 96,
+    "team": 1,
+    "by": 2,
+    "age": 33,
+    "start": 63,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 199,
+    "team": 1,
+    "by": 2,
+    "age": 102,
+    "start": 97,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 240,
+    "team": 0,
+    "by": 1,
+    "age": 40,
+    "start": 200,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1191,
+    "team": 1,
+    "by": 3,
+    "age": 950,
+    "start": 241,
+    "starter": 1,
+    "prior": 0
+   }
+  ],
+  "leads_lost": [
+   {
+    "t": 96,
+    "team": 1,
+    "by": 2,
+    "age": 33,
+    "start": 63,
+    "starter": 1,
+    "prior": 1
+   }
+  ],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    261,
+    261
+   ],
+   [
+    268,
+    270
+   ],
+   [
+    272,
+    362
+   ],
+   [
+    364,
+    1191
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "c8944effdb02",
+  "seed": 603165,
+  "side": 1,
+  "score": [
+   1,
+   3
+  ],
+  "goals": [
+   {
+    "t": 416,
+    "team": 0,
+    "by": 0,
+    "age": 416,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 479,
+    "team": 0,
+    "by": 0,
+    "age": 62,
+    "start": 417,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 553,
+    "team": 1,
+    "by": 0,
+    "age": 73,
+    "start": 480,
+    "starter": 1,
+    "prior": -2
+   },
+   {
+    "t": 1193,
+    "team": 0,
+    "by": 1,
+    "age": 639,
+    "start": 554,
+    "starter": 0,
+    "prior": -1
+   }
+  ],
+  "leads_lost": [],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    20,
+    21
+   ],
+   [
+    23,
+    117
+   ],
+   [
+    119,
+    354
+   ],
+   [
+    574,
+    575
+   ],
+   [
+    577,
+    635
+   ],
+   [
+    637,
+    664
+   ],
+   [
+    666,
+    1193
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "d1c8a61bdf9b",
+  "seed": 602712,
+  "side": 0,
+  "score": [
+   7,
+   9
+  ],
+  "goals": [
+   {
+    "t": 41,
+    "team": 1,
+    "by": 2,
+    "age": 41,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 134,
+    "team": 0,
+    "by": 1,
+    "age": 92,
+    "start": 42,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 371,
+    "team": 1,
+    "by": 3,
+    "age": 236,
+    "start": 135,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 415,
+    "team": 1,
+    "by": 2,
+    "age": 43,
+    "start": 372,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 445,
+    "team": 0,
+    "by": 0,
+    "age": 29,
+    "start": 416,
+    "starter": 0,
+    "prior": -2
+   },
+   {
+    "t": 707,
+    "team": 1,
+    "by": 3,
+    "age": 261,
+    "start": 446,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 763,
+    "team": 0,
+    "by": 2,
+    "age": 55,
+    "start": 708,
+    "starter": 0,
+    "prior": -2
+   },
+   {
+    "t": 796,
+    "team": 1,
+    "by": 3,
+    "age": 32,
+    "start": 764,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 805,
+    "team": 0,
+    "by": 0,
+    "age": 8,
+    "start": 797,
+    "starter": 0,
+    "prior": -2
+   },
+   {
+    "t": 884,
+    "team": 1,
+    "by": 2,
+    "age": 78,
+    "start": 806,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 924,
+    "team": 0,
+    "by": 3,
+    "age": 39,
+    "start": 885,
+    "starter": 0,
+    "prior": -2
+   },
+   {
+    "t": 955,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 925,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 1004,
+    "team": 0,
+    "by": 1,
+    "age": 48,
+    "start": 956,
+    "starter": 0,
+    "prior": -2
+   },
+   {
+    "t": 1056,
+    "team": 1,
+    "by": 2,
+    "age": 51,
+    "start": 1005,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 1126,
+    "team": 0,
+    "by": 3,
+    "age": 69,
+    "start": 1057,
+    "starter": 0,
+    "prior": -2
+   },
+   {
+    "t": 1159,
+    "team": 1,
+    "by": 3,
+    "age": 32,
+    "start": 1127,
+    "starter": 1,
+    "prior": -1
+   }
+  ],
+  "leads_lost": [],
+  "own_pin": [
+   [
+    24,
+    31
+   ],
+   [
+    390,
+    390
+   ],
+   [
+    392,
+    398
+   ],
+   [
+    400,
+    405
+   ]
+  ],
+  "opp_pin": [
+   [
+    158,
+    159
+   ],
+   [
+    165,
+    354
+   ],
+   [
+    466,
+    701
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "d617ace2dde0",
+  "seed": 602712,
+  "side": 0,
+  "score": [
+   4,
+   5
+  ],
+  "goals": [
+   {
+    "t": 33,
+    "team": 0,
+    "by": 0,
+    "age": 33,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 64,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 34,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 128,
+    "team": 0,
+    "by": 1,
+    "age": 63,
+    "start": 65,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 170,
+    "team": 1,
+    "by": 2,
+    "age": 41,
+    "start": 129,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 251,
+    "team": 1,
+    "by": 3,
+    "age": 80,
+    "start": 171,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 292,
+    "team": 0,
+    "by": 0,
+    "age": 40,
+    "start": 252,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 349,
+    "team": 1,
+    "by": 2,
+    "age": 56,
+    "start": 293,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 388,
+    "team": 0,
+    "by": 0,
+    "age": 38,
+    "start": 350,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1191,
+    "team": 1,
+    "by": 2,
+    "age": 802,
+    "start": 389,
+    "starter": 1,
+    "prior": 0
+   }
+  ],
+  "leads_lost": [
+   {
+    "t": 64,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 34,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 170,
+    "team": 1,
+    "by": 2,
+    "age": 41,
+    "start": 129,
+    "starter": 1,
+    "prior": 1
+   }
+  ],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    313,
+    334
+   ],
+   [
+    337,
+    337
+   ],
+   [
+    410,
+    513
+   ],
+   [
+    516,
+    516
+   ],
+   [
+    518,
+    1191
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "d617ace2dde0",
+  "seed": 602712,
+  "side": 1,
+  "score": [
+   9,
+   9
+  ],
+  "goals": [
+   {
+    "t": 126,
+    "team": 0,
+    "by": 1,
+    "age": 126,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 294,
+    "team": 1,
+    "by": 2,
+    "age": 167,
+    "start": 127,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 416,
+    "team": 1,
+    "by": 3,
+    "age": 121,
+    "start": 295,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 472,
+    "team": 0,
+    "by": 0,
+    "age": 55,
+    "start": 417,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 517,
+    "team": 1,
+    "by": 2,
+    "age": 44,
+    "start": 473,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 549,
+    "team": 0,
+    "by": 1,
+    "age": 31,
+    "start": 518,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 580,
+    "team": 1,
+    "by": 1,
+    "age": 30,
+    "start": 550,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 611,
+    "team": 0,
+    "by": 1,
+    "age": 30,
+    "start": 581,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 620,
+    "team": 1,
+    "by": 2,
+    "age": 8,
+    "start": 612,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 683,
+    "team": 0,
+    "by": 1,
+    "age": 62,
+    "start": 621,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 811,
+    "team": 1,
+    "by": 0,
+    "age": 127,
+    "start": 684,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 841,
+    "team": 0,
+    "by": 0,
+    "age": 29,
+    "start": 812,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 919,
+    "team": 1,
+    "by": 3,
+    "age": 77,
+    "start": 842,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 954,
+    "team": 0,
+    "by": 1,
+    "age": 34,
+    "start": 920,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 1064,
+    "team": 0,
+    "by": 0,
+    "age": 109,
+    "start": 955,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 1103,
+    "team": 1,
+    "by": 2,
+    "age": 38,
+    "start": 1065,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 1131,
+    "team": 0,
+    "by": 1,
+    "age": 27,
+    "start": 1104,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 1172,
+    "team": 1,
+    "by": 3,
+    "age": 40,
+    "start": 1132,
+    "starter": 1,
+    "prior": -1
+   }
+  ],
+  "leads_lost": [
+   {
+    "t": 472,
+    "team": 0,
+    "by": 0,
+    "age": 55,
+    "start": 417,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 549,
+    "team": 0,
+    "by": 1,
+    "age": 31,
+    "start": 518,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 611,
+    "team": 0,
+    "by": 1,
+    "age": 30,
+    "start": 581,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 683,
+    "team": 0,
+    "by": 1,
+    "age": 62,
+    "start": 621,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 841,
+    "team": 0,
+    "by": 0,
+    "age": 29,
+    "start": 812,
+    "starter": 0,
+    "prior": 1
+   },
+   {
+    "t": 954,
+    "team": 0,
+    "by": 1,
+    "age": 34,
+    "start": 920,
+    "starter": 0,
+    "prior": 1
+   }
+  ],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    19,
+    19
+   ],
+   [
+    21,
+    31
+   ],
+   [
+    316,
+    321
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "eea402de00ad",
+  "seed": 602712,
+  "side": 0,
+  "score": [
+   6,
+   8
+  ],
+  "goals": [
+   {
+    "t": 33,
+    "team": 0,
+    "by": 0,
+    "age": 33,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 64,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 34,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 128,
+    "team": 0,
+    "by": 1,
+    "age": 63,
+    "start": 65,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 170,
+    "team": 1,
+    "by": 2,
+    "age": 41,
+    "start": 129,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 251,
+    "team": 1,
+    "by": 3,
+    "age": 80,
+    "start": 171,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 292,
+    "team": 0,
+    "by": 0,
+    "age": 40,
+    "start": 252,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 595,
+    "team": 1,
+    "by": 2,
+    "age": 302,
+    "start": 293,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 639,
+    "team": 0,
+    "by": 3,
+    "age": 43,
+    "start": 596,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 903,
+    "team": 1,
+    "by": 2,
+    "age": 263,
+    "start": 640,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 935,
+    "team": 0,
+    "by": 0,
+    "age": 31,
+    "start": 904,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 966,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 936,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 1037,
+    "team": 0,
+    "by": 0,
+    "age": 70,
+    "start": 967,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1068,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 1038,
+    "starter": 1,
+    "prior": 0
+   },
+   {
+    "t": 1099,
+    "team": 1,
+    "by": 2,
+    "age": 30,
+    "start": 1069,
+    "starter": 0,
+    "prior": -1
+   }
+  ],
+  "leads_lost": [
+   {
+    "t": 64,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 34,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 170,
+    "team": 1,
+    "by": 2,
+    "age": 41,
+    "start": 129,
+    "starter": 1,
+    "prior": 1
+   }
+  ],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    313,
+    560
+   ],
+   [
+    660,
+    661
+   ],
+   [
+    663,
+    770
+   ],
+   [
+    772,
+    891
+   ],
+   [
+    896,
+    896
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "eea402de00ad",
+  "seed": 602712,
+  "side": 1,
+  "score": [
+   7,
+   10
+  ],
+  "goals": [
+   {
+    "t": 238,
+    "team": 0,
+    "by": 1,
+    "age": 238,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 293,
+    "team": 1,
+    "by": 1,
+    "age": 54,
+    "start": 239,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 409,
+    "team": 0,
+    "by": 1,
+    "age": 115,
+    "start": 294,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 454,
+    "team": 1,
+    "by": 1,
+    "age": 44,
+    "start": 410,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 487,
+    "team": 0,
+    "by": 1,
+    "age": 32,
+    "start": 455,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 533,
+    "team": 1,
+    "by": 2,
+    "age": 45,
+    "start": 488,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 565,
+    "team": 0,
+    "by": 1,
+    "age": 31,
+    "start": 534,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 607,
+    "team": 1,
+    "by": 2,
+    "age": 41,
+    "start": 566,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 616,
+    "team": 0,
+    "by": 0,
+    "age": 8,
+    "start": 608,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 647,
+    "team": 1,
+    "by": 2,
+    "age": 30,
+    "start": 617,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 755,
+    "team": 0,
+    "by": 1,
+    "age": 107,
+    "start": 648,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 816,
+    "team": 1,
+    "by": 1,
+    "age": 60,
+    "start": 756,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 848,
+    "team": 0,
+    "by": 0,
+    "age": 31,
+    "start": 817,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 879,
+    "team": 0,
+    "by": 0,
+    "age": 30,
+    "start": 849,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 1028,
+    "team": 0,
+    "by": 0,
+    "age": 148,
+    "start": 880,
+    "starter": 1,
+    "prior": -2
+   },
+   {
+    "t": 1080,
+    "team": 1,
+    "by": 2,
+    "age": 51,
+    "start": 1029,
+    "starter": 1,
+    "prior": -3
+   },
+   {
+    "t": 1112,
+    "team": 0,
+    "by": 1,
+    "age": 31,
+    "start": 1081,
+    "starter": 0,
+    "prior": -2
+   }
+  ],
+  "leads_lost": [],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    19,
+    20
+   ],
+   [
+    24,
+    231
+   ],
+   [
+    317,
+    318
+   ],
+   [
+    321,
+    321
+   ]
+  ],
+  "own_sure": [
+   [
+    816,
+    816
+   ]
+  ]
+ },
+ {
+  "version": "eeef1847d38c",
+  "seed": 602712,
+  "side": 0,
+  "score": [
+   3,
+   4
+  ],
+  "goals": [
+   {
+    "t": 33,
+    "team": 0,
+    "by": 0,
+    "age": 33,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 64,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 34,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 128,
+    "team": 0,
+    "by": 1,
+    "age": 63,
+    "start": 65,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 170,
+    "team": 1,
+    "by": 2,
+    "age": 41,
+    "start": 129,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 251,
+    "team": 1,
+    "by": 3,
+    "age": 80,
+    "start": 171,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 292,
+    "team": 0,
+    "by": 0,
+    "age": 40,
+    "start": 252,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1191,
+    "team": 1,
+    "by": 3,
+    "age": 898,
+    "start": 293,
+    "starter": 1,
+    "prior": 0
+   }
+  ],
+  "leads_lost": [
+   {
+    "t": 64,
+    "team": 1,
+    "by": 3,
+    "age": 30,
+    "start": 34,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 170,
+    "team": 1,
+    "by": 2,
+    "age": 41,
+    "start": 129,
+    "starter": 1,
+    "prior": 1
+   }
+  ],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    313,
+    1191
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "eeef1847d38c",
+  "seed": 602712,
+  "side": 1,
+  "score": [
+   8,
+   9
+  ],
+  "goals": [
+   {
+    "t": 227,
+    "team": 0,
+    "by": 1,
+    "age": 227,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 328,
+    "team": 1,
+    "by": 0,
+    "age": 100,
+    "start": 228,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 370,
+    "team": 0,
+    "by": 0,
+    "age": 41,
+    "start": 329,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 408,
+    "team": 1,
+    "by": 3,
+    "age": 37,
+    "start": 371,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 441,
+    "team": 0,
+    "by": 1,
+    "age": 32,
+    "start": 409,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 476,
+    "team": 1,
+    "by": 2,
+    "age": 34,
+    "start": 442,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 508,
+    "team": 0,
+    "by": 1,
+    "age": 31,
+    "start": 477,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 667,
+    "team": 1,
+    "by": 3,
+    "age": 158,
+    "start": 509,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 676,
+    "team": 0,
+    "by": 0,
+    "age": 8,
+    "start": 668,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 788,
+    "team": 0,
+    "by": 1,
+    "age": 111,
+    "start": 677,
+    "starter": 1,
+    "prior": -1
+   },
+   {
+    "t": 853,
+    "team": 1,
+    "by": 2,
+    "age": 64,
+    "start": 789,
+    "starter": 1,
+    "prior": -2
+   },
+   {
+    "t": 886,
+    "team": 0,
+    "by": 1,
+    "age": 32,
+    "start": 854,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1000,
+    "team": 1,
+    "by": 3,
+    "age": 113,
+    "start": 887,
+    "starter": 1,
+    "prior": -2
+   },
+   {
+    "t": 1032,
+    "team": 0,
+    "by": 1,
+    "age": 31,
+    "start": 1001,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1091,
+    "team": 1,
+    "by": 3,
+    "age": 58,
+    "start": 1033,
+    "starter": 1,
+    "prior": -2
+   },
+   {
+    "t": 1124,
+    "team": 0,
+    "by": 1,
+    "age": 32,
+    "start": 1092,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1194,
+    "team": 1,
+    "by": 3,
+    "age": 69,
+    "start": 1125,
+    "starter": 1,
+    "prior": -2
+   }
+  ],
+  "leads_lost": [],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    19,
+    19
+   ],
+   [
+    21,
+    203
+   ],
+   [
+    205,
+    206
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "eeef1847d38c",
+  "seed": 603165,
+  "side": 0,
+  "score": [
+   2,
+   3
+  ],
+  "goals": [
+   {
+    "t": 62,
+    "team": 0,
+    "by": 1,
+    "age": 62,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 96,
+    "team": 1,
+    "by": 2,
+    "age": 33,
+    "start": 63,
+    "starter": 1,
+    "prior": 1
+   },
+   {
+    "t": 199,
+    "team": 1,
+    "by": 2,
+    "age": 102,
+    "start": 97,
+    "starter": 0,
+    "prior": 0
+   },
+   {
+    "t": 240,
+    "team": 0,
+    "by": 1,
+    "age": 40,
+    "start": 200,
+    "starter": 0,
+    "prior": -1
+   },
+   {
+    "t": 1191,
+    "team": 1,
+    "by": 2,
+    "age": 950,
+    "start": 241,
+    "starter": 1,
+    "prior": 0
+   }
+  ],
+  "leads_lost": [
+   {
+    "t": 96,
+    "team": 1,
+    "by": 2,
+    "age": 33,
+    "start": 63,
+    "starter": 1,
+    "prior": 1
+   }
+  ],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    261,
+    261
+   ],
+   [
+    263,
+    305
+   ],
+   [
+    307,
+    313
+   ],
+   [
+    315,
+    1191
+   ]
+  ],
+  "own_sure": []
+ },
+ {
+  "version": "eeef1847d38c",
+  "seed": 603165,
+  "side": 1,
+  "score": [
+   0,
+   1
+  ],
+  "goals": [
+   {
+    "t": 1191,
+    "team": 0,
+    "by": 0,
+    "age": 1191,
+    "start": 0,
+    "starter": 0,
+    "prior": 0
+   }
+  ],
+  "leads_lost": [],
+  "own_pin": [],
+  "opp_pin": [
+   [
+    20,
+    21
+   ],
+   [
+    24,
+    56
+   ],
+   [
+    58,
+    121
+   ],
+   [
+    123,
+    1191
+   ]
+  ],
+  "own_sure": []
+ }
+]
